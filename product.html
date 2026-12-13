@@ -23,7 +23,6 @@
             --color-text: #0F2525;
             --color-text-muted: #4A5A5A;
             --color-border: rgba(15, 37, 37, 0.12);
-            --shadow-sm: 0 2px 8px rgba(15, 37, 37, 0.08);
             --shadow-md: 0 8px 24px rgba(15, 37, 37, 0.12);
             --shadow-lg: 0 16px 48px rgba(15, 37, 37, 0.18);
             --radius-sm: 4px;
@@ -206,13 +205,58 @@
             font-size: 0.8rem; z-index: 1;
         }
 
-        .product-page { padding-top: 100px; min-height: 100vh; padding-bottom: 4rem; }
+        /* ФОН */
+        .bg-pattern {
+            position: absolute;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+        .bg-pattern::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background-image: 
+                linear-gradient(135deg, rgba(45, 90, 90, 0.06) 1px, transparent 1px),
+                linear-gradient(45deg, rgba(45, 90, 90, 0.06) 1px, transparent 1px);
+            background-size: 80px 80px;
+            mask-image: radial-gradient(ellipse at center, black 20%, transparent 75%);
+            -webkit-mask-image: radial-gradient(ellipse at center, black 20%, transparent 75%);
+        }
+        .bg-pattern::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: 
+                radial-gradient(ellipse at top right, rgba(201, 169, 98, 0.08) 0%, transparent 50%),
+                radial-gradient(ellipse at bottom left, rgba(45, 90, 90, 0.06) 0%, transparent 50%);
+        }
+        .bg-watermark {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 500px;
+            height: 500px;
+            background-image: url('logo.svg');
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: contain;
+            opacity: 0.12;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .product-page { padding-top: 100px; min-height: 100vh; padding-bottom: 4rem; position: relative; overflow: hidden; }
         .breadcrumbs {
             max-width: 1400px;
             margin: 0 auto;
             padding: 2rem 2rem 1rem;
             font-size: 0.875rem;
             color: var(--color-text-muted);
+            position: relative;
+            z-index: 1;
         }
         .breadcrumbs a {
             color: var(--color-primary-mid);
@@ -231,6 +275,8 @@
             grid-template-columns: 1fr 1fr;
             gap: 4rem;
             align-items: start;
+            position: relative;
+            z-index: 1;
         }
 
         .product-gallery {
@@ -275,31 +321,65 @@
         }
 
         .product-details { padding: 1rem 0; }
+        
+        .product-title-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .product-title-line {
+            width: 40px;
+            height: 1px;
+            background: linear-gradient(90deg, transparent, var(--color-primary-mid), transparent);
+            position: relative;
+            flex-shrink: 0;
+        }
+        .product-title-line::before {
+            content: '';
+            position: absolute;
+            top: -3px;
+            width: 7px;
+            height: 7px;
+            background: var(--color-accent);
+            border-radius: 50%;
+        }
+        .product-title-line.left::before { right: 0; }
+        .product-title-line.right::before { left: 0; }
+        
         .product-title {
             font-family: var(--font-heading);
             font-size: clamp(2rem, 4vw, 3rem);
             font-weight: 700;
             color: var(--color-primary);
-            margin-bottom: 1rem;
             line-height: 1.2;
+            flex: 1;
+            text-align: center;
         }
+        
+        .product-price-wrapper {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 2rem;
+        }
+        
         .product-price-large {
             font-family: var(--font-heading);
             font-size: 2rem;
             font-weight: 700;
             color: var(--color-primary-mid);
-            margin-bottom: 2rem;
             display: inline-block;
             padding: 0.75rem 1.5rem;
             background: rgba(45, 90, 90, 0.1);
             border-radius: var(--radius-md);
+            text-align: center;
         }
+        
         .product-description-full {
             font-size: 1.05rem;
             color: var(--color-text);
             line-height: 1.7;
             margin-bottom: 2rem;
-            font-weight: 400;
         }
         .product-specs {
             background: var(--color-surface);
@@ -319,7 +399,6 @@
             color: var(--color-text-muted);
             font-size: 0.95rem;
             line-height: 1.6;
-            font-weight: 400;
         }
         .product-features { margin-bottom: 2rem; }
         .product-features h3 {
@@ -373,7 +452,6 @@
         .product-applications p {
             color: var(--color-text-muted);
             font-size: 0.95rem;
-            font-weight: 400;
         }
 
         .quantity-selector {
@@ -418,10 +496,7 @@
             color: white;
             border-color: var(--color-primary-mid);
         }
-        .quantity-btn:disabled {
-            opacity: 0.3;
-            cursor: not-allowed;
-        }
+        .quantity-btn:disabled { opacity: 0.3; cursor: not-allowed; }
         .quantity-input {
             width: 80px;
             height: 40px;
@@ -433,11 +508,6 @@
             font-family: var(--font-body);
             color: var(--color-text);
             background: var(--color-bg);
-        }
-        .quantity-input:focus {
-            outline: none;
-            border-color: var(--color-primary-mid);
-            box-shadow: 0 0 0 3px rgba(45, 90, 90, 0.15);
         }
 
         .request-form {
@@ -479,12 +549,6 @@
             transition: var(--transition);
             background: var(--color-bg);
         }
-        .form-group input:focus,
-        .form-group textarea:focus {
-            outline: none;
-            border-color: var(--color-primary-mid);
-            box-shadow: 0 0 0 3px rgba(45, 90, 90, 0.15);
-        }
         .form-group textarea { resize: vertical; min-height: 100px; }
         
         .product-actions {
@@ -512,10 +576,7 @@
             background: linear-gradient(135deg, var(--color-primary-mid), var(--color-primary-light));
             color: white;
         }
-        .btn-submit:hover {
-            transform: translateY(-2px);
-            box-shadow: var(--shadow-lg);
-        }
+        .btn-submit:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
         
         .add-to-cart-btn {
             background: var(--color-accent);
@@ -566,11 +627,6 @@
             text-align: center;
             font-weight: 600;
         }
-        .captcha-input:focus {
-            outline: none;
-            border-color: var(--color-primary-mid);
-            box-shadow: 0 0 0 3px rgba(45, 90, 90, 0.15);
-        }
         .captcha-error {
             color: #c0392b;
             font-size: 0.85rem;
@@ -581,11 +637,7 @@
         }
         .captcha-error.show { display: block; }
         
-        .form-success {
-            display: none;
-            text-align: center;
-            padding: 2rem;
-        }
+        .form-success { display: none; text-align: center; padding: 2rem; }
         .form-success.show { display: block; }
         .form-success .check-icon {
             width: 64px; height: 64px;
@@ -611,6 +663,8 @@
             margin: 4rem auto;
             padding: 4rem 2rem;
             text-align: center;
+            position: relative;
+            z-index: 1;
         }
         .not-found h1 {
             font-family: var(--font-heading);
@@ -635,10 +689,7 @@
             font-weight: 700;
             transition: var(--transition);
         }
-        .btn-back:hover {
-            background: var(--color-primary-light);
-            transform: translateY(-2px);
-        }
+        .btn-back:hover { background: var(--color-primary-light); transform: translateY(-2px); }
 
         .add-dialog {
             position: fixed;
@@ -685,15 +736,8 @@
             color: var(--color-primary);
             margin-bottom: 0.5rem;
         }
-        .add-dialog p {
-            color: var(--color-text-muted);
-            margin-bottom: 2rem;
-        }
-        .add-dialog-buttons {
-            display: flex;
-            gap: 1rem;
-            flex-direction: column;
-        }
+        .add-dialog p { color: var(--color-text-muted); margin-bottom: 2rem; }
+        .add-dialog-buttons { display: flex; gap: 1rem; flex-direction: column; }
         .add-dialog-btn {
             padding: 0.875rem 1rem;
             border-radius: var(--radius-sm);
@@ -706,10 +750,7 @@
             letter-spacing: 0.05em;
             border: none;
         }
-        .add-dialog-btn.primary {
-            background: var(--color-primary-mid);
-            color: white;
-        }
+        .add-dialog-btn.primary { background: var(--color-primary-mid); color: white; }
         .add-dialog-btn.primary:hover { background: var(--color-primary-light); }
         .add-dialog-btn.secondary {
             background: var(--color-bg);
@@ -774,11 +815,13 @@
             .product-layout { padding: 1.5rem 1.25rem; gap: 2rem; }
             .product-main-image-icon { font-size: 5rem; }
             .product-title { font-size: 1.75rem; }
+            .product-title-wrapper { gap: 0.75rem; }
+            .product-title-line { width: 20px; }
             .product-price-large { font-size: 1.5rem; }
             .features-list { grid-template-columns: 1fr; }
             .footer-content { grid-template-columns: 1fr; gap: 2rem; padding: 0 1.25rem; }
             .footer-bottom { padding: 1.5rem 1.25rem 0; }
-            .add-dialog-buttons { flex-direction: column; }
+            .bg-watermark { width: 300px; height: 300px; }
             .quantity-selector { flex-direction: column; align-items: stretch; }
             .quantity-controls { justify-content: center; }
         }
@@ -844,7 +887,7 @@
     <footer>
         <div class="footer-content">
             <div class="footer-col">
-                <div class="logo" style="margin-bottom: 1rem; color: var(--color-bg);">GRAN</div>
+                <div class="logo" style="margin-bottom: 1rem;">GRAN</div>
                 <p style="font-size: 0.9rem;">Надёжный B2B-партнёр для производственных предприятий с 2014 года</p>
             </div>
             <div class="footer-col">
@@ -858,7 +901,7 @@
             <div class="footer-col">
                 <h4>Контакты</h4>
                 <ul>
-                    <li><a href="mailto:sale@i-gran.ru">sale@i-gran.ru</a></li>
+                    <li><a href="mailto:info@i-gran.ru">info@i-gran.ru</a></li>
                     <li><a href="tel:+74953638262">+7 (495) 363-82-62</a></li>
                 </ul>
             </div>
@@ -980,6 +1023,8 @@
 
         if (!productId || !getProductById(productId)) {
             productPage.innerHTML = `
+                <div class="bg-pattern"></div>
+                <div class="bg-watermark"></div>
                 <div class="not-found">
                     <h1>Товар не найден</h1>
                     <p>Возможно, товар был удалён или ссылка неверна</p>
@@ -994,6 +1039,9 @@
             document.querySelector('meta[name="description"]').setAttribute('content', product.description);
 
             productPage.innerHTML = `
+                <div class="bg-pattern"></div>
+                <div class="bg-watermark"></div>
+                
                 <div class="breadcrumbs">
                     <a href="index.html">Главная</a>
                     <span>→</span>
@@ -1013,8 +1061,15 @@
                     </div>
 
                     <div class="product-details">
-                        <h1 class="product-title">${product.name}</h1>
-                        <div class="product-price-large">${product.price}</div>
+                        <div class="product-title-wrapper">
+                            <div class="product-title-line left"></div>
+                            <h1 class="product-title">${product.name}</h1>
+                            <div class="product-title-line right"></div>
+                        </div>
+                        
+                        <div class="product-price-wrapper">
+                            <div class="product-price-large">${product.price}</div>
+                        </div>
                         
                         <p class="product-description-full">${product.description}</p>
 
@@ -1056,9 +1111,9 @@
                             
                             <form id="productRequestForm" action="https://api.web3forms.com/submit" method="POST">
                                 <input type="hidden" name="access_key" value="d65e58f8-0cbd-4c23-8b0c-0ea7d9ad60ee">
+                                <input type="hidden" name="_charset_" value="UTF-8">
                                 <input type="hidden" name="subject" value="📦 Заявка на товар — Gran">
                                 <input type="hidden" name="from_name" value="Сайт Gran">
-                                <input type="hidden" name="email" value="sale@i-gran.ru">
                                 
                                 <div class="form-group">
                                     <label for="name">Ваше имя *</label>
@@ -1101,7 +1156,6 @@
                 </div>
             `;
 
-            // Quantity controls
             const qtyInput = document.getElementById('qtyInput');
             const qtyMinus = document.getElementById('qtyMinus');
             const qtyPlus = document.getElementById('qtyPlus');
@@ -1142,12 +1196,10 @@
                 addToCartBtn.textContent = '✓ В корзине';
             });
 
-            // Captcha
             let captchaAnswer = 0;
             function generateCaptcha() {
                 const operations = ['+', '-', '×'];
                 const operation = operations[Math.floor(Math.random() * operations.length)];
-                
                 let a, b;
                 
                 if (operation === '+') {
@@ -1170,7 +1222,6 @@
             }
             generateCaptcha();
 
-            // Форма через Web3Forms
             const form = document.getElementById('productRequestForm');
             const formSuccess = document.getElementById('formSuccess');
 
@@ -1182,14 +1233,12 @@
                 if (captchaInput !== captchaAnswer) {
                     document.getElementById('captchaError').classList.add('show');
                     generateCaptcha();
-                    alert('Неверный ответ на вопрос безопасности');
                     return;
                 }
                 
                 const formData = new FormData(form);
                 const quantity = parseInt(qtyInput.value) || 1;
                 
-                // Добавляем информацию о товаре
                 const hiddenProduct = document.createElement('input');
                 hiddenProduct.type = 'hidden';
                 hiddenProduct.name = 'Интересующий товар';
@@ -1216,12 +1265,10 @@
                 }
             });
 
-            // Phone mask
             const phoneInput = document.getElementById('phone');
             phoneInput.addEventListener('input', (e) => {
                 let value = e.target.value.replace(/\D/g, '');
-                if (value.startsWith('7')) value = value.substring(1);
-                if (value.startsWith('8')) value = value.substring(1);
+                if (value.startsWith('7') || value.startsWith('8')) value = value.substring(1);
                 
                 let formatted = '+7';
                 if (value.length > 0) formatted += ' (' + value.substring(0, 3);
