@@ -72,7 +72,7 @@
             box-shadow: 0 4px 20px rgba(22, 50, 50, 0.25);
         }
         header.scrolled { padding: 0.875rem 0; }
-        
+
         .nav-container {
             display: flex;
             flex-direction: column;
@@ -1176,6 +1176,38 @@
             .category-card:active { transform: scale(0.98); transition: transform 0.15s ease; }
             .coop-card:hover { transform: none; }
             .coop-card:active { transform: scale(0.98); }
+        }
+
+                /* ИСПРАВЛЕНИЕ МОБИЛЬНОГО ХЕДЕРА НА ГЛАВНОЙ */
+        @media (max-width: 968px) {
+            .header-contacts { display: none !important; }
+            .nav-container { 
+                display: flex !important; 
+                flex-wrap: nowrap !important; 
+                justify-content: space-between !important;
+                align-items: center !important;
+                position: relative;
+            }
+            .mobile-menu-btn { 
+                display: flex !important; 
+                position: relative !important;
+                order: 3;
+                margin-left: auto;
+            }
+            .nav-links, .btn-contact { display: none !important; }
+        }
+
+        @media (max-width: 768px) {
+            .nav-container {
+                padding: 0.5rem 1.25rem !important;
+            }
+            .logo {
+                font-size: 1.5rem !important;
+            }
+            .mobile-menu-btn {
+                width: 44px !important;
+                height: 44px !important;
+            }
         }
     </style>
 </head>
