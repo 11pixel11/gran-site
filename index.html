@@ -1178,35 +1178,39 @@
             .coop-card:active { transform: scale(0.98); }
         }
 
-                /* ИСПРАВЛЕНИЕ МОБИЛЬНОГО ХЕДЕРА НА ГЛАВНОЙ */
+                    /* МОБИЛЬНЫЙ ХЕДЕР — ТОНКИЙ, ОДНА СТРОКА */
         @media (max-width: 968px) {
-            .header-contacts { display: none !important; }
-            .nav-container { 
-                display: flex !important; 
-                flex-wrap: nowrap !important; 
-                justify-content: space-between !important;
-                align-items: center !important;
-                position: relative;
+            header {
+                padding: 0.5rem 0;
             }
-            .mobile-menu-btn { 
-                display: flex !important; 
-                position: relative !important;
-                order: 3;
-                margin-left: auto;
-            }
-            .nav-links, .btn-contact { display: none !important; }
-        }
-
-        @media (max-width: 768px) {
             .nav-container {
-                padding: 0.5rem 1.25rem !important;
+                flex-direction: row !important;
+                align-items: center;
+                justify-content: space-between;
+                gap: 0;
+                padding: 0 1.25rem;
+                flex-wrap: nowrap;
             }
             .logo {
-                font-size: 1.5rem !important;
+                font-size: 1.4rem;
+                flex-shrink: 0;
+            }
+            .nav-links, .header-contacts, .btn-contact {
+                display: none;
             }
             .mobile-menu-btn {
-                width: 44px !important;
-                height: 44px !important;
+                display: flex;
+                width: 40px;
+                height: 40px;
+                gap: 5px;
+                flex-shrink: 0;
+                margin-left: auto;
+            }
+            .mobile-menu-btn span {
+                width: 22px;
+            }
+            .hero {
+                padding: 6.5rem 0 3rem;
             }
         }
     </style>
