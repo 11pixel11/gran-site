@@ -1352,43 +1352,46 @@
         // ===== COOKIE BANNER =====
         const cookieBanner = document.getElementById('cookieBanner');
         const COOKIE_KEY = 'granCookieConsent';
-
-        // Показываем баннер только если НЕ было согласия
-        if (localStorage.getItem(COOKIE_KEY) !== 'accepted') {
-            setTimeout(() => cookieBanner.classList.add('show'), 800);
-        }
-
-        document.getElementById('cookieAccept').addEventListener('click', () => {
-            // Запоминаем согласие — больше не покажем
-            localStorage.setItem(COOKIE_KEY, 'accepted');
-            cookieBanner.classList.remove('show');
-        });
-
-        document.getElementById('cookieDecline').addEventListener('click', () => {
-            // НЕ запоминаем отказ — при следующем обновлении снова покажем
-            cookieBanner.classList.remove('show');
-        });
-        // Заглушка при отклонении cookie
         const refusalOverlay = document.getElementById('cookieRefusalOverlay');
         const retryBtn = document.getElementById('cookieRetryBtn');
 
-        document.getElementById('cookieDecline').addEventListener('click', () => {
-            // Пытаемся закрыть вкладку (сработает редко)
-            try { window.close(); } catch(e) {}
-            
-            // Если вкладка не закрылась — показываем заглушку
-            if (!window.closed) {
+        // Показываем баннер только если НЕ было согласия
+        if (localStorage.getItem(COOKIE_KEY) !== 'accepted') {
+            setTimeout(() => {
+                if (cookieBanner) cookieBanner.classList.add('show');
+            }, 800);
+        }
+
+        // Кнопка "Принять"
+        if (document.getElementById('cookieAccept')) {
+            document.getElementById('cookieAccept').addEventListener('click', () => {
+                localStorage.setItem(COOKIE_KEY, 'accepted');
                 cookieBanner.classList.remove('show');
-                document.body.style.overflow = 'hidden';
-                refusalOverlay.style.display = 'flex';
-            }
-        });
+            });
+        }
+
+        // Кнопка "Отклонить"
+        if (document.getElementById('cookieDecline')) {
+            document.getElementById('cookieDecline').addEventListener('click', () => {
+                // НЕ запоминаем отказ — при следующем обновлении снова покажем
+                cookieBanner.classList.remove('show');
+                
+                // Пытаемся закрыть вкладку
+                try { window.close(); } catch(e) {}
+                
+                // Если вкладка не закрылась — показываем заглушку
+                if (!window.closed) {
+                    document.body.style.overflow = 'hidden';
+                    if (refusalOverlay) refusalOverlay.style.display = 'flex';
+                }
+            });
+        }
 
         // Кнопка "Принять и продолжить" на заглушке
         if (retryBtn) {
             retryBtn.addEventListener('click', () => {
                 localStorage.setItem(COOKIE_KEY, 'accepted');
-                refusalOverlay.style.display = 'none';
+                if (refusalOverlay) refusalOverlay.style.display = 'none';
                 document.body.style.overflow = '';
             });
         }
@@ -1554,6 +1557,7 @@
         updateCartBadge();
         renderProducts();
     </script>
+
     <!-- ЗАГЛУШКА ПРИ ОТКЛОНЕНИИ COOKIE -->
 <div id="cookieRefusalOverlay" style="display:none; position:fixed; inset:0; background:var(--color-primary); z-index:9999; flex-direction:column; align-items:center; justify-content:center; padding:2rem; text-align:center; color:var(--color-bg);">
     <div style="font-size:4rem; margin-bottom:1.5rem;">🍪</div>
@@ -1565,5 +1569,6 @@
         Принять и продолжить
     </button>
 </div>
+
 </body>
 </html>
