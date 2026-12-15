@@ -3,12 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <meta name="description" content="Gran — оптовые поставки премиального сырья и комплектующих для производственных предприятий.">
-    <title>Gran — Оптовые поставки сырья для производства</title>
+    <meta name="description" content="Гран — оптовые поставки сырья и ингредиентов для пищевой, фармацевтической и косметической промышленности. Аминокислоты, витамины, экстракты, премиксы, ферменты.">
+    <meta name="keywords" content="сырьё для производства, аминокислоты, витамины, экстракты, премиксы, ферменты, коллаген, оптовые поставки, B2B, ГРАН">
+    <title>Гран — Оптовые поставки сырья и ингредиентов для пищевой, фармацевтической и косметической промышленности</title>
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Audiowide&display=swap" rel="stylesheet">
+
+    <!-- Yandex.Metrika counter — ЗАМЕНИ 00000000 НА НОМЕР СВОЕГО СЧЁТЧИКА ПОСЛЕ РЕГИСТРАЦИИ НА metrika.yandex.ru -->
+    <script type="text/javascript">
+        (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+        (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+        ym(00000000, "init", {
+            clickmap:true,
+            trackLinks:true,
+            accurateTrackBounce:true,
+            webvisor:true
+        });
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/00000000" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    <!-- /Yandex.Metrika counter -->
     
     <style>
         :root {
@@ -88,6 +107,25 @@
         }
         .nav-links a:hover { color: var(--color-accent); }
 
+        .header-contacts {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            margin-right: 1.5rem;
+        }
+        .header-contact-link {
+            color: rgba(240, 244, 243, 0.9);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 500;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .header-contact-link:hover { color: var(--color-accent); }
+        .header-contact-link .icon { font-size: 1rem; }
+
         .btn-contact {
             display: inline-flex;
             align-items: center;
@@ -151,10 +189,6 @@
             transition: opacity 0.4s ease, transform 0.4s ease;
         }
         .mobile-menu.active .mobile-menu-nav li { opacity: 1; transform: translateY(0); }
-        .mobile-menu.active .mobile-menu-nav li:nth-child(1) { transition-delay: 0.1s; }
-        .mobile-menu.active .mobile-menu-nav li:nth-child(2) { transition-delay: 0.2s; }
-        .mobile-menu.active .mobile-menu-nav li:nth-child(3) { transition-delay: 0.3s; }
-        .mobile-menu.active .mobile-menu-nav li:nth-child(4) { transition-delay: 0.4s; }
         .mobile-menu-nav a {
             display: block;
             font-family: var(--font-heading);
@@ -166,12 +200,7 @@
             cursor: pointer;
         }
         .mobile-menu-nav a:hover { color: var(--color-accent); }
-        .mobile-menu-contact {
-            margin-top: 3rem; position: relative; z-index: 1;
-            opacity: 0; transform: translateY(20px);
-            transition: opacity 0.4s ease 0.5s, transform 0.4s ease 0.5s;
-        }
-        .mobile-menu.active .mobile-menu-contact { opacity: 1; transform: translateY(0); }
+        .mobile-menu-contact { margin-top: 3rem; position: relative; z-index: 1; }
         .mobile-menu-contact .btn-contact { padding: 1.25rem 3rem; font-size: 0.9rem; }
         .mobile-menu-footer {
             position: absolute; bottom: 2rem; left: 2rem; right: 2rem;
@@ -180,7 +209,14 @@
             font-size: 0.8rem; z-index: 1;
         }
 
-        /* ===== ЭЛЕГАНТНЫЙ ФОН ===== */
+        /* HERO */
+        .hero {
+            min-height: 100vh;
+            padding: 10rem 0 6rem;
+            background: linear-gradient(135deg, var(--color-bg) 0%, #E8EDEB 50%, #F0F4F3 100%);
+            position: relative;
+            overflow: hidden;
+        }
         .bg-pattern {
             position: absolute;
             inset: 0;
@@ -188,7 +224,6 @@
             z-index: 0;
             overflow: hidden;
         }
-        /* Диагональная сетка */
         .bg-pattern::before {
             content: '';
             position: absolute;
@@ -200,7 +235,6 @@
             mask-image: radial-gradient(ellipse at center, black 20%, transparent 75%);
             -webkit-mask-image: radial-gradient(ellipse at center, black 20%, transparent 75%);
         }
-        /* Мягкие угловые градиенты */
         .bg-pattern::after {
             content: '';
             position: absolute;
@@ -209,7 +243,6 @@
                 radial-gradient(ellipse at top right, rgba(201, 169, 98, 0.08) 0%, transparent 50%),
                 radial-gradient(ellipse at bottom left, rgba(45, 90, 90, 0.06) 0%, transparent 50%);
         }
-        /* Водяной знак логотипа */
         .bg-watermark {
             position: absolute;
             top: 50%;
@@ -225,7 +258,6 @@
             pointer-events: none;
             z-index: 0;
         }
-        /* Декоративные угловые элементы */
         .corner-accent {
             position: absolute;
             width: 120px;
@@ -250,21 +282,9 @@
             background: var(--color-accent);
             border-radius: 50%;
         }
-        .corner-accent.top-left::before {
-            top: -4px; left: -4px;
-        }
-        .corner-accent.bottom-right::before {
-            bottom: -4px; right: -4px;
-        }
+        .corner-accent.top-left::before { top: -4px; left: -4px; }
+        .corner-accent.bottom-right::before { bottom: -4px; right: -4px; }
 
-        /* HERO */
-        .hero {
-            min-height: 100vh;
-            padding: 10rem 0 6rem;
-            background: linear-gradient(135deg, var(--color-bg) 0%, #E8EDEB 50%, #F0F4F3 100%);
-            position: relative;
-            overflow: hidden;
-        }
         .hero-content {
             position: relative; z-index: 2;
             display: grid;
@@ -307,6 +327,7 @@
             border: none;
             cursor: pointer;
             min-height: 48px;
+            font-family: var(--font-body);
         }
         .btn-primary {
             background: linear-gradient(135deg, var(--color-primary-mid), var(--color-primary-light));
@@ -395,24 +416,26 @@
             position: relative;
         }
         .marquee-track {
-            display: flex; gap: 4rem;
-            animation: marquee 40s linear infinite;
-            white-space: nowrap;
+            display: flex;
+            width: max-content;
+            animation: marquee 30s linear infinite;
         }
         .marquee-item {
+            flex: 0 0 auto;
+            display: flex;
+            align-items: center;
             font-family: var(--font-heading);
             font-size: 1.25rem;
             font-weight: 600;
             letter-spacing: 0.05em;
-            flex-shrink: 0;
-            display: flex;
-            align-items: center;
-            gap: 4rem;
+            white-space: nowrap;
+            padding-right: 4rem;
         }
         .marquee-item::after {
             content: '◆';
             color: var(--color-accent);
             font-size: 0.7rem;
+            margin-left: 4rem;
         }
         @keyframes marquee {
             from { transform: translateX(0); }
@@ -434,7 +457,8 @@
             position: relative;
             z-index: 1;
         }
-        .section-header h5 {
+        .section-header .subtitle {
+            display: block;
             font-size: 0.75rem;
             letter-spacing: 0.25em;
             text-transform: uppercase;
@@ -485,9 +509,7 @@
             transform-origin: left;
             transition: transform 0.4s ease;
         }
-        .category-card:hover::before {
-            transform: scaleX(1);
-        }
+        .category-card:hover::before { transform: scaleX(1); }
         .category-card:hover {
             transform: translateY(-6px);
             box-shadow: var(--shadow-lg);
@@ -548,11 +570,7 @@
             position: relative;
             z-index: 1;
         }
-        .stat-item {
-            text-align: center;
-            padding: 1.5rem 1rem;
-            position: relative;
-        }
+        .stat-item { text-align: center; padding: 1.5rem 1rem; position: relative; }
         .stat-item:not(:last-child)::after {
             content: '';
             position: absolute;
@@ -614,13 +632,8 @@
             transform-origin: left;
             transition: transform 0.4s ease;
         }
-        .coop-card:hover::after {
-            transform: scaleX(1);
-        }
-        .coop-card:hover {
-            transform: translateY(-8px);
-            box-shadow: var(--shadow-lg);
-        }
+        .coop-card:hover::after { transform: scaleX(1); }
+        .coop-card:hover { transform: translateY(-8px); box-shadow: var(--shadow-lg); }
         .coop-number {
             font-family: var(--font-heading);
             font-size: 3.5rem;
@@ -635,11 +648,45 @@
             color: var(--color-primary);
             font-weight: 700;
         }
-        .coop-card p {
-            color: var(--color-text-muted);
-            font-size: 0.95rem;
-            margin: 0;
+        .coop-card p { color: var(--color-text-muted); font-size: 0.95rem; margin: 0; }
+
+        /* WHY US */
+        .why-us {
+            padding: 6rem 0;
+            background: var(--color-surface);
+            position: relative;
+            overflow: hidden;
         }
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+            position: relative;
+            z-index: 1;
+        }
+        .why-card {
+            background: var(--color-bg);
+            padding: 2rem;
+            border-radius: var(--radius-md);
+            border: 1px solid var(--color-border);
+            transition: var(--transition);
+        }
+        .why-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+            border-color: var(--color-primary-soft);
+        }
+        .why-card h3 {
+            font-family: var(--font-heading);
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            margin-bottom: 0.75rem;
+        }
+        .why-card p { color: var(--color-text-muted); font-size: 0.95rem; line-height: 1.6; }
 
         /* CTA */
         .cta-section { 
@@ -685,11 +732,7 @@
             font-weight: 700;
             margin-bottom: 1rem;
         }
-        .cta-content p {
-            font-size: 1.1rem;
-            margin-bottom: 2rem;
-            opacity: 0.95;
-        }
+        .cta-content p { font-size: 1.1rem; margin-bottom: 2rem; opacity: 0.95; }
 
         /* FOOTER */
         footer {
@@ -720,19 +763,47 @@
             color: rgba(240, 244, 243, 0.8);
             text-decoration: none;
             transition: var(--transition);
+            cursor: pointer;
         }
         .footer-col a:hover { color: var(--color-accent); }
+        .footer-contact {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .footer-contact .icon { font-size: 1rem; }
+        .footer-legal {
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(240, 244, 243, 0.15);
+            font-size: 0.8rem;
+            color: rgba(240, 244, 243, 0.6);
+            line-height: 1.6;
+        }
+        .footer-legal p { margin-bottom: 0.4rem; }
         .footer-bottom {
             max-width: 1400px;
             margin: 0 auto;
             padding: 2rem 2rem 0;
             border-top: 1px solid rgba(240, 244, 243, 0.15);
-            text-align: center;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
             font-size: 0.85rem;
         }
+        .footer-bottom-links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+        .footer-bottom-links a {
+            color: rgba(240, 244, 243, 0.7);
+            text-decoration: none;
+            transition: var(--transition);
+            cursor: pointer;
+        }
+        .footer-bottom-links a:hover { color: var(--color-accent); }
 
-        /* ABOUT MODAL */
-        .about-modal {
+        /* DOCUMENT MODALS (О компании, Соглашение, Политика) */
+        .doc-modal {
             position: fixed;
             top: 0; left: 0;
             width: 100%; height: 100%;
@@ -749,8 +820,8 @@
             transition: opacity 0.4s ease, visibility 0.4s ease;
             overflow-y: auto;
         }
-        .about-modal.active { opacity: 1; visibility: visible; }
-        .about-modal-content {
+        .doc-modal.active { opacity: 1; visibility: visible; }
+        .doc-modal-content {
             background: var(--color-surface);
             border-radius: var(--radius-lg);
             max-width: 900px;
@@ -761,28 +832,16 @@
             transform: scale(0.95);
             transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
         }
-        .about-modal.active .about-modal-content { transform: scale(1); }
-        
-        .about-modal-bg-logo {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            width: 400px !important;
-            height: auto !important;
-            opacity: 0.04;
-            pointer-events: none;
-            z-index: 0;
-        }
-        
-        .about-modal-header {
+        .doc-modal.active .doc-modal-content { transform: scale(1); }
+        .doc-modal-header {
             background: linear-gradient(135deg, var(--color-primary-mid), var(--color-primary-light));
             color: var(--color-bg);
-            padding: 3rem 3rem 2rem;
-            position: relative;
-            z-index: 1;
+            padding: 2.5rem 3rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 5;
         }
-        .about-modal-close {
+        .doc-modal-close {
             position: absolute;
             top: 1.5rem; right: 1.5rem;
             width: 40px; height: 40px;
@@ -797,55 +856,51 @@
             justify-content: center;
             transition: var(--transition);
         }
-        .about-modal-close:hover { background: rgba(255,255,255,0.25); transform: rotate(90deg); }
-        .about-modal-header h2 {
+        .doc-modal-close:hover { background: rgba(255,255,255,0.25); transform: rotate(90deg); }
+        .doc-modal-header h2 {
             font-family: var(--font-heading);
-            font-size: 2.5rem;
+            font-size: 2rem;
             font-weight: 700;
-            margin-bottom: 0.5rem;
+        }
+        .doc-modal-body { padding: 2.5rem 3rem; }
+        .doc-modal-body h3 {
+            font-family: var(--font-heading);
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            margin: 1.75rem 0 0.75rem;
+        }
+        .doc-modal-body h3:first-child { margin-top: 0; }
+        .doc-modal-body p {
+            color: var(--color-text-muted);
+            line-height: 1.7;
+            margin-bottom: 0.875rem;
+            font-size: 0.95rem;
+        }
+        .doc-modal-body ul, .doc-modal-body ol {
+            margin: 0.5rem 0 1rem 1.5rem;
+            color: var(--color-text-muted);
+            font-size: 0.95rem;
+        }
+        .doc-modal-body li { margin-bottom: 0.4rem; line-height: 1.6; }
+        .doc-modal-body strong { color: var(--color-text); }
+
+        /* ABOUT MODAL */
+        .about-modal-bg-logo {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 400px !important;
+            height: auto !important;
+            opacity: 0.04;
+            pointer-events: none;
+            z-index: 0;
         }
         .about-modal-header .tagline {
             font-family: var(--font-heading);
             font-style: italic;
             color: var(--color-accent);
-            font-size: 1.1rem;
-        }
-        .about-modal-body {
-            padding: 3rem;
-            position: relative;
-            z-index: 1;
-        }
-        .about-modal-body h3 {
-            font-family: var(--font-heading);
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: var(--color-primary);
-            margin: 2rem 0 1rem;
-        }
-        .about-modal-body h3:first-child { margin-top: 0; }
-        .about-modal-body p {
-            color: var(--color-text-muted);
-            line-height: 1.7;
-            margin-bottom: 1rem;
-            font-size: 1rem;
-        }
-        .about-modal-body ul {
-            list-style: none;
-            margin: 1rem 0;
-        }
-        .about-modal-body ul li {
-            padding: 0.75rem 0 0.75rem 2rem;
-            position: relative;
-            color: var(--color-text);
-            font-weight: 500;
-            border-bottom: 1px solid var(--color-border);
-        }
-        .about-modal-body ul li::before {
-            content: '✓';
-            position: absolute;
-            left: 0;
-            color: var(--color-accent);
-            font-weight: 700;
             font-size: 1.1rem;
         }
         .about-industries {
@@ -863,13 +918,7 @@
             color: var(--color-primary);
             font-size: 0.95rem;
         }
-
-        .about-contacts {
-            display: flex;
-            flex-direction: column;
-            gap: 0.75rem;
-            margin-top: 1rem;
-        }
+        .about-contacts { display: flex; flex-direction: column; gap: 0.75rem; margin-top: 1rem; }
         .about-contact-link {
             display: flex;
             align-items: center;
@@ -885,19 +934,116 @@
         .about-contact-link:hover {
             background: var(--color-primary-mid);
             color: var(--color-bg);
-            border-color: var(--color-primary-mid);
             transform: translateX(4px);
         }
-        .about-contact-icon {
-            font-size: 1.5rem;
-            width: 32px;
-            text-align: center;
+        .about-contact-icon { font-size: 1.5rem; width: 32px; text-align: center; flex-shrink: 0; }
+        .about-contact-text { font-size: 1.05rem; font-weight: 600; }
+        .about-legal {
+            background: var(--color-bg);
+            padding: 1.5rem;
+            border-radius: var(--radius-md);
+            margin-top: 1.5rem;
+            border: 1px solid var(--color-border);
+        }
+        .about-legal h4 {
+            font-family: var(--font-heading);
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            margin-bottom: 0.75rem;
+        }
+        .about-legal p { font-size: 0.9rem; margin-bottom: 0.5rem; }
+        .btn-download {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            padding: 1rem 2rem;
+            background: var(--color-primary-mid);
+            color: white;
+            border: none;
+            border-radius: var(--radius-sm);
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            text-decoration: none;
+            margin-top: 1rem;
+        }
+        .btn-download:hover { background: var(--color-primary-light); transform: translateY(-2px); }
+
+        /* COOKIE BANNER */
+        .cookie-banner {
+            position: fixed;
+            bottom: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(200%);
+            max-width: 900px;
+            width: calc(100% - 2rem);
+            background: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-lg);
+            box-shadow: 0 20px 60px rgba(15, 37, 37, 0.35);
+            padding: 1.75rem 2rem;
+            z-index: 3000;
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .cookie-banner.show { transform: translateX(-50%) translateY(0); }
+        .cookie-banner-icon {
+            font-size: 2.25rem;
             flex-shrink: 0;
         }
-        .about-contact-text {
-            font-size: 1.05rem;
-            font-weight: 600;
+        .cookie-banner-text {
+            flex: 1;
+            min-width: 240px;
         }
+        .cookie-banner-text h4 {
+            font-family: var(--font-heading);
+            font-size: 1.15rem;
+            color: var(--color-primary);
+            margin-bottom: 0.25rem;
+        }
+        .cookie-banner-text p {
+            font-size: 0.85rem;
+            color: var(--color-text-muted);
+            line-height: 1.5;
+        }
+        .cookie-banner-text a {
+            color: var(--color-primary-mid);
+            text-decoration: underline;
+            cursor: pointer;
+        }
+        .cookie-banner-actions {
+            display: flex;
+            gap: 0.75rem;
+            flex-shrink: 0;
+        }
+        .cookie-btn {
+            padding: 0.75rem 1.75rem;
+            border-radius: var(--radius-sm);
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            font-family: var(--font-body);
+        }
+        .cookie-btn.accept {
+            background: linear-gradient(135deg, var(--color-primary-mid), var(--color-primary-light));
+            color: white;
+        }
+        .cookie-btn.accept:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+        .cookie-btn.decline {
+            background: transparent;
+            color: var(--color-text-muted);
+            border: 1px solid var(--color-border);
+        }
+        .cookie-btn.decline:hover { border-color: var(--color-primary-mid); color: var(--color-primary); }
 
         /* ANIMATIONS */
         .animate-on-scroll {
@@ -917,6 +1063,7 @@
             .hero-visual { max-height: 450px; aspect-ratio: 16/10; }
             .coop-grid { grid-template-columns: repeat(2, 1fr); }
             .footer-content { grid-template-columns: 1fr 1fr; }
+            .header-contacts { display: none; }
         }
         @media (max-width: 768px) {
             .nav-links, .btn-contact { display: none; }
@@ -934,8 +1081,7 @@
             .hero-visual { display: none; }
             .bg-watermark { width: 300px; height: 300px; }
             .corner-accent { display: none; }
-            .marquee-item { font-size: 1rem; }
-            .categories, .cooperation, .cta-section { padding: 4rem 0; }
+            .categories, .cooperation, .why-us, .cta-section { padding: 4rem 0; }
             .stats { padding: 3rem 0; }
             .section-header { padding: 0 1.25rem; margin-bottom: 2.5rem; }
             .section-header h2 { font-size: 2rem; }
@@ -948,6 +1094,7 @@
             .coop-grid { grid-template-columns: 1fr; gap: 1rem; padding: 0 1.25rem; }
             .coop-card { padding: 2rem 1.5rem; }
             .coop-number { font-size: 3rem; }
+            .why-grid { grid-template-columns: 1fr; padding: 0 1.25rem; }
             .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 0; padding: 0 1.25rem; }
             .stat-item { padding: 1.5rem 1rem; }
             .stat-item:nth-child(1)::after, .stat-item:nth-child(2)::after { display: block; }
@@ -961,14 +1108,25 @@
             footer { padding: 3rem 0 2rem; }
             .footer-content { grid-template-columns: 1fr; gap: 2rem; padding: 0 1.25rem; }
             .footer-col h4 { margin-bottom: 1rem; }
-            .footer-bottom { padding: 1.5rem 1.25rem 0; }
+            .footer-bottom { padding: 1.5rem 1.25rem 0; flex-direction: column; text-align: center; }
             
-            .about-modal { padding: 1rem; }
-            .about-modal-header { padding: 2rem 1.5rem 1.5rem; }
-            .about-modal-header h2 { font-size: 1.75rem; }
-            .about-modal-body { padding: 1.5rem; }
+            .doc-modal { padding: 0.5rem; }
+            .doc-modal-header { padding: 1.75rem 1.5rem 1.5rem; }
+            .doc-modal-header h2 { font-size: 1.5rem; }
+            .doc-modal-body { padding: 1.5rem; }
             .about-modal-bg-logo { width: 250px !important; }
             .about-industries { grid-template-columns: 1fr; }
+
+            .cookie-banner {
+                bottom: 0.75rem;
+                width: calc(100% - 1rem);
+                padding: 1.25rem 1.25rem;
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 1rem;
+            }
+            .cookie-banner-actions { width: 100%; }
+            .cookie-btn { flex: 1; }
         }
         @media (max-width: 380px) {
             .hero h1 { font-size: 1.75rem; }
@@ -998,6 +1156,16 @@
                     <li><a href="#contacts">Контакты</a></li>
                 </ul>
             </nav>
+            <div class="header-contacts">
+                <a href="tel:+74953638262" class="header-contact-link">
+                    <span class="icon">📞</span>
+                    <span>+7 (495) 363-82-62</span>
+                </a>
+                <a href="mailto:info@i-gran.ru" class="header-contact-link">
+                    <span class="icon">✉️</span>
+                    <span>info@i-gran.ru</span>
+                </a>
+            </div>
             <a href="#contact" class="btn-contact">Связаться</a>
             <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Меню">
                 <span></span><span></span><span></span>
@@ -1015,21 +1183,21 @@
         <div class="mobile-menu-contact">
             <a href="#contact" class="btn-contact mobile-link">Связаться</a>
         </div>
-        <div class="mobile-menu-footer">© 2026 ООО "Gran"</div>
+        <div class="mobile-menu-footer">© 2026 ООО «Гран»</div>
     </div>
 
-    <!-- ABOUT MODAL -->
-    <div class="about-modal" id="aboutModal">
-        <div class="about-modal-content">
+    <!-- МОДАЛЬНОЕ ОКНО: О КОМПАНИИ -->
+    <div class="doc-modal" id="aboutModal">
+        <div class="doc-modal-content">
             <img src="logo.svg" alt="" class="about-modal-bg-logo">
-            <div class="about-modal-header">
-                <button class="about-modal-close" id="aboutModalClose">&times;</button>
-                <h2>О компании GRAN</h2>
+            <div class="doc-modal-header">
+                <button class="doc-modal-close" data-close="aboutModal">&times;</button>
+                <h2>О компании ГРАН</h2>
                 <div class="tagline">To be on the top! Успех начинается с качественных компонентов!</div>
             </div>
-            <div class="about-modal-body">
+            <div class="doc-modal-body">
                 <h3>Ваш стратегический партнёр</h3>
-                <p>ООО ГРАН — поставщик и производитель полуфабрикатов и сырья для ведущих отраслей промышленности. Мы являемся патриотом страны и нацелены на социально важную задачу — участие в поддержании здоровья населения посредством продвижения здорового образа жизни, разработки и поставки качественных полезных продуктов.</p>
+                <p>ООО «Гран» — поставщик и производитель полуфабрикатов и сырья для ведущих отраслей промышленности. Компания ориентирована на социально важную задачу — участие в поддержании здоровья населения посредством продвижения здорового образа жизни, разработки и поставки качественных полезных продуктов.</p>
                 
                 <h3>Отрасли, которые мы обслуживаем</h3>
                 <div class="about-industries">
@@ -1042,28 +1210,28 @@
 
                 <h3>Что мы поставляем</h3>
                 <ul>
-                    <li>Активы: аминокислоты, витамины, экстракты, минералы, премиксы</li>
-                    <li>Вспомогательное сырьё: повидоны, МКЦ, маннитол и др.</li>
-                    <li>Широкий ассортимент из большинства групп ингредиентов</li>
-                    <li>Продукция со строгими стандартами качества и безопасности</li>
-                    <li>Редкие и уникальные компоненты и композиции</li>
-                    <li>Бленды и премиксы по техническому заданию</li>
+                    <li>Активы: аминокислоты, витамины, экстракты, минералы, премиксы.</li>
+                    <li>Вспомогательное сырьё: повидоны, МКЦ, маннитол и другие.</li>
+                    <li>Широкий ассортимент из большинства групп ингредиентов.</li>
+                    <li>Продукция со строгими стандартами качества и безопасности.</li>
+                    <li>Редкие и уникальные компоненты и композиции.</li>
+                    <li>Бленды и премиксы по техническому заданию.</li>
                 </ul>
 
                 <h3>Клиентский сервис</h3>
                 <ul>
-                    <li>Персональный менеджер, сопровождающий все этапы работы</li>
-                    <li>Отлаженная система логистики — точные и своевременные поставки</li>
-                    <li>Персональный подход и оперативное решение любых запросов</li>
-                    <li>Консультации и помощь на всех этапах производства</li>
-                    <li>Разработка рецептуры, технологии и технологической документации</li>
+                    <li>Персональный менеджер, сопровождающий все этапы работы.</li>
+                    <li>Отлаженная система логистики — точные и своевременные поставки.</li>
+                    <li>Персональный подход и оперативное решение любых запросов.</li>
+                    <li>Консультации и помощь на всех этапах производства.</li>
+                    <li>Разработка рецептуры, технологии и технологической документации.</li>
                 </ul>
 
                 <h3>Почему мы</h3>
                 <ul>
-                    <li>Мы работаем для вас</li>
-                    <li>ГРАН — это оптимальный ассортимент сырья и полупродуктов для промышленности</li>
-                    <li>Наши приоритеты — высокое качество продукции, оперативность поставок и гибкое ценообразование</li>
+                    <li>Мы работаем для вас.</li>
+                    <li>Гран — это оптимальный ассортимент сырья и полупродуктов для промышленности.</li>
+                    <li>Наши приоритеты — высокое качество продукции, оперативность поставок и гибкое ценообразование.</li>
                 </ul>
 
                 <h3>Контакты</h3>
@@ -1076,12 +1244,141 @@
                         <span class="about-contact-icon">✉️</span>
                         <span class="about-contact-text">info@i-gran.ru</span>
                     </a>
-                    <a href="https://i-gran.ru/" target="_blank" rel="noopener" class="about-contact-link">
-                        <span class="about-contact-icon">🌐</span>
-                        <span class="about-contact-text">i-gran.ru</span>
-                    </a>
+                </div>
+
+                <div class="about-legal">
+                    <h4>Реквизиты компании</h4>
+                    <p><strong>ООО «Гран»</strong></p>
+                    <p>ИНН: 2635267032 / КПП: 263501001</p>
+                    <p>ОГРН: 1252600013390</p>
+                    <p>Адрес: Московская область, г. Мытищи, проезд Воронина, д. 15, стр. 1</p>
+                    <p>График работы: Пн–Пт: 9:00–18:00</p>
                 </div>
             </div>
+        </div>
+    </div>
+
+    <!-- МОДАЛЬНОЕ ОКНО: ПОЛЬЗОВАТЕЛЬСКОЕ СОГЛАШЕНИЕ -->
+    <div class="doc-modal" id="agreementModal">
+        <div class="doc-modal-content">
+            <div class="doc-modal-header">
+                <button class="doc-modal-close" data-close="agreementModal">&times;</button>
+                <h2>Пользовательское соглашение</h2>
+            </div>
+            <div class="doc-modal-body">
+                <p>Перед началом использования Сайта (адрес сайта: https://www.i-gran.ru, далее по тексту – Сайт), пожалуйста, ознакомьтесь с условиями настоящего Пользовательского соглашения. Факт использования Сайта любым способом (как намеренным, так и непреднамеренным) признаётся акцептом, то есть полным и безоговорочным согласием Пользователя использовать Сайт на изложенных ниже условиях. Использование Сайта допустимо исключительно на условиях настоящего Пользовательского соглашения. Если Пользователь не принимает условия Пользовательского соглашения в полном объёме, он не вправе использовать Сайт в каких-либо целях.</p>
+
+                <h3>1. Порядок использования Сайта</h3>
+                <p>1.1. Пользователь обязуется использовать Сайт только в пределах тех прав и теми способами, которые предусмотрены настоящим Пользовательским соглашением.</p>
+                <p>1.2. Исключительное право на настоящий Сайт принадлежит ООО «Гран», ОГРН 1252600013390, ИНН/КПП 2635267032/263501001 (далее — ООО «Гран»).</p>
+                <p>1.3. Данное Пользовательское соглашение регламентирует использование Сайта.</p>
+                <p>1.4. ООО «Гран» предоставляет Пользователю право использовать Сайт, сервисы Сайта по их прямому назначению, в том числе путём осуществления доступа к Сайту с помощью персональных компьютеров и мобильных устройств, и использования явных функций Сайта на условиях безвозмездной простой (неисключительной) лицензии на территории доступа к Сайту, на срок, в течение которого Сайт и его функции остаются доступны для Пользователя.</p>
+                <p>1.5. ООО «Гран» обладает исключительным правом на все материалы, размещённые на Сайте, и/или имеет разрешение правообладателя на использование таких материалов на Сайте и/или использует их в соответствии с законодательством РФ. ООО «Гран» также является правообладателем товарных знаков, знаков обслуживания, коммерческих обозначений, логотипов и доменных имён, используемых на Сайте.</p>
+                <p>1.6. Пользователи Сайта вправе просматривать, копировать, цитировать информацию, содержащуюся на Сайте, распечатывать страницы Сайта с информацией на бумажном носителе, если такое использование информации осуществляется исключительно в личных, информационных, некоммерческих целях и при условии сохранения всех знаков охраны авторского права, смежных прав, товарных знаков и иных уведомлений об авторстве и со ссылкой на Сайт. Любые формы распространения или размещения в широком доступе какого-либо содержания Сайта без предварительного письменного согласия ООО «Гран» запрещены.</p>
+                <p>1.7. Любое использование в коммерческих целях или изменение опубликованных на Сайте материалов является нарушением прав ООО «Гран» на результаты интеллектуальной деятельности и средства индивидуализации и может привести к применению в отношении правонарушителя мер ответственности, предусмотренных, в том числе законодательством Российской Федерации.</p>
+                <p>1.8. Использование Сайта осуществляется в соответствии с законодательством Российской Федерации и иных применимых правил. Любые вопросы, касающиеся данного Сайта, можно направлять на электронный адрес ООО «Гран»: info@i-gran.ru.</p>
+
+                <h3>2. Конфиденциальность</h3>
+                <p>2.1. ООО «Гран» может использовать персональную информацию пользователей Сайта на основании Политики конфиденциальности и в связи с предоставлением им услуг и соответствующей информации, ответов на запросы.</p>
+
+                <h3>3. Ограничение ответственности</h3>
+                <p>3.1. Информация, содержащаяся на Сайте, предоставлена исключительно в информационных целях.</p>
+                <p>3.2. ООО «Гран» не может гарантировать бесперебойный и безотказный доступ к Сайту и ни при каких условиях не несёт ответственность за возможные убытки, возникшие у пользователей Сайта в связи с его использованием.</p>
+                <p>3.3. Сайт предоставляется «как есть», ООО «Гран» не несёт ответственности за точное соответствие Сайта требованиям Пользователя.</p>
+                <p>3.4. Пользователь самостоятельно несёт ответственность за любые возможные негативные последствия использования информации, полученной Пользователем с использованием Сайта.</p>
+
+                <h3>4. Прочие условия</h3>
+                <p>4.1. Настоящее Соглашение может быть изменено ООО «Гран» без какого-либо специального уведомления; новая редакция Соглашения вступает в силу с момента её размещения в сети Интернет по указанному в настоящем пункте адресу, если иное не предусмотрено новой редакцией Соглашения.</p>
+                <p>4.2. Настоящее Пользовательское соглашение регулируется и толкуется в соответствии с законодательством Российской Федерации. По всем вопросам, не урегулированным настоящим Пользовательским соглашением, стороны руководствуются действующим законодательством Российской Федерации.</p>
+                <p>4.3. Если по каким-либо причинам одно или несколько условий настоящего Пользовательского соглашения будут признаны недействительными или не имеющими юридической силы, это не окажет влияния на действительность или применимость остальных условий Соглашения.</p>
+                <p>4.4. Настоящее Соглашение может быть в любой момент расторгнуто Пользователем посредством направления ООО «Гран» уведомления о расторжении в письменной форме. ООО «Гран» вправе расторгнуть Соглашение в одностороннем порядке, уведомив Пользователя о расторжении посредством Сайта.</p>
+                <p>4.5. В случае если в настоящее Соглашение были внесены какие-либо изменения, с которыми Пользователь не согласен, он обязан прекратить использование Сайта.</p>
+                <p>4.6. Все вопросы, предложения и/или претензии, связанные с использованием/невозможностью использования Сайта, а также возможным нарушением законодательства и/или прав третьих лиц, должны направляться через форму обратной связи по адресу: info@i-gran.ru.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- МОДАЛЬНОЕ ОКНО: ПОЛИТИКА ПДН -->
+    <div class="doc-modal" id="privacyModal">
+        <div class="doc-modal-content">
+            <div class="doc-modal-header">
+                <button class="doc-modal-close" data-close="privacyModal">&times;</button>
+                <h2>Политика в отношении обработки персональных данных</h2>
+            </div>
+            <div class="doc-modal-body">
+                <h3>1. Общие положения</h3>
+                <p>1.1. Настоящая Политика в отношении обработки персональных данных (далее — «Политика») разработана Обществом с ограниченной ответственностью «Гран», ОГРН 1252600013390, ИНН/КПП 2635267032/263501001 (далее — «Оператор», ОРГАНИЗАЦИЯ) во исполнение требований пункта 2 части 1 статьи 18.1 Федерального закона от 27.07.2006 № 152-ФЗ «О персональных данных» (далее — «Закон о персональных данных») в целях обеспечения защиты прав и свобод человека и гражданина при обработке его персональных данных, в том числе защиты прав на неприкосновенность частной жизни, личную и семейную тайну.</p>
+                <p>1.2. Настоящая Политика действует в отношении следующих категорий субъектов персональных данных, которые обрабатывает Оператор: работники ОРГАНИЗАЦИИ, соискатели на вакантные должности ОРГАНИЗАЦИИ, контрагенты и представители контрагентов по гражданско-правовым договорам, посетители сайта.</p>
+                <p>1.3. Основные понятия, используемые в Политике:</p>
+                <ul>
+                    <li><strong>Персональные данные (ПД)</strong> — любая информация, относящаяся к прямо или косвенно определённому или определяемому физическому лицу (субъекту персональных данных).</li>
+                    <li><strong>Оператор персональных данных</strong> — ООО «Гран», самостоятельно или совместно с другими лицами организующее и (или) осуществляющее обработку персональных данных.</li>
+                    <li><strong>Обработка персональных данных</strong> — любое действие (операция) или совокупность действий (операций) с персональными данными: сбор, запись, систематизация, накопление, хранение, уточнение (обновление, изменение), извлечение, использование, передача (распространение, предоставление, доступ), обезличивание, блокирование, удаление, уничтожение.</li>
+                    <li><strong>Автоматизированная обработка ПД</strong> — обработка персональных данных с помощью средств вычислительной техники.</li>
+                    <li><strong>Распространение ПД</strong> — действия, направленные на раскрытие персональных данных неопределённому кругу лиц.</li>
+                    <li><strong>Предоставление ПД</strong> — действия, направленные на раскрытие персональных данных определённому лицу или определённому кругу лиц.</li>
+                    <li><strong>Блокирование ПД</strong> — временное прекращение обработки персональных данных.</li>
+                    <li><strong>Уничтожение ПД</strong> — действия, в результате которых становится невозможным восстановить содержание персональных данных.</li>
+                    <li><strong>Обезличивание ПД</strong> — действия, в результате которых становится невозможным без использования дополнительной информации определить принадлежность ПД конкретному субъекту.</li>
+                    <li><strong>Сайт</strong> — совокупность программ для электронных вычислительных машин и иной информации, доступ к которой обеспечивается посредством информационно-телекоммуникационной сети «Интернет».</li>
+                </ul>
+                <p>1.4. Основные права и обязанности Оператора определяются Законом о персональных данных. Оператор обязан организовывать обработку персональных данных в соответствии с требованиями Закона, отвечать на обращения и запросы субъектов ПД, сообщать в Роскомнадзор необходимую информацию по запросу этого органа в течение 30 дней с даты получения такого запроса.</p>
+                <p>1.5. Субъект персональных данных имеет право: получать информацию, касающуюся обработки его ПД; требовать уточнения его ПД, их блокирования или уничтожения в случае, если персональные данные являются неполными, устаревшими, неточными, незаконно полученными или не являются необходимыми для заявленной цели обработки; обжаловать в Роскомнадзоре или в судебном порядке неправомерные действия или бездействие Оператора при обработке его ПД. Указанные права могут быть реализованы путём обращения к Оператору по электронной почте: info@i-gran.ru.</p>
+                <p>1.6. Ответственность за нарушение требований законодательства РФ и локальных актов Оператора в сфере обработки и защиты персональных данных определяется в соответствии с законодательством Российской Федерации.</p>
+
+                <h3>2. Принципы обработки персональных данных</h3>
+                <p>2.1. Обработка ПД осуществляется в соответствии с требованиями законодательства РФ и на основе принципов: законности; ограничения обработки достижением конкретных, заранее определённых и законных целей; недопущения обработки ПД, несовместимой с целями сбора; обработки только тех ПД, которые отвечают целям их обработки; соответствия содержания и объёма обрабатываемых ПД заявленным целям; недопущения обработки избыточных ПД; обеспечения точности, достаточности и актуальности ПД; уничтожения либо обезличивания ПД по достижении целей обработки.</p>
+
+                <h3>3. Правовые основания обработки персональных данных</h3>
+                <p>3.1. Правовым основанием обработки ПД является совокупность нормативных правовых актов: Конституция РФ; Федеральный закон от 27.07.2006 № 152-ФЗ «О персональных данных»; Трудовой кодекс РФ; Гражданский кодекс РФ; Налоговый кодекс РФ; Федеральный закон от 06.12.2011 № 402-ФЗ «О бухгалтерском учёте»; иные нормативные правовые акты; локальные нормативные акты Оператора; согласие Субъекта персональных данных.</p>
+
+                <h3>4. Цели и условия обработки персональных данных</h3>
+                <p>4.1–4.2. Обработка ПД ограничивается достижением конкретных, заранее определённых и законных целей. Содержание и объём обрабатываемых ПД должны соответствовать заявленным целям обработки.</p>
+                <p>4.3. Оператор может обрабатывать ПД следующих категорий субъектов: работники ОРГАНИЗАЦИИ, соискатели, контрагенты и представители контрагентов, посетители сайта.</p>
+                <p>4.3.1. К ПД работников относятся: фамилия, имя, отчество; дата и место рождения; гражданство; адрес регистрации и фактического проживания; документы об образовании; профессия и должность; реквизиты паспорта; контактный телефон; адрес электронной почты; сведения о доходах, стаже, трудовой книжке; ИНН, СНИЛС; сведения о семейном положении и детях; сведения воинского учёта; номер расчётного счёта; сведения о состоянии здоровья; видеозапись; данные, собираемые на сайте посредством агрегаторов статистики.</p>
+                <p>4.3.2–4.3.3. К ПД соискателей и контрагентов относятся: фамилия, имя, отчество; дата рождения; гражданство; адреса; реквизиты паспорта; контактный телефон; адрес электронной почты; СНИЛС; сведения о местах работы и рекомендации.</p>
+                <p>4.3.4. К ПД посетителей сайта относятся: сведения, указанные в п. 9.2 Политики; IP-адрес посетителя; при заполнении электронной формы на Сайте — фамилия, имя, отчество, контактный телефон, адрес электронной почты, сведения о компании и иные данные, указанные в форме.</p>
+                <p>4.4–4.7. Все ПД субъекта Оператор получает только от него самого. ПД являются конфиденциальной информацией. Генеральным директором определяются лица, ответственные за обработку ПД.</p>
+
+                <h3>5. Порядок сбора и хранения персональных данных</h3>
+                <p>5.1. При сборе ПД Оператор обеспечивает запись, систематизацию, накопление, хранение, уточнение, извлечение ПД граждан РФ с использованием баз данных, находящихся на территории Российской Федерации.</p>
+                <p>5.2–5.7. Оператор осуществляет хранение ПД в форме, позволяющей определить субъекта, не дольше, чем этого требуют цели обработки. Обработка осуществляется неавтоматизированным, автоматизированным и смешанным способами. Оператор не раскрывает третьим лицам и не распространяет ПД без согласия субъекта, если иное не предусмотрено федеральным законодательством РФ.</p>
+
+                <h3>6. Безопасность персональных данных</h3>
+                <p>6.1–6.2. Для обеспечения безопасности ПД Оператор принимает необходимые и достаточные правовые, организационные и технические меры для защиты ПД от неправомерного или случайного доступа, уничтожения, изменения, блокирования, копирования, предоставления, распространения согласно ФЗ № 152. Приняты локальные акты по вопросам безопасности ПД; работники ознакомлены с настоящей Политикой.</p>
+
+                <h3>7. Защита персональных данных</h3>
+                <p>7.1. Оператор определяет угрозы безопасности ПД, принимает локальные нормативные акты, назначает ответственных лиц, создаёт необходимые условия для работы с ПД, организует учёт документов, хранение ПД в условиях, исключающих неправомерный доступ, и обучение работников.</p>
+
+                <h3>8. Актуализация, исправление, удаление и уничтожение ПД, ответы на запросы субъектов</h3>
+                <p>8.1. Сведения об обработке ПД предоставляются Субъекту при обращении либо получении запроса. Для получения информации субъект может направить письменный запрос по электронной почте info@i-gran.ru.</p>
+                <p>8.2–8.3. В случае выявления неточных или неправомерно обрабатываемых ПД Оператор осуществляет их блокирование и уточнение в течение семи рабочих дней.</p>
+                <p>8.4. При достижении целей обработки либо отзыве согласия ПД подлежат уничтожению в течение 30 дней, за исключением случаев, предусмотренных законодательством РФ.</p>
+
+                <h3>9. Условия обработки ПД и применения иных технологий отслеживания поведения</h3>
+                <p>9.1. Передача ПД посетителей сайта при обработке в аналитических целях сторонними сервисами (включая систему аналитики «Яндекс.Метрика») осуществляется путём их предоставления определённому кругу лиц или открытия санкционированного доступа к ним.</p>
+                <p>9.2. Сторонние сервисы (включая «Яндекс.Метрика») в аналитических целях обрабатывают следующие ПД посетителей: пол; возраст; географическое (общее) местоположение; источники переходов на сайт; ключевые фразы, по которым пользователи переходят на сайт; показатели отказов; время пребывания на сайте; глубину просмотра; кликабельность объявлений; конверсию.</p>
+                <p>9.3. Специальные инструменты платформы, на которой создан сайт Оператора, в аналитических целях обрабатывают: IP-адрес устройств; общее местоположение; данные об устройстве и браузере; дату и время использования; зарегистрированную активность (сеансы, клики, движение мыши); веб-маяки.</p>
+
+                <h3>10. Ссылки на сайты третьих лиц</h3>
+                <p>10.1. На сайте могут быть размещены ссылки на сторонние сайты и службы, которые не контролируются Оператором. Оператор не несёт ответственности за безопасность или конфиденциальность любой информации, собираемой сторонними сайтами или службами.</p>
+
+                <h3>11. Заключительные положения</h3>
+                <p>11.1. Во исполнение требований ч. 2 ст. 18.1 Закона о персональных данных настоящая Политика находится по адресу местонахождения Оператора, а также публикуется в свободном доступе в информационно-телекоммуникационной сети «Интернет» на сайте Оператора.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- COOKIE BANNER -->
+    <div class="cookie-banner" id="cookieBanner">
+        <div class="cookie-banner-icon">🍪</div>
+        <div class="cookie-banner-text">
+            <h4>Сайт собирает файлы Cookie</h4>
+            <p>Мы используем файлы Cookie и системы веб-аналитики (Яндекс.Метрика) для улучшения работы сайта. Продолжая использовать сайт, вы соглашаетесь с обработкой данных. Подробнее — в <a data-open="privacyModal">Политике в отношении обработки персональных данных</a>.</p>
+        </div>
+        <div class="cookie-banner-actions">
+            <button class="cookie-btn accept" id="cookieAccept">Принять</button>
+            <button class="cookie-btn decline" id="cookieDecline">Отклонить</button>
         </div>
     </div>
 
@@ -1094,7 +1391,7 @@
             
             <div class="hero-content">
                 <div class="animate-on-scroll">
-                    <h1>Оптовые поставки <span class="accent">премиум</span> сырья</h1>
+                    <h1>Оптовые поставки <span class="accent">сырья и ингредиентов</span></h1>
                     <p class="hero-description">Поставщик и производитель полуфабрикатов и сырья для пищевой, фармацевтической, косметической промышленности и производства спортпитания.</p>
                     <div class="hero-buttons">
                         <a href="catalog.html" class="btn btn-primary">Продукция</a>
@@ -1129,18 +1426,6 @@
                 <div class="marquee-item">Гарантия качества</div>
                 <div class="marquee-item">Доставка по СНГ</div>
                 <div class="marquee-item">Персональный менеджер</div>
-                <div class="marquee-item">Прямые контракты</div>
-                <div class="marquee-item">Гарантия качества</div>
-                <div class="marquee-item">Доставка по СНГ</div>
-                <div class="marquee-item">Персональный менеджер</div>
-                <div class="marquee-item">Прямые контракты</div>
-                <div class="marquee-item">Гарантия качества</div>
-                <div class="marquee-item">Доставка по СНГ</div>
-                <div class="marquee-item">Персональный менеджер</div>
-                <div class="marquee-item">Прямые контракты</div>
-                <div class="marquee-item">Гарантия качества</div>
-                <div class="marquee-item">Доставка по СНГ</div>
-                <div class="marquee-item">Персональный менеджер</div>
             </div>
         </div>
 
@@ -1149,7 +1434,7 @@
             <div class="bg-watermark"></div>
             
             <div class="section-header animate-on-scroll">
-                <h5>Наш ассортимент</h5>
+                <span class="subtitle">Наш ассортимент</span>
                 <h2>Категории продукции</h2>
                 <p>Широкий выбор сырья и материалов для различных отраслей промышленности</p>
             </div>
@@ -1182,24 +1467,51 @@
             <div class="bg-watermark"></div>
             
             <div class="section-header animate-on-scroll">
-                <h5>Почему мы</h5>
-                <h2>Сотрудничество с Gran</h2>
+                <span class="subtitle">Почему мы</span>
+                <h2>Сотрудничество с Гран</h2>
             </div>
             <div class="coop-grid">
                 <div class="coop-card animate-on-scroll">
                     <div class="coop-number">01</div>
                     <h3>Прямые контракты</h3>
-                    <p>Работаем напрямую с производителями — лучшая цена и гарантия качества</p>
+                    <p>Работаем напрямую с производителями — лучшая цена и гарантия качества.</p>
                 </div>
                 <div class="coop-card animate-on-scroll delay-1">
                     <div class="coop-number">02</div>
                     <h3>Логистика под ключ</h3>
-                    <p>Доставка по России и СНГ, таможенное оформление, складское хранение</p>
+                    <p>Доставка по России и СНГ, таможенное оформление, складское хранение.</p>
                 </div>
                 <div class="coop-card animate-on-scroll delay-2">
                     <div class="coop-number">03</div>
                     <h3>Сертификация</h3>
-                    <p>Полный пакет документов: паспорта качества, сертификаты ГОСТ и ISO</p>
+                    <p>Полный пакет документов: паспорта качества, сертификаты ГОСТ и ISO.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="why-us">
+            <div class="bg-pattern"></div>
+            
+            <div class="section-header animate-on-scroll">
+                <span class="subtitle">Наши преимущества</span>
+                <h2>Почему выбирают нас</h2>
+            </div>
+            <div class="why-grid">
+                <div class="why-card animate-on-scroll">
+                    <h3>Высокое качество</h3>
+                    <p>Вся продукция соответствует строгим стандартам качества и безопасности. Сертификаты ГОСТ и ISO.</p>
+                </div>
+                <div class="why-card animate-on-scroll delay-1">
+                    <h3>Оперативность поставок</h3>
+                    <p>Отлаженная система логистики обеспечивает точные и своевременные поставки по всей России и СНГ.</p>
+                </div>
+                <div class="why-card animate-on-scroll delay-2">
+                    <h3>Гибкое ценообразование</h3>
+                    <p>Индивидуальный подход к каждому клиенту. Специальные условия для постоянных партнёров.</p>
+                </div>
+                <div class="why-card animate-on-scroll delay-3">
+                    <h3>Техническая поддержка</h3>
+                    <p>Разработка рецептуры, технологии и технологической документации под ваши задачи.</p>
                 </div>
             </div>
         </section>
@@ -1211,7 +1523,7 @@
                 <div class="cta-content">
                     <h2>Начнём сотрудничество?</h2>
                     <p>Получите коммерческое предложение</p>
-                    <a href="mailto:sale@i-gran.ru" class="btn btn-primary">Отправить запрос</a>
+                    <a href="mailto:info@i-gran.ru" class="btn btn-primary">Отправить запрос</a>
                 </div>
             </div>
         </section>
@@ -1221,7 +1533,14 @@
         <div class="footer-content">
             <div class="footer-col">
                 <div class="logo" style="margin-bottom: 1rem;">GRAN</div>
-                <p style="font-size: 0.9rem;">Надёжный B2B-партнёр для производственных предприятий с 2014 года</p>
+                <p style="font-size: 0.9rem;">Надёжный B2B-партнёр для производственных предприятий с 2014 года.</p>
+                <div class="footer-legal">
+                    <p><strong>ООО «Гран»</strong></p>
+                    <p>ИНН: 2635267032 / КПП: 263501001</p>
+                    <p>ОГРН: 1252600013390</p>
+                    <p>Адрес: Московская область, г. Мытищи, проезд Воронина, д. 15, стр. 1</p>
+                    <p>Пн–Пт: 9:00–18:00</p>
+                </div>
             </div>
             <div class="footer-col">
                 <h4>Навигация</h4>
@@ -1229,25 +1548,33 @@
                     <li><a href="#cooperation">Сотрудничество</a></li>
                     <li><a href="catalog.html">Продукция</a></li>
                     <li><a id="footerAboutBtn">О компании</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
                 </ul>
             </div>
             <div class="footer-col">
                 <h4>Контакты</h4>
                 <ul>
-                    <li><a href="mailto:info@i-gran.ru">info@i-gran.ru</a></li>
-                    <li><a href="tel:+74953638262">+7 (495) 363-82-62</a></li>
+                    <li><a href="tel:+74953638262" class="footer-contact"><span class="icon">📞</span><span>+7 (495) 363-82-62</span></a></li>
+                    <li><a href="mailto:info@i-gran.ru" class="footer-contact"><span class="icon">✉️</span><span>info@i-gran.ru</span></a></li>
+                    <li><a href="https://t.me/igran" target="_blank" rel="noopener" class="footer-contact"><span class="icon">💬</span><span>Telegram</span></a></li>
+                    <li><span class="footer-contact" style="opacity:0.7;"><span class="icon">📱</span><span>MAX (скоро)</span></span></li>
                 </ul>
             </div>
             <div class="footer-col">
-                <h4>Адрес</h4>
+                <h4>Документы</h4>
                 <ul>
-                    <li>Москва, Россия</li>
-                    <li>Пн-Пт: 9:00 — 19:00</li>
+                    <li><a data-open="agreementModal">Пользовательское соглашение</a></li>
+                    <li><a data-open="privacyModal">Политика обработки ПДн</a></li>
+                    <li><a data-open="privacyModal">Обработка файлов Cookie</a></li>
                 </ul>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>© 2026 ООО "Gran". Все права защищены.</p>
+            <p>© 2026 ООО «Гран». Все права защищены. Сайт использует файлы Cookie и сервис веб-аналитики Яндекс.Метрика.</p>
+            <div class="footer-bottom-links">
+                <a data-open="agreementModal">Пользовательское соглашение</a>
+                <a data-open="privacyModal">Политика ПДн</a>
+            </div>
         </div>
     </footer>
 
@@ -1258,73 +1585,114 @@
             header.classList.toggle('scrolled', window.scrollY > 50);
         });
 
+        // Mobile menu
         const mobileMenuBtn = document.getElementById('mobileMenuBtn');
         const mobileMenu = document.getElementById('mobileMenu');
-        const mobileLinks = document.querySelectorAll('.mobile-link');
-
         function toggleMobileMenu() {
             mobileMenuBtn.classList.toggle('active');
             mobileMenu.classList.toggle('active');
             document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
         }
-
         mobileMenuBtn.addEventListener('click', toggleMobileMenu);
-        mobileLinks.forEach(link => {
+        document.querySelectorAll('.mobile-link').forEach(link => {
             link.addEventListener('click', () => {
-                if (link.id !== 'mobileAboutBtn') {
-                    if (mobileMenu.classList.contains('active')) toggleMobileMenu();
-                }
+                if (link.id !== 'mobileAboutBtn' && mobileMenu.classList.contains('active')) toggleMobileMenu();
             });
         });
 
-        const aboutModal = document.getElementById('aboutModal');
-        const aboutModalClose = document.getElementById('aboutModalClose');
-        const aboutBtns = [
-            document.getElementById('aboutBtn'),
-            document.getElementById('mobileAboutBtn'),
-            document.getElementById('heroAboutBtn'),
-            document.getElementById('footerAboutBtn')
-        ];
+        // ===== УНИВЕРСАЛЬНЫЕ МОДАЛЬНЫЕ ОКНА =====
+        const modals = document.querySelectorAll('.doc-modal');
 
-        function openAboutModal(e) {
-            if (e) e.preventDefault();
-            aboutModal.classList.add('active');
+        function openModal(id) {
+            const modal = document.getElementById(id);
+            if (!modal) return;
+            modal.classList.add('active');
             document.body.style.overflow = 'hidden';
             if (mobileMenu.classList.contains('active')) toggleMobileMenu();
         }
 
-        function closeAboutModal() {
-            aboutModal.classList.remove('active');
+        function closeAllModals() {
+            modals.forEach(m => m.classList.remove('active'));
             document.body.style.overflow = '';
         }
 
-        aboutBtns.forEach(btn => {
-            if (btn) btn.addEventListener('click', openAboutModal);
+        // Кнопки "О компании"
+        ['aboutBtn','mobileAboutBtn','heroAboutBtn','footerAboutBtn'].forEach(id => {
+            const el = document.getElementById(id);
+            if (el) el.addEventListener('click', (e) => { e.preventDefault(); openModal('aboutModal'); });
         });
 
-        aboutModalClose.addEventListener('click', closeAboutModal);
-        aboutModal.addEventListener('click', (e) => {
-            if (e.target === aboutModal) closeAboutModal();
+        // Ссылки с data-open — открывают нужное окно (Соглашение, Политика)
+        document.querySelectorAll('[data-open]').forEach(el => {
+            el.addEventListener('click', (e) => {
+                e.preventDefault();
+                openModal(el.dataset.open);
+            });
+        });
+
+        // Кнопки закрытия
+        document.querySelectorAll('.doc-modal-close').forEach(btn => {
+            btn.addEventListener('click', closeAllModals);
+        });
+        modals.forEach(modal => {
+            modal.addEventListener('click', (e) => {
+                if (e.target === modal) closeAllModals();
+            });
         });
         document.addEventListener('keydown', (e) => {
-            if (e.key === 'Escape') closeAboutModal();
+            if (e.key === 'Escape') closeAllModals();
         });
 
+        // ===== COOKIE BANNER =====
+        const cookieBanner = document.getElementById('cookieBanner');
+        const COOKIE_KEY = 'granCookieConsent';
+        if (!localStorage.getItem(COOKIE_KEY)) {
+            setTimeout(() => cookieBanner.classList.add('show'), 800);
+        }
+        document.getElementById('cookieAccept').addEventListener('click', () => {
+            localStorage.setItem(COOKIE_KEY, 'accepted');
+            cookieBanner.classList.remove('show');
+        });
+        document.getElementById('cookieDecline').addEventListener('click', () => {
+            localStorage.setItem(COOKIE_KEY, 'declined');
+            cookieBanner.classList.remove('show');
+        });
+
+        // ===== БЕСШОВНАЯ БЕГУЩАЯ СТРОКА =====
+        function initMarquee() {
+            const track = document.querySelector('.marquee-track');
+            if (!track) return;
+            if (!track.dataset.base) track.dataset.base = track.innerHTML;
+            const base = track.dataset.base;
+            let copies = 1;
+            track.innerHTML = base;
+            while (track.scrollWidth < window.innerWidth * 2 || copies % 2 !== 0) {
+                track.innerHTML += base;
+                copies++;
+            }
+        }
+        initMarquee();
+        window.addEventListener('resize', initMarquee);
+
+        // ===== КАТЕГОРИИ =====
         const categoriesGrid = document.getElementById('categoriesGrid');
         const categories = getAllCategories();
         const categoryIcons = {
-            'fatty-acids': '<circle cx="12" cy="6" r="3"/><path d="M12 9v12M9 15l6 6"/>',
-            'aphrodisiacs': '<path d="M12 2C8 2 6 6 6 9c0 4 3 9 6 13 3-4 6-9 6-13 0-3-2-7-6-7z"/><circle cx="12" cy="9" r="2"/>',
-            'sugars': '<path d="M4 12h16M4 12l4-4M4 12l4 4M20 12l-4-4M20 12l-4 4"/>',
+            'amino-acids': '<circle cx="12" cy="6" r="3"/><path d="M12 9v12M9 15l6 6"/>',
+            'peptides': '<path d="M12 2C8 2 6 6 6 9c0 4 3 9 6 13 3-4 6-9 6-13 0-3-2-7-6-7z"/><circle cx="12" cy="9" r="2"/>',
+            'premixes': '<path d="M4 12h16M4 12l4-4M4 12l4 4M20 12l-4-4M20 12l-4 4"/>',
             'enzymes': '<circle cx="12" cy="12" r="8"/><path d="M12 8v8M8 12h8"/><circle cx="18" cy="6" r="2"/><circle cx="6" cy="18" r="2"/>',
-            'premixes': '<rect x="4" y="8" width="16" height="12" rx="2"/><path d="M4 12h16M12 8v12"/>',
-            'proteins': '<circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><circle cx="8" cy="16" r="3"/><circle cx="16" cy="16" r="3"/><path d="M11 8h2M8 11v2M16 11v2M11 16h2"/>',
-            'carotenoids': '<path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10"/><path d="M12 6v6l4 2"/>',
-            'excipients': '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
-            'cosmetics': '<path d="M12 2a5 5 0 0 1 5 5c0 2-2 4-5 7-3-3-5-5-5-7a5 5 0 0 1 5-5z"/><path d="M7 14c0 3 2 5 5 8 3-3 5-5 5-8"/>',
-            'nootropics': '<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/><circle cx="12" cy="12" r="3"/>',
-            'dyes': '<path d="M4 20l4-12 4 8 4-12 4 16"/><circle cx="18" cy="6" r="2"/>',
-            'extracts': '<path d="M9 3v18M15 3v18M3 9h18M3 15h18"/><circle cx="12" cy="12" r="10"/>'
+            'extracts': '<rect x="4" y="8" width="16" height="12" rx="2"/><path d="M4 12h16M12 8v12"/>',
+            'vitamins': '<circle cx="8" cy="8" r="3"/><circle cx="16" cy="8" r="3"/><circle cx="8" cy="16" r="3"/><circle cx="16" cy="16" r="3"/><path d="M11 8h2M8 11v2M16 11v2M11 16h2"/>',
+            'minerals': '<path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10 10-4.5 10-10"/><path d="M12 6v6l4 2"/>',
+            'sugars': '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
+            'fatty-acids': '<path d="M12 2a5 5 0 0 1 5 5c0 2-2 4-5 7-3-3-5-5-5-7a5 5 0 0 1 5-5z"/><path d="M7 14c0 3 2 5 5 8 3-3 5-5 5-8"/>',
+            'carotenoids': '<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/><circle cx="12" cy="12" r="3"/>',
+            'sweeteners': '<path d="M4 20l4-12 4 8 4-12 4 16"/><circle cx="18" cy="6" r="2"/>',
+            'aphrodisiacs': '<path d="M9 3v18M15 3v18M3 9h18M3 15h18"/><circle cx="12" cy="12" r="10"/>',
+            'nootropics': '<circle cx="12" cy="12" r="8"/><path d="M12 8v8M8 12h8"/>',
+            'cosmetics': '<circle cx="12" cy="6" r="3"/><path d="M12 9v12M9 15l6 6"/>',
+            'excipients': '<rect x="4" y="8" width="16" height="12" rx="2"/><path d="M4 12h16M12 8v12"/>'
         };
 
         categoriesGrid.innerHTML = Object.keys(categories).map((catKey, i) => `
@@ -1337,52 +1705,40 @@
             </a>
         `).join('');
 
+        // Fade animations
         const fadeObserver = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('visible');
-                } else {
-                    entry.target.classList.remove('visible');
-                }
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+                else entry.target.classList.remove('visible');
             });
         }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
-
         document.querySelectorAll('.animate-on-scroll').forEach(el => fadeObserver.observe(el));
 
+        // Counters
         const counters = document.querySelectorAll('.stat-number[data-target]');
-        const counterDuration = 2000;
-
         function animateCounter(element) {
             const target = parseInt(element.getAttribute('data-target'));
             const suffix = element.getAttribute('data-suffix') || '';
             const startTime = performance.now();
-
             function update(currentTime) {
                 const elapsed = currentTime - startTime;
-                const progress = Math.min(elapsed / counterDuration, 1);
+                const progress = Math.min(elapsed / 2000, 1);
                 const eased = 1 - Math.pow(1 - progress, 3);
-                const current = Math.floor(eased * target);
-                element.textContent = current + suffix;
+                element.textContent = Math.floor(eased * target) + suffix;
                 if (progress < 1) requestAnimationFrame(update);
                 else element.textContent = target + suffix;
             }
             requestAnimationFrame(update);
         }
-
-        function resetCounter(element) {
-            const suffix = element.getAttribute('data-suffix') || '';
-            element.textContent = '0' + suffix;
-        }
-
         const counterObserver = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
                 if (entry.isIntersecting) animateCounter(entry.target);
-                else resetCounter(entry.target);
+                else entry.target.textContent = '0' + (entry.target.getAttribute('data-suffix') || '');
             });
         }, { threshold: 0.5 });
-
         counters.forEach(counter => counterObserver.observe(counter));
 
+        // Smooth scroll
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 const href = this.getAttribute('href');
@@ -1390,8 +1746,7 @@
                     e.preventDefault();
                     const target = document.querySelector(href);
                     if (target) {
-                        const offset = 80;
-                        const top = target.getBoundingClientRect().top + window.scrollY - offset;
+                        const top = target.getBoundingClientRect().top + window.scrollY - 80;
                         window.scrollTo({ top, behavior: 'smooth' });
                     }
                 }
