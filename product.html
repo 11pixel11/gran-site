@@ -356,6 +356,44 @@
         @media (hover: none) and (pointer: coarse) {
             .btn-submit:active, .add-to-cart-btn:active, .custom-order-btn:active { transform: scale(0.98); }
         }
+                /* МОБИЛЬНЫЙ ХЕДЕР — ТОНКИЙ, ОДНА СТРОКА */
+        @media (max-width: 968px) {
+            header {
+                padding: 0.5rem 0;
+            }
+            .nav-container {
+                flex-direction: row !important;
+                align-items: center;
+                justify-content: space-between;
+                gap: 0;
+                padding: 0 1.25rem;
+            }
+            .header-top {
+                flex: 1;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+            }
+            .header-bottom {
+                display: none;
+            }
+            .logo {
+                font-size: 1.4rem;
+            }
+            .mobile-menu-btn {
+                display: flex;
+                width: 40px;
+                height: 40px;
+                gap: 5px;
+                flex-shrink: 0;
+            }
+            .mobile-menu-btn span {
+                width: 22px;
+            }
+            .product-page {
+                padding-top: 70px;
+            }
+        }
     </style>
 </head>
 <body>
