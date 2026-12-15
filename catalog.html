@@ -3,12 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Каталог продукции Gran — сырьё и материалы для производственных предприятий">
-    <title>Продукция — Gran</title>
+    <meta name="description" content="Каталог продукции Гран — более 3000 позиций сырья и материалов для пищевой, фармацевтической, косметической промышленности и спортпитания.">
+    <meta name="keywords" content="сырьё для производства, аминокислоты, витамины, экстракты, премиксы, ферменты, коллаген, каталог, Гран">
+    <title>Каталог продукции — Гран</title>
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Audiowide&display=swap" rel="stylesheet">
+
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript">
+        (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
+        (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+        ym(00000000, "init", {
+            clickmap:true,
+            trackLinks:true,
+            accurateTrackBounce:true,
+            webvisor:true
+        });
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/00000000" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    <!-- /Yandex.Metrika counter -->
     
     <style>
         :root {
@@ -87,6 +106,25 @@
             cursor: pointer;
         }
         .nav-links a:hover { color: var(--color-accent); }
+
+        .header-contacts {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            margin-right: 1.5rem;
+        }
+        .header-contact-link {
+            color: rgba(240, 244, 243, 0.9);
+            text-decoration: none;
+            font-size: 0.85rem;
+            font-weight: 500;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .header-contact-link:hover { color: var(--color-accent); }
+        .header-contact-link .icon { font-size: 1rem; }
 
         .nav-actions { display: flex; align-items: center; gap: 1rem; }
 
@@ -185,10 +223,6 @@
             transition: opacity 0.4s ease, transform 0.4s ease;
         }
         .mobile-menu.active .mobile-menu-nav li { opacity: 1; transform: translateY(0); }
-        .mobile-menu.active .mobile-menu-nav li:nth-child(1) { transition-delay: 0.1s; }
-        .mobile-menu.active .mobile-menu-nav li:nth-child(2) { transition-delay: 0.2s; }
-        .mobile-menu.active .mobile-menu-nav li:nth-child(3) { transition-delay: 0.3s; }
-        .mobile-menu.active .mobile-menu-nav li:nth-child(4) { transition-delay: 0.4s; }
         .mobile-menu-nav a {
             display: block;
             font-family: var(--font-heading);
@@ -207,7 +241,7 @@
             font-size: 0.8rem; z-index: 1;
         }
 
-        /* ===== ЭЛЕГАНТНЫЙ ФОН ===== */
+        /* ФОН */
         .bg-pattern {
             position: absolute;
             inset: 0;
@@ -263,25 +297,6 @@
             text-align: center;
             position: relative;
         }
-        
-        /* Декоративный логотип в заголовке */
-        .catalog-header-logo {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            width: 180px;
-            height: 180px;
-            opacity: 0.06;
-            pointer-events: none;
-            z-index: 0;
-            animation: logoFloat 6s ease-in-out infinite;
-        }
-        @keyframes logoFloat {
-            0%, 100% { transform: translate(-50%, -50%) scale(1); }
-            50% { transform: translate(-50%, -52%) scale(1.05); }
-        }
-        
         .catalog-title-wrapper {
             position: relative;
             display: inline-flex;
@@ -290,7 +305,6 @@
             gap: 1.5rem;
             margin-bottom: 1rem;
         }
-        
         .catalog-title-line {
             width: 60px;
             height: 1px;
@@ -306,13 +320,8 @@
             background: var(--color-accent);
             border-radius: 50%;
         }
-        .catalog-title-line.left::before {
-            right: 0;
-        }
-        .catalog-title-line.right::before {
-            left: 0;
-        }
-        
+        .catalog-title-line.left::before { right: 0; }
+        .catalog-title-line.right::before { left: 0; }
         .catalog-header h1 {
             font-family: var(--font-heading);
             font-size: clamp(2.5rem, 5vw, 4rem);
@@ -393,15 +402,8 @@
             justify-content: center;
             gap: 0.75rem;
         }
-        .filter-toggle-btn:hover {
-            border-color: var(--color-primary-mid);
-            color: var(--color-primary-mid);
-        }
-        .filter-toggle-btn.active {
-            background: var(--color-primary-mid);
-            color: white;
-            border-color: var(--color-primary-mid);
-        }
+        .filter-toggle-btn:hover { border-color: var(--color-primary-mid); color: var(--color-primary-mid); }
+        .filter-toggle-btn.active { background: var(--color-primary-mid); color: white; border-color: var(--color-primary-mid); }
 
         .category-filter {
             max-width: 1400px;
@@ -434,58 +436,18 @@
             white-space: nowrap;
             flex-shrink: 0;
         }
-        .filter-btn:hover {
-            border-color: var(--color-primary-mid);
-            color: var(--color-primary-mid);
-        }
-        .filter-btn.active {
-            background: var(--color-primary-mid);
-            color: white;
-            border-color: var(--color-primary-mid);
-        }
+        .filter-btn:hover { border-color: var(--color-primary-mid); color: var(--color-primary-mid); }
+        .filter-btn.active { background: var(--color-primary-mid); color: white; border-color: var(--color-primary-mid); }
 
-        .mobile-filter-panel {
-            display: none;
-            max-width: 1400px;
-            margin: 1rem auto 0;
-            padding: 0 2rem;
-            position: relative;
-            z-index: 1;
-        }
+        .mobile-filter-panel { display: none; max-width: 1400px; margin: 1rem auto 0; padding: 0 2rem; position: relative; z-index: 1; }
         .mobile-filter-panel.active { display: block; }
-        .mobile-filter-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 0.75rem;
-            padding: 1rem 0;
-        }
+        .mobile-filter-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; padding: 1rem 0; }
 
-        .results-count {
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 1.5rem 2rem 0;
-            font-size: 0.9rem;
-            color: var(--color-text-muted);
-            position: relative;
-            z-index: 1;
-        }
-        .results-count span {
-            color: var(--color-primary-mid);
-            font-weight: 700;
-        }
+        .results-count { max-width: 1400px; margin: 0 auto; padding: 1.5rem 2rem 0; font-size: 0.9rem; color: var(--color-text-muted); position: relative; z-index: 1; }
+        .results-count span { color: var(--color-primary-mid); font-weight: 700; }
 
-        .products-section {
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 1.5rem 2rem 4rem;
-            position: relative;
-            z-index: 1;
-        }
-        .products-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-            gap: 1.5rem;
-        }
+        .products-section { max-width: 1400px; margin: 0 auto; padding: 1.5rem 2rem 4rem; position: relative; z-index: 1; }
+        .products-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
         .product-card {
             background: var(--color-surface);
             border: 1px solid var(--color-border);
@@ -507,21 +469,9 @@
             transition: transform 0.4s ease;
             z-index: 2;
         }
-        .product-card:hover::before {
-            transform: scaleX(1);
-        }
-        .product-card:hover {
-            transform: translateY(-6px);
-            box-shadow: var(--shadow-lg);
-            border-color: var(--color-primary-soft);
-        }
-        .product-card-link {
-            text-decoration: none;
-            color: inherit;
-            display: flex;
-            flex-direction: column;
-            flex: 1;
-        }
+        .product-card:hover::before { transform: scaleX(1); }
+        .product-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); border-color: var(--color-primary-soft); }
+        .product-card-link { text-decoration: none; color: inherit; display: flex; flex-direction: column; flex: 1; }
         .product-image {
             aspect-ratio: 16/10;
             background: linear-gradient(135deg, var(--color-primary-mid), var(--color-primary-light));
@@ -537,12 +487,7 @@
             inset: 0;
             background: radial-gradient(circle at 30% 30%, rgba(201, 169, 98, 0.3) 0%, transparent 60%);
         }
-        .product-image-icon {
-            font-size: 3rem;
-            color: var(--color-accent);
-            z-index: 1;
-            opacity: 0.9;
-        }
+        .product-image-icon { font-size: 3rem; color: var(--color-accent); z-index: 1; opacity: 0.9; }
         .product-category-badge {
             position: absolute;
             top: 1rem; left: 1rem;
@@ -556,42 +501,11 @@
             text-transform: uppercase;
             z-index: 2;
         }
-        .product-info {
-            padding: 1.5rem;
-            flex: 1;
-            display: flex;
-            flex-direction: column;
-        }
-        .product-name {
-            font-family: var(--font-heading);
-            font-size: 1.35rem;
-            font-weight: 700;
-            color: var(--color-primary);
-            margin-bottom: 0.75rem;
-            line-height: 1.3;
-        }
-        .product-description {
-            font-size: 0.9rem;
-            color: var(--color-text-muted);
-            margin-bottom: 1rem;
-            line-height: 1.5;
-            flex: 1;
-            font-weight: 400;
-        }
-        .product-footer {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding-top: 1rem;
-            border-top: 1px solid var(--color-border);
-            gap: 0.75rem;
-        }
-        .product-price {
-            font-family: var(--font-heading);
-            font-size: 1.35rem;
-            color: var(--color-primary-mid);
-            font-weight: 700;
-        }
+        .product-info { padding: 1.5rem; flex: 1; display: flex; flex-direction: column; }
+        .product-name { font-family: var(--font-heading); font-size: 1.35rem; font-weight: 700; color: var(--color-primary); margin-bottom: 0.75rem; line-height: 1.3; }
+        .product-description { font-size: 0.9rem; color: var(--color-text-muted); margin-bottom: 1rem; line-height: 1.5; flex: 1; font-weight: 400; }
+        .product-footer { display: flex; justify-content: space-between; align-items: center; padding-top: 1rem; border-top: 1px solid var(--color-border); gap: 0.75rem; }
+        .product-price { font-family: var(--font-heading); font-size: 1.35rem; color: var(--color-primary-mid); font-weight: 700; }
         .add-to-cart-btn {
             padding: 0.625rem 1rem;
             background: var(--color-primary-mid);
@@ -607,26 +521,11 @@
             letter-spacing: 0.05em;
             white-space: nowrap;
         }
-        .add-to-cart-btn:hover {
-            background: var(--color-primary-light);
-            transform: translateY(-2px);
-        }
-        .add-to-cart-btn.added {
-            background: var(--color-accent);
-            color: var(--color-primary);
-        }
+        .add-to-cart-btn:hover { background: var(--color-primary-light); transform: translateY(-2px); }
+        .add-to-cart-btn.added { background: var(--color-accent); color: var(--color-primary); }
 
-        .no-results {
-            text-align: center;
-            padding: 4rem 2rem;
-            color: var(--color-text-muted);
-        }
-        .no-results h3 {
-            font-family: var(--font-heading);
-            font-size: 2rem;
-            color: var(--color-primary);
-            margin-bottom: 1rem;
-        }
+        .no-results { text-align: center; padding: 4rem 2rem; color: var(--color-text-muted); }
+        .no-results h3 { font-family: var(--font-heading); font-size: 2rem; color: var(--color-primary); margin-bottom: 1rem; }
 
         /* CART MODAL */
         .cart-modal {
@@ -659,7 +558,6 @@
             transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
         }
         .cart-modal.active .cart-modal-content { transform: scale(1); }
-        
         .cart-modal-header {
             background: linear-gradient(135deg, var(--color-primary-mid), var(--color-primary-light));
             color: var(--color-bg);
@@ -682,17 +580,8 @@
             transition: var(--transition);
         }
         .cart-modal-close:hover { background: rgba(255,255,255,0.25); transform: rotate(90deg); }
-        .cart-modal-header h2 {
-            font-family: var(--font-heading);
-            font-size: 2rem;
-            font-weight: 700;
-        }
-        .cart-modal-header .cart-count {
-            font-size: 0.9rem;
-            opacity: 0.9;
-            margin-top: 0.25rem;
-        }
-        
+        .cart-modal-header h2 { font-family: var(--font-heading); font-size: 2rem; font-weight: 700; }
+        .cart-modal-header .cart-count { font-size: 0.9rem; opacity: 0.9; margin-top: 0.25rem; }
         .cart-modal-body { padding: 2rem; }
         .cart-items { margin-bottom: 2rem; }
         .cart-item {
@@ -702,62 +591,17 @@
             margin-bottom: 1rem;
             border: 1px solid var(--color-border);
         }
-        .cart-item-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            margin-bottom: 1rem;
-            gap: 1rem;
-        }
+        .cart-item-header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1rem; gap: 1rem; }
         .cart-item-info { flex: 1; }
-        .cart-item-name {
-            font-family: var(--font-heading);
-            font-weight: 700;
-            color: var(--color-primary);
-            font-size: 1.1rem;
-            margin-bottom: 0.25rem;
-            line-height: 1.3;
-        }
-        .cart-item-category {
-            font-size: 0.75rem;
-            color: var(--color-text-muted);
-            font-weight: 500;
-        }
-        .cart-item-price {
-            font-family: var(--font-heading);
-            font-weight: 700;
-            color: var(--color-primary-mid);
-            font-size: 1.1rem;
-            white-space: nowrap;
-        }
-        .cart-item-remove {
-            background: none;
-            border: none;
-            color: #c0392b;
-            cursor: pointer;
-            font-size: 1.25rem;
-            padding: 0.25rem;
-            transition: var(--transition);
-            line-height: 1;
-        }
+        .cart-item-name { font-family: var(--font-heading); font-weight: 700; color: var(--color-primary); font-size: 1.1rem; margin-bottom: 0.25rem; line-height: 1.3; }
+        .cart-item-category { font-size: 0.75rem; color: var(--color-text-muted); font-weight: 500; }
+        .cart-item-price { font-family: var(--font-heading); font-weight: 700; color: var(--color-primary-mid); font-size: 1.1rem; white-space: nowrap; }
+        .cart-item-remove { background: none; border: none; color: #c0392b; cursor: pointer; font-size: 1.25rem; padding: 0.25rem; transition: var(--transition); line-height: 1; }
         .cart-item-remove:hover { transform: scale(1.2); }
-        
-        .cart-item-controls {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 1rem;
-            padding-top: 1rem;
-            border-top: 1px solid var(--color-border);
-        }
-        .quantity-controls {
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
+        .cart-item-controls { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: 1rem; border-top: 1px solid var(--color-border); }
+        .quantity-controls { display: flex; align-items: center; gap: 0.5rem; }
         .qty-btn {
-            width: 36px;
-            height: 36px;
+            width: 36px; height: 36px;
             background: var(--color-surface);
             border: 1px solid var(--color-border);
             border-radius: var(--radius-sm);
@@ -770,15 +614,10 @@
             align-items: center;
             justify-content: center;
         }
-        .qty-btn:hover {
-            background: var(--color-primary-mid);
-            color: white;
-            border-color: var(--color-primary-mid);
-        }
+        .qty-btn:hover { background: var(--color-primary-mid); color: white; border-color: var(--color-primary-mid); }
         .qty-btn:disabled { opacity: 0.3; cursor: not-allowed; }
         .qty-input {
-            width: 70px;
-            height: 36px;
+            width: 70px; height: 36px;
             text-align: center;
             border: 1px solid var(--color-border);
             border-radius: var(--radius-sm);
@@ -788,22 +627,10 @@
             color: var(--color-text);
             background: var(--color-surface);
         }
-        .cart-item-total {
-            font-family: var(--font-heading);
-            font-weight: 700;
-            color: var(--color-primary);
-            font-size: 1rem;
-        }
-        
+        .cart-item-total { font-family: var(--font-heading); font-weight: 700; color: var(--color-primary); font-size: 1rem; }
         .cart-empty { text-align: center; padding: 3rem 2rem; color: var(--color-text-muted); }
         .cart-empty-icon { font-size: 3.5rem; margin-bottom: 1rem; opacity: 0.3; }
-        .cart-empty h3 {
-            font-family: var(--font-heading);
-            font-size: 1.5rem;
-            color: var(--color-primary);
-            margin-bottom: 0.5rem;
-        }
-        
+        .cart-empty h3 { font-family: var(--font-heading); font-size: 1.5rem; color: var(--color-primary); margin-bottom: 0.5rem; }
         .captcha-section {
             background: var(--color-bg);
             padding: 1.5rem;
@@ -811,24 +638,8 @@
             margin-bottom: 1.5rem;
             border: 1px solid var(--color-border);
         }
-        .captcha-section h4 {
-            font-family: var(--font-heading);
-            font-size: 1.1rem;
-            color: var(--color-primary);
-            margin-bottom: 0.75rem;
-            font-weight: 700;
-        }
-        .captcha-question {
-            font-size: 1.25rem;
-            font-weight: 700;
-            color: var(--color-primary);
-            margin-bottom: 1rem;
-            text-align: center;
-            padding: 1rem;
-            background: var(--color-surface);
-            border-radius: var(--radius-sm);
-            letter-spacing: 0.05em;
-        }
+        .captcha-section h4 { font-family: var(--font-heading); font-size: 1.1rem; color: var(--color-primary); margin-bottom: 0.75rem; font-weight: 700; }
+        .captcha-question { font-size: 1.25rem; font-weight: 700; color: var(--color-primary); margin-bottom: 1rem; text-align: center; padding: 1rem; background: var(--color-surface); border-radius: var(--radius-sm); letter-spacing: 0.05em; }
         .captcha-input {
             width: 100%;
             padding: 0.875rem 1rem;
@@ -840,34 +651,13 @@
             text-align: center;
             font-weight: 600;
         }
-        .captcha-error {
-            color: #c0392b;
-            font-size: 0.85rem;
-            margin-top: 0.5rem;
-            display: none;
-            text-align: center;
-            font-weight: 600;
-        }
+        .captcha-error { color: #c0392b; font-size: 0.85rem; margin-top: 0.5rem; display: none; text-align: center; font-weight: 600; }
         .captcha-error.show { display: block; }
-        
         .cart-form { margin-bottom: 1.5rem; }
-        .cart-form h4 {
-            font-family: var(--font-heading);
-            font-size: 1.1rem;
-            color: var(--color-primary);
-            margin-bottom: 1rem;
-            font-weight: 700;
-        }
+        .cart-form h4 { font-family: var(--font-heading); font-size: 1.1rem; color: var(--color-primary); margin-bottom: 1rem; font-weight: 700; }
         .form-group { margin-bottom: 1rem; }
-        .form-group label {
-            display: block;
-            font-size: 0.85rem;
-            font-weight: 600;
-            color: var(--color-text);
-            margin-bottom: 0.5rem;
-        }
-        .form-group input,
-        .form-group textarea {
+        .form-group label { display: block; font-size: 0.85rem; font-weight: 600; color: var(--color-text); margin-bottom: 0.5rem; }
+        .form-group input, .form-group textarea {
             width: 100%;
             padding: 0.875rem 1rem;
             border: 1px solid var(--color-border);
@@ -878,7 +668,6 @@
             background: var(--color-surface);
         }
         .form-group textarea { resize: vertical; min-height: 80px; }
-        
         .cart-submit {
             width: 100%;
             padding: 1rem;
@@ -895,7 +684,6 @@
             font-family: var(--font-body);
         }
         .cart-submit:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
-        
         .cart-success { display: none; text-align: center; padding: 2rem; }
         .cart-success.show { display: block; }
         .cart-success-icon {
@@ -909,12 +697,7 @@
             font-size: 2rem;
             margin: 0 auto 1rem;
         }
-        .cart-success h3 {
-            font-family: var(--font-heading);
-            font-size: 1.5rem;
-            color: var(--color-primary);
-            margin-bottom: 0.5rem;
-        }
+        .cart-success h3 { font-family: var(--font-heading); font-size: 1.5rem; color: var(--color-primary); margin-bottom: 0.5rem; }
         .cart-success p { color: var(--color-text-muted); }
 
         .add-dialog {
@@ -956,12 +739,7 @@
             font-size: 2rem;
             margin: 0 auto 1.5rem;
         }
-        .add-dialog h3 {
-            font-family: var(--font-heading);
-            font-size: 1.5rem;
-            color: var(--color-primary);
-            margin-bottom: 0.5rem;
-        }
+        .add-dialog h3 { font-family: var(--font-heading); font-size: 1.5rem; color: var(--color-primary); margin-bottom: 0.5rem; }
         .add-dialog p { color: var(--color-text-muted); margin-bottom: 2rem; }
         .add-dialog-buttons { display: flex; gap: 1rem; flex-direction: column; }
         .add-dialog-btn {
@@ -978,12 +756,122 @@
         }
         .add-dialog-btn.primary { background: var(--color-primary-mid); color: white; }
         .add-dialog-btn.primary:hover { background: var(--color-primary-light); }
-        .add-dialog-btn.secondary {
-            background: var(--color-bg);
-            color: var(--color-primary);
-            border: 1px solid var(--color-border);
-        }
+        .add-dialog-btn.secondary { background: var(--color-bg); color: var(--color-primary); border: 1px solid var(--color-border); }
         .add-dialog-btn.secondary:hover { background: var(--color-border); }
+
+        /* DOCUMENT MODALS */
+        .doc-modal {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: rgba(15, 37, 37, 0.9);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            z-index: 2000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.4s ease, visibility 0.4s ease;
+            overflow-y: auto;
+        }
+        .doc-modal.active { opacity: 1; visibility: visible; }
+        .doc-modal-content {
+            background: var(--color-surface);
+            border-radius: var(--radius-lg);
+            max-width: 900px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            position: relative;
+            transform: scale(0.95);
+            transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .doc-modal.active .doc-modal-content { transform: scale(1); }
+        .doc-modal-header {
+            background: linear-gradient(135deg, var(--color-primary-mid), var(--color-primary-light));
+            color: var(--color-bg);
+            padding: 2.5rem 3rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 5;
+        }
+        .doc-modal-close {
+            position: absolute;
+            top: 1.5rem; right: 1.5rem;
+            width: 40px; height: 40px;
+            background: rgba(255,255,255,0.15);
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            color: white;
+            font-size: 1.5rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: var(--transition);
+        }
+        .doc-modal-close:hover { background: rgba(255,255,255,0.25); transform: rotate(90deg); }
+        .doc-modal-header h2 { font-family: var(--font-heading); font-size: 2rem; font-weight: 700; }
+        .doc-modal-body { padding: 2.5rem 3rem; }
+        .doc-modal-body h3 {
+            font-family: var(--font-heading);
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: var(--color-primary);
+            margin: 1.75rem 0 0.75rem;
+        }
+        .doc-modal-body h3:first-child { margin-top: 0; }
+        .doc-modal-body p { color: var(--color-text-muted); line-height: 1.7; margin-bottom: 0.875rem; font-size: 0.95rem; }
+        .doc-modal-body ul, .doc-modal-body ol { margin: 0.5rem 0 1rem 1.5rem; color: var(--color-text-muted); font-size: 0.95rem; }
+        .doc-modal-body li { margin-bottom: 0.4rem; line-height: 1.6; }
+        .doc-modal-body strong { color: var(--color-text); }
+
+        /* COOKIE BANNER */
+        .cookie-banner {
+            position: fixed;
+            bottom: 1.5rem;
+            left: 50%;
+            transform: translateX(-50%) translateY(200%);
+            max-width: 900px;
+            width: calc(100% - 2rem);
+            background: var(--color-surface);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius-lg);
+            box-shadow: 0 20px 60px rgba(15, 37, 37, 0.35);
+            padding: 1.75rem 2rem;
+            z-index: 3000;
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .cookie-banner.show { transform: translateX(-50%) translateY(0); }
+        .cookie-banner-icon { font-size: 2.25rem; flex-shrink: 0; }
+        .cookie-banner-text { flex: 1; min-width: 240px; }
+        .cookie-banner-text h4 { font-family: var(--font-heading); font-size: 1.15rem; color: var(--color-primary); margin-bottom: 0.25rem; }
+        .cookie-banner-text p { font-size: 0.85rem; color: var(--color-text-muted); line-height: 1.5; }
+        .cookie-banner-text a { color: var(--color-primary-mid); text-decoration: underline; cursor: pointer; }
+        .cookie-banner-actions { display: flex; gap: 0.75rem; flex-shrink: 0; }
+        .cookie-btn {
+            padding: 0.75rem 1.75rem;
+            border-radius: var(--radius-sm);
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            cursor: pointer;
+            transition: var(--transition);
+            border: none;
+            font-family: var(--font-body);
+        }
+        .cookie-btn.accept { background: linear-gradient(135deg, var(--color-primary-mid), var(--color-primary-light)); color: white; }
+        .cookie-btn.accept:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
+        .cookie-btn.decline { background: transparent; color: var(--color-text-muted); border: 1px solid var(--color-border); }
+        .cookie-btn.decline:hover { border-color: var(--color-primary-mid); color: var(--color-primary); }
 
         /* FOOTER */
         footer {
@@ -1014,32 +902,58 @@
             color: rgba(240, 244, 243, 0.8);
             text-decoration: none;
             transition: var(--transition);
+            cursor: pointer;
         }
         .footer-col a:hover { color: var(--color-accent); }
+        .footer-contact { display: flex; align-items: center; gap: 0.5rem; }
+        .footer-contact .icon { font-size: 1rem; }
+        .footer-legal {
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(240, 244, 243, 0.15);
+            font-size: 0.8rem;
+            color: rgba(240, 244, 243, 0.6);
+            line-height: 1.6;
+        }
+        .footer-legal p { margin-bottom: 0.4rem; }
         .footer-bottom {
             max-width: 1400px;
             margin: 0 auto;
             padding: 2rem 2rem 0;
             border-top: 1px solid rgba(240, 244, 243, 0.15);
-            text-align: center;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
             font-size: 0.85rem;
         }
+        .footer-bottom-links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+        .footer-bottom-links a {
+            color: rgba(240, 244, 243, 0.7);
+            text-decoration: none;
+            transition: var(--transition);
+            cursor: pointer;
+        }
+        .footer-bottom-links a:hover { color: var(--color-accent); }
 
         /* RESPONSIVE */
+        @media (max-width: 1024px) {
+            .header-contacts { display: none; }
+            .footer-content { grid-template-columns: 1fr 1fr; }
+        }
         @media (max-width: 968px) {
             .nav-links, .btn-contact { display: none; }
             .mobile-menu-btn { display: flex; }
-            .footer-content { grid-template-columns: 1fr 1fr; }
         }
         @media (max-width: 768px) {
             header { padding: 1rem 0; }
             .nav-container { padding: 0 1.25rem; }
             .logo { font-size: 1.5rem; }
             .catalog-header { padding: 3rem 0 2rem; }
-            .catalog-header-logo { width: 120px; height: 120px; }
-            .catalog-title-line { width: 30px; }
             .catalog-header h1 { font-size: 2rem; }
             .catalog-header p { font-size: 1rem; padding: 0 1.25rem; }
+            .catalog-title-line { width: 30px; }
             .catalog-controls { padding: 1.5rem 1.25rem 0; }
             .filter-toggle { display: block; padding: 0 1.25rem; }
             .category-filter { display: none; }
@@ -1047,14 +961,16 @@
             .mobile-filter-grid { grid-template-columns: 1fr; }
             .results-count { padding: 1.5rem 1.25rem 0; }
             .products-section { padding: 1.5rem 1.25rem 3rem; }
-            .products-grid { grid-template-columns: repeat(2, 1fr); gap: 1rem; }
-            .product-info { padding: 1rem; }
-            .product-name { font-size: 1.05rem; }
-            .product-description { font-size: 0.8rem; }
-            .product-price { font-size: 1.1rem; }
-            .add-to-cart-btn { padding: 0.5rem 0.75rem; font-size: 0.65rem; }
+            .products-grid { grid-template-columns: repeat(2, 1fr); gap: 0.75rem; }
+            .product-info { padding: 0.75rem; }
+            .product-name { font-size: 0.95rem; line-height: 1.25; }
+            .product-description { display: none; }
+            .product-price { font-size: 1rem; }
+            .add-to-cart-btn { padding: 0.4rem 0.5rem; font-size: 0.6rem; }
+            .product-category-badge { font-size: 0.6rem; padding: 0.25rem 0.6rem; top: 0.5rem; left: 0.5rem; }
+            .product-image-icon { font-size: 2rem; }
             .footer-content { grid-template-columns: 1fr; gap: 2rem; padding: 0 1.25rem; }
-            .footer-bottom { padding: 1.5rem 1.25rem 0; }
+            .footer-bottom { padding: 1.5rem 1.25rem 0; flex-direction: column; text-align: center; }
             .bg-watermark { width: 300px; height: 300px; }
             .cart-modal { padding: 1rem; }
             .cart-modal-header { padding: 1.5rem; }
@@ -1066,9 +982,16 @@
             .quantity-controls { justify-content: center; }
             .add-dialog { padding: 1rem; }
             .add-dialog-content { padding: 2rem 1.5rem; }
+            .doc-modal { padding: 0.5rem; }
+            .doc-modal-header { padding: 1.75rem 1.5rem 1.5rem; }
+            .doc-modal-header h2 { font-size: 1.5rem; }
+            .doc-modal-body { padding: 1.5rem; }
+            .cookie-banner { bottom: 0.75rem; width: calc(100% - 1rem); padding: 1.25rem; flex-direction: column; align-items: flex-start; gap: 1rem; }
+            .cookie-banner-actions { width: 100%; }
+            .cookie-btn { flex: 1; }
         }
         @media (max-width: 480px) {
-            .products-grid { grid-template-columns: 1fr; }
+            .products-grid { grid-template-columns: repeat(2, 1fr); gap: 0.6rem; }
         }
         @media (hover: none) and (pointer: coarse) {
             .product-card:hover { transform: none; }
@@ -1089,6 +1012,10 @@
                     <li><a href="index.html#contacts">Контакты</a></li>
                 </ul>
             </nav>
+            <div class="header-contacts">
+                <a href="tel:+74953638262" class="header-contact-link"><span class="icon">📞</span><span>+7 (495) 363-82-62</span></a>
+                <a href="mailto:info@i-gran.ru" class="header-contact-link"><span class="icon">✉️</span><span>info@i-gran.ru</span></a>
+            </div>
             <div class="nav-actions">
                 <button class="cart-btn" id="cartBtn" aria-label="Корзина">
                     <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -1099,9 +1026,7 @@
                 </button>
                 <a href="index.html#contact" class="btn-contact">Связаться</a>
             </div>
-            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Меню">
-                <span></span><span></span><span></span>
-            </button>
+            <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Меню"><span></span><span></span><span></span></button>
         </div>
     </header>
 
@@ -1112,7 +1037,7 @@
             <li><a id="mobileAboutBtn" class="mobile-link">О компании</a></li>
             <li><a href="index.html#contacts" class="mobile-link">Контакты</a></li>
         </ul>
-        <div class="mobile-menu-footer">© 2026 ООО "Gran"</div>
+        <div class="mobile-menu-footer">© 2026 ООО «Гран»</div>
     </div>
 
     <div class="add-dialog" id="addDialog">
@@ -1138,43 +1063,161 @@
             <div class="cart-modal-body">
                 <div id="cartContent">
                     <div class="cart-items" id="cartItems"></div>
-                    
                     <form action="https://api.web3forms.com/submit" method="POST" id="cartForm" class="cart-form">
                         <input type="hidden" name="access_key" value="d65e58f8-0cbd-4c23-8b0c-0ea7d9ad60ee">
                         <input type="hidden" name="_charset_" value="UTF-8">
-                        <input type="hidden" name="subject" value="🛒 Новая заявка с корзины — Gran">
-                        <input type="hidden" name="from_name" value="Сайт Gran">
-                        
+                        <input type="hidden" name="subject" value="🛒 Новая заявка с корзины — Гран">
+                        <input type="hidden" name="from_name" value="Сайт Гран">
                         <h4>Контактные данные</h4>
                         <div class="form-group"><label for="cartName">Ваше имя *</label><input type="text" id="cartName" name="Имя" required placeholder="Иван Иванов"></div>
                         <div class="form-group"><label for="cartCompany">Компания</label><input type="text" id="cartCompany" name="Компания" placeholder="ООО «Компания»"></div>
                         <div class="form-group"><label for="cartPhone">Телефон *</label><input type="tel" id="cartPhone" name="Телефон" required placeholder="+7 (___) ___-__-__"></div>
                         <div class="form-group"><label for="cartEmail">Email *</label><input type="email" id="cartEmail" name="Email" required placeholder="email@company.ru"></div>
                         <div class="form-group"><label for="cartMessage">Комментарий</label><textarea id="cartMessage" name="Комментарий" placeholder="Дополнительная информация..."></textarea></div>
-                        
                         <div class="captcha-section">
                             <h4>🔒 Проверка безопасности</h4>
                             <div class="captcha-question" id="captchaQuestion"></div>
                             <input type="number" class="captcha-input" id="captchaInput" placeholder="Ваш ответ">
                             <div class="captcha-error" id="captchaError">Неверный ответ. Попробуйте ещё раз.</div>
                         </div>
-                        
                         <button type="submit" class="cart-submit">Отправить заявку</button>
                     </form>
                 </div>
-                
                 <div class="cart-success" id="cartSuccess">
                     <div class="cart-success-icon">✓</div>
                     <h3>Заявка отправлена!</h3>
-                    <p>Мы свяжемся с вами в течение рабочего дня</p>
+                    <p>Мы свяжемся с вами в течение рабочего дня.</p>
                 </div>
-                
                 <div class="cart-empty" id="cartEmpty" style="display: none;">
                     <div class="cart-empty-icon">🛒</div>
                     <h3>Корзина пуста</h3>
-                    <p>Добавьте товары из каталога</p>
+                    <p>Добавьте товары из каталога.</p>
                 </div>
             </div>
+        </div>
+    </div>
+
+    <!-- МОДАЛЬНОЕ ОКНО: ПОЛЬЗОВАТЕЛЬСКОЕ СОГЛАШЕНИЕ -->
+    <div class="doc-modal" id="agreementModal">
+        <div class="doc-modal-content">
+            <div class="doc-modal-header">
+                <button class="doc-modal-close" data-close="agreementModal">&times;</button>
+                <h2>Пользовательское соглашение</h2>
+            </div>
+            <div class="doc-modal-body">
+                <p>Перед началом использования Сайта (адрес сайта: https://www.i-gran.ru, далее по тексту – Сайт), пожалуйста, ознакомьтесь с условиями настоящего Пользовательского соглашения. Факт использования Сайта любым способом (как намеренным, так и непреднамеренным) признаётся акцептом, то есть полным и безоговорочным согласием Пользователя использовать Сайт на изложенных ниже условиях. Использование Сайта допустимо исключительно на условиях настоящего Пользовательского соглашения. Если Пользователь не принимает условия Пользовательского соглашения в полном объёме, он не вправе использовать Сайт в каких-либо целях.</p>
+
+                <h3>1. Порядок использования Сайта</h3>
+                <p>1.1. Пользователь обязуется использовать Сайт только в пределах тех прав и теми способами, которые предусмотрены настоящим Пользовательским соглашением.</p>
+                <p>1.2. Исключительное право на настоящий Сайт принадлежит ООО «Гран», ОГРН 1252600013390, ИНН/КПП 2635267032/263501001 (далее — ООО «Гран»).</p>
+                <p>1.3. Данное Пользовательское соглашение регламентирует использование Сайта.</p>
+                <p>1.4. ООО «Гран» предоставляет Пользователю право использовать Сайт, сервисы Сайта по их прямому назначению, в том числе путём осуществления доступа к Сайту с помощью персональных компьютеров и мобильных устройств, и использования явных функций Сайта на условиях безвозмездной простой (неисключительной) лицензии на территории доступа к Сайту, на срок, в течение которого Сайт и его функции остаются доступны для Пользователя.</p>
+                <p>1.5. ООО «Гран» обладает исключительным правом на все материалы, размещённые на Сайте, и/или имеет разрешение правообладателя на использование таких материалов на Сайте и/или использует их в соответствии с законодательством РФ. ООО «Гран» также является правообладателем товарных знаков, знаков обслуживания, коммерческих обозначений, логотипов и доменных имён, используемых на Сайте.</p>
+                <p>1.6. Пользователи Сайта вправе просматривать, копировать, цитировать информацию, содержащуюся на Сайте, распечатывать страницы Сайта с информацией на бумажном носителе, если такое использование информации осуществляется исключительно в личных, информационных, некоммерческих целях и при условии сохранения всех знаков охраны авторского права, смежных прав, товарных знаков и иных уведомлений об авторстве и со ссылкой на Сайт. Любые формы распространения или размещения в широком доступе какого-либо содержания Сайта без предварительного письменного согласия ООО «Гран» запрещены.</p>
+                <p>1.7. Любое использование в коммерческих целях или изменение опубликованных на Сайте материалов является нарушением прав ООО «Гран» на результаты интеллектуальной деятельности и средства индивидуализации и может привести к применению в отношении правонарушителя мер ответственности, предусмотренных, в том числе законодательством Российской Федерации.</p>
+                <p>1.8. Использование Сайта осуществляется в соответствии с законодательством Российской Федерации и иных применимых правил. Любые вопросы, касающиеся данного Сайта, можно направлять на электронный адрес ООО «Гран»: info@i-gran.ru.</p>
+
+                <h3>2. Конфиденциальность</h3>
+                <p>2.1. ООО «Гран» может использовать персональную информацию пользователей Сайта на основании Политики конфиденциальности и в связи с предоставлением им услуг и соответствующей информации, ответов на запросы.</p>
+
+                <h3>3. Ограничение ответственности</h3>
+                <p>3.1. Информация, содержащаяся на Сайте, предоставлена исключительно в информационных целях.</p>
+                <p>3.2. ООО «Гран» не может гарантировать бесперебойный и безотказный доступ к Сайту и ни при каких условиях не несёт ответственность за возможные убытки, возникшие у пользователей Сайта в связи с его использованием.</p>
+                <p>3.3. Сайт предоставляется «как есть», ООО «Гран» не несёт ответственности за точное соответствие Сайта требованиям Пользователя.</p>
+                <p>3.4. Пользователь самостоятельно несёт ответственность за любые возможные негативные последствия использования информации, полученной Пользователем с использованием Сайта.</p>
+
+                <h3>4. Прочие условия</h3>
+                <p>4.1. Настоящее Соглашение может быть изменено ООО «Гран» без какого-либо специального уведомления; новая редакция Соглашения вступает в силу с момента её размещения в сети Интернет по указанному в настоящем пункте адресу, если иное не предусмотрено новой редакцией Соглашения.</p>
+                <p>4.2. Настоящее Пользовательское соглашение регулируется и толкуется в соответствии с законодательством Российской Федерации. По всем вопросам, не урегулированным настоящим Пользовательским соглашением, стороны руководствуются действующим законодательством Российской Федерации.</p>
+                <p>4.3. Если по каким-либо причинам одно или несколько условий настоящего Пользовательского соглашения будут признаны недействительными или не имеющими юридической силы, это не окажет влияния на действительность или применимость остальных условий Соглашения.</p>
+                <p>4.4. Настоящее Соглашение может быть в любой момент расторгнуто Пользователем посредством направления ООО «Гран» уведомления о расторжении в письменной форме. ООО «Гран» вправе расторгнуть Соглашение в одностороннем порядке, уведомив Пользователя о расторжении посредством Сайта.</p>
+                <p>4.5. В случае если в настоящее Соглашение были внесены какие-либо изменения, с которыми Пользователь не согласен, он обязан прекратить использование Сайта.</p>
+                <p>4.6. Все вопросы, предложения и/или претензии, связанные с использованием/невозможностью использования Сайта, а также возможным нарушением законодательства и/или прав третьих лиц, должны направляться через форму обратной связи по адресу: info@i-gran.ru.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- МОДАЛЬНОЕ ОКНО: ПОЛИТИКА ПДН -->
+    <div class="doc-modal" id="privacyModal">
+        <div class="doc-modal-content">
+            <div class="doc-modal-header">
+                <button class="doc-modal-close" data-close="privacyModal">&times;</button>
+                <h2>Политика в отношении обработки персональных данных</h2>
+            </div>
+            <div class="doc-modal-body">
+                <h3>1. Общие положения</h3>
+                <p>1.1. Настоящая Политика в отношении обработки персональных данных (далее — «Политика») разработана Обществом с ограниченной ответственностью «Гран», ОГРН 1252600013390, ИНН/КПП 2635267032/263501001 (далее — «Оператор», ОРГАНИЗАЦИЯ) во исполнение требований пункта 2 части 1 статьи 18.1 Федерального закона от 27.07.2006 № 152-ФЗ «О персональных данных» (далее — «Закон о персональных данных») в целях обеспечения защиты прав и свобод человека и гражданина при обработке его персональных данных, в том числе защиты прав на неприкосновенность частной жизни, личную и семейную тайну.</p>
+                <p>1.2. Настоящая Политика действует в отношении следующих категорий субъектов персональных данных, которые обрабатывает Оператор: работники ОРГАНИЗАЦИИ, соискатели на вакантные должности ОРГАНИЗАЦИИ, контрагенты и представители контрагентов по гражданско-правовым договорам, посетители сайта.</p>
+                <p>1.3. Основные понятия, используемые в Политике:</p>
+                <ul>
+                    <li><strong>Персональные данные (ПД)</strong> — любая информация, относящаяся к прямо или косвенно определённому или определяемому физическому лицу (субъекту персональных данных).</li>
+                    <li><strong>Оператор персональных данных</strong> — ООО «Гран», самостоятельно или совместно с другими лицами организующее и (или) осуществляющее обработку персональных данных.</li>
+                    <li><strong>Обработка персональных данных</strong> — любое действие (операция) или совокупность действий (операций) с персональными данными: сбор, запись, систематизация, накопление, хранение, уточнение (обновление, изменение), извлечение, использование, передача (распространение, предоставление, доступ), обезличивание, блокирование, удаление, уничтожение.</li>
+                    <li><strong>Автоматизированная обработка ПД</strong> — обработка персональных данных с помощью средств вычислительной техники.</li>
+                    <li><strong>Распространение ПД</strong> — действия, направленные на раскрытие персональных данных неопределённому кругу лиц.</li>
+                    <li><strong>Предоставление ПД</strong> — действия, направленные на раскрытие персональных данных определённому лицу или определённому кругу лиц.</li>
+                    <li><strong>Блокирование ПД</strong> — временное прекращение обработки персональных данных.</li>
+                    <li><strong>Уничтожение ПД</strong> — действия, в результате которых становится невозможным восстановить содержание персональных данных.</li>
+                    <li><strong>Обезличивание ПД</strong> — действия, в результате которых становится невозможным без использования дополнительной информации определить принадлежность ПД конкретному субъекту.</li>
+                    <li><strong>Сайт</strong> — совокупность программ для электронных вычислительных машин и иной информации, доступ к которой обеспечивается посредством информационно-телекоммуникационной сети «Интернет».</li>
+                </ul>
+                <p>1.4. Основные права и обязанности Оператора определяются Законом о персональных данных. Оператор обязан организовывать обработку персональных данных в соответствии с требованиями Закона, отвечать на обращения и запросы субъектов ПД, сообщать в Роскомнадзор необходимую информацию по запросу этого органа в течение 30 дней с даты получения такого запроса.</p>
+                <p>1.5. Субъект персональных данных имеет право: получать информацию, касающуюся обработки его ПД; требовать уточнения его ПД, их блокирования или уничтожения в случае, если персональные данные являются неполными, устаревшими, неточными, незаконно полученными или не являются необходимыми для заявленной цели обработки; обжаловать в Роскомнадзоре или в судебном порядке неправомерные действия или бездействие Оператора при обработке его ПД. Указанные права могут быть реализованы путём обращения к Оператору по электронной почте: info@i-gran.ru.</p>
+                <p>1.6. Ответственность за нарушение требований законодательства РФ и локальных актов Оператора в сфере обработки и защиты персональных данных определяется в соответствии с законодательством Российской Федерации.</p>
+
+                <h3>2. Принципы обработки персональных данных</h3>
+                <p>2.1. Обработка ПД осуществляется в соответствии с требованиями законодательства РФ и на основе принципов: законности; ограничения обработки достижением конкретных, заранее определённых и законных целей; недопущения обработки ПД, несовместимой с целями сбора; обработки только тех ПД, которые отвечают целям их обработки; соответствия содержания и объёма обрабатываемых ПД заявленным целям; недопущения обработки избыточных ПД; обеспечения точности, достаточности и актуальности ПД; уничтожения либо обезличивания ПД по достижении целей обработки.</p>
+
+                <h3>3. Правовые основания обработки персональных данных</h3>
+                <p>3.1. Правовым основанием обработки ПД является совокупность нормативных правовых актов: Конституция РФ; Федеральный закон от 27.07.2006 № 152-ФЗ «О персональных данных»; Трудовой кодекс РФ; Гражданский кодекс РФ; Налоговый кодекс РФ; Федеральный закон от 06.12.2011 № 402-ФЗ «О бухгалтерском учёте»; иные нормативные правовые акты; локальные нормативные акты Оператора; согласие Субъекта персональных данных.</p>
+
+                <h3>4. Цели и условия обработки персональных данных</h3>
+                <p>4.1–4.2. Обработка ПД ограничивается достижением конкретных, заранее определённых и законных целей. Содержание и объём обрабатываемых ПД должны соответствовать заявленным целям обработки.</p>
+                <p>4.3. Оператор может обрабатывать ПД следующих категорий субъектов: работники ОРГАНИЗАЦИИ, соискатели, контрагенты и представители контрагентов, посетители сайта.</p>
+                <p>4.3.1. К ПД работников относятся: фамилия, имя, отчество; дата и место рождения; гражданство; адрес регистрации и фактического проживания; документы об образовании; профессия и должность; реквизиты паспорта; контактный телефон; адрес электронной почты; сведения о доходах, стаже, трудовой книжке; ИНН, СНИЛС; сведения о семейном положении и детях; сведения воинского учёта; номер расчётного счёта; сведения о состоянии здоровья; видеозапись; данные, собираемые на сайте посредством агрегаторов статистики.</p>
+                <p>4.3.2–4.3.3. К ПД соискателей и контрагентов относятся: фамилия, имя, отчество; дата рождения; гражданство; адреса; реквизиты паспорта; контактный телефон; адрес электронной почты; СНИЛС; сведения о местах работы и рекомендации.</p>
+                <p>4.3.4. К ПД посетителей сайта относятся: сведения, указанные в п. 9.2 Политики; IP-адрес посетителя; при заполнении электронной формы на Сайте — фамилия, имя, отчество, контактный телефон, адрес электронной почты, сведения о компании и иные данные, указанные в форме.</p>
+                <p>4.4–4.7. Все ПД субъекта Оператор получает только от него самого. ПД являются конфиденциальной информацией. Генеральным директором определяются лица, ответственные за обработку ПД.</p>
+
+                <h3>5. Порядок сбора и хранения персональных данных</h3>
+                <p>5.1. При сборе ПД Оператор обеспечивает запись, систематизацию, накопление, хранение, уточнение, извлечение ПД граждан РФ с использованием баз данных, находящихся на территории Российской Федерации.</p>
+                <p>5.2–5.7. Оператор осуществляет хранение ПД в форме, позволяющей определить субъекта, не дольше, чем этого требуют цели обработки. Обработка осуществляется неавтоматизированным, автоматизированным и смешанным способами. Оператор не раскрывает третьим лицам и не распространяет ПД без согласия субъекта, если иное не предусмотрено федеральным законодательством.</p>
+
+                <h3>6. Безопасность персональных данных</h3>
+                <p>6.1–6.2. Для обеспечения безопасности ПД Оператор принимает необходимые и достаточные правовые, организационные и технические меры для защиты ПД от неправомерного или случайного доступа, уничтожения, изменения, блокирования, копирования, предоставления, распространения согласно ФЗ № 152. Приняты локальные акты по вопросам безопасности ПД; работники ознакомлены с настоящей Политикой.</p>
+
+                <h3>7. Защита персональных данных</h3>
+                <p>7.1. Оператор определяет угрозы безопасности ПД, принимает локальные нормативные акты, назначает ответственных лиц, создаёт необходимые условия для работы с ПД, организует учёт документов, хранение ПД в условиях, исключающих неправомерный доступ, и обучение работников.</p>
+
+                <h3>8. Актуализация, исправление, удаление и уничтожение ПД, ответы на запросы субъектов</h3>
+                <p>8.1. Сведения об обработке ПД предоставляются Субъекту при обращении либо получении запроса. Для получения информации субъект может направить письменный запрос по электронной почте info@i-gran.ru.</p>
+                <p>8.2–8.3. В случае выявления неточных или неправомерно обрабатываемых ПД Оператор осуществляет их блокирование и уточнение в течение семи рабочих дней.</p>
+                <p>8.4. При достижении целей обработки либо отзыве согласия ПД подлежат уничтожению в течение 30 дней, за исключением случаев, предусмотренных законодательством РФ.</p>
+
+                <h3>9. Условия обработки ПД и применения иных технологий отслеживания поведения</h3>
+                <p>9.1. Передача ПД посетителей сайта при обработке в аналитических целях сторонними сервисами (включая систему аналитики «Яндекс.Метрика») осуществляется путём их предоставления определённому кругу лиц или открытия санкционированного доступа к ним.</p>
+                <p>9.2. Сторонние сервисы (включая «Яндекс.Метрика») в аналитических целях обрабатывают следующие ПД посетителей: пол; возраст; географическое (общее) местоположение; источники переходов на сайт; ключевые фразы, по которым пользователи переходят на сайт; показатели отказов; время пребывания на сайте; глубину просмотра; кликабельность объявлений; конверсию.</p>
+                <p>9.3. Специальные инструменты платформы, на которой создан сайт Оператора, в аналитических целях обрабатывают: IP-адрес устройств; общее местоположение; данные об устройстве и браузере; дату и время использования; зарегистрированную активность (сеансы, клики, движение мыши); веб-маяки.</p>
+
+                <h3>10. Ссылки на сайты третьих лиц</h3>
+                <p>10.1. На сайте могут быть размещены ссылки на сторонние сайты и службы, которые не контролируются Оператором. Оператор не несёт ответственности за безопасность или конфиденциальность любой информации, собираемой сторонними сайтами или службами.</p>
+
+                <h3>11. Заключительные положения</h3>
+                <p>11.1. Во исполнение требований ч. 2 ст. 18.1 Закона о персональных данных настоящая Политика находится по адресу местонахождения Оператора, а также публикуется в свободном доступе в информационно-телекоммуникационной сети «Интернет» на сайте Оператора.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- COOKIE BANNER -->
+    <div class="cookie-banner" id="cookieBanner">
+        <div class="cookie-banner-icon">🍪</div>
+        <div class="cookie-banner-text">
+            <h4>Сайт собирает файлы Cookie</h4>
+            <p>Мы используем файлы Cookie и системы веб-аналитики (Яндекс.Метрика) для улучшения работы сайта. Продолжая использовать сайт, вы соглашаетесь с обработкой данных. Подробнее — в <a data-open="privacyModal">Политике в отношении обработки персональных данных</a>.</p>
+        </div>
+        <div class="cookie-banner-actions">
+            <button class="cookie-btn accept" id="cookieAccept">Принять</button>
+            <button class="cookie-btn decline" id="cookieDecline">Отклонить</button>
         </div>
     </div>
 
@@ -1183,13 +1226,12 @@
         <div class="bg-watermark"></div>
         
         <div class="catalog-header">
-            <img src="logo.svg" alt="" class="catalog-header-logo">
             <div class="catalog-title-wrapper">
                 <div class="catalog-title-line left"></div>
                 <h1>Продукция</h1>
                 <div class="catalog-title-line right"></div>
             </div>
-            <p>Более 3.000 позиций сырья и материалов для производственных предприятий</p>
+            <p>Более 3.000 позиций сырья и материалов для производственных предприятий.</p>
         </div>
 
         <div class="catalog-controls">
@@ -1221,16 +1263,23 @@
             <div class="products-grid" id="productsGrid"></div>
             <div class="no-results" id="noResults" style="display: none;">
                 <h3>Ничего не найдено</h3>
-                <p>Попробуйте изменить параметры поиска</p>
+                <p>Попробуйте изменить параметры поиска.</p>
             </div>
         </div>
     </div>
 
-    <footer>
+    <footer id="contacts">
         <div class="footer-content">
             <div class="footer-col">
                 <div class="logo" style="margin-bottom: 1rem;">GRAN</div>
-                <p style="font-size: 0.9rem;">Надёжный B2B-партнёр для производственных предприятий с 2014 года</p>
+                <p style="font-size: 0.9rem;">Надёжный B2B-партнёр для производственных предприятий с 2014 года.</p>
+                <div class="footer-legal">
+                    <p><strong>ООО «Гран»</strong></p>
+                    <p>ИНН: 2635267032 / КПП: 263501001</p>
+                    <p>ОГРН: 1252600013390</p>
+                    <p>Адрес: Московская область, г. Мытищи, проезд Воронина, д. 15, стр. 1</p>
+                    <p>Пн–Пт: 9:00–18:00</p>
+                </div>
             </div>
             <div class="footer-col">
                 <h4>Навигация</h4>
@@ -1238,25 +1287,33 @@
                     <li><a href="index.html#cooperation">Сотрудничество</a></li>
                     <li><a href="catalog.html">Продукция</a></li>
                     <li><a id="footerAboutBtn">О компании</a></li>
+                    <li><a href="index.html#contacts">Контакты</a></li>
                 </ul>
             </div>
             <div class="footer-col">
                 <h4>Контакты</h4>
                 <ul>
-                    <li><a href="mailto:info@i-gran.ru">info@i-gran.ru</a></li>
-                    <li><a href="tel:+74953638262">+7 (495) 363-82-62</a></li>
+                    <li><a href="tel:+74953638262" class="footer-contact"><span class="icon">📞</span><span>+7 (495) 363-82-62</span></a></li>
+                    <li><a href="mailto:info@i-gran.ru" class="footer-contact"><span class="icon">✉️</span><span>info@i-gran.ru</span></a></li>
+                    <li><a href="https://t.me/igran" target="_blank" rel="noopener" class="footer-contact"><span class="icon">💬</span><span>Telegram</span></a></li>
+                    <li><span class="footer-contact" style="opacity:0.7;"><span class="icon">📱</span><span>MAX (скоро)</span></span></li>
                 </ul>
             </div>
             <div class="footer-col">
-                <h4>Адрес</h4>
+                <h4>Документы</h4>
                 <ul>
-                    <li>Москва, Россия</li>
-                    <li>Пн-Пт: 9:00 — 19:00</li>
+                    <li><a data-open="agreementModal">Пользовательское соглашение</a></li>
+                    <li><a data-open="privacyModal">Политика обработки ПДн</a></li>
+                    <li><a data-open="privacyModal">Обработка файлов Cookie</a></li>
                 </ul>
             </div>
         </div>
         <div class="footer-bottom">
-            <p>© 2026 ООО "Gran". Все права защищены.</p>
+            <p>© 2026 ООО «Гран». Все права защищены. Сайт использует файлы Cookie и сервис веб-аналитики Яндекс.Метрика.</p>
+            <div class="footer-bottom-links">
+                <a data-open="agreementModal">Пользовательское соглашение</a>
+                <a data-open="privacyModal">Политика ПДн</a>
+            </div>
         </div>
     </footer>
 
@@ -1277,6 +1334,31 @@
         const mobileFilterPanel = document.getElementById('mobileFilterPanel');
         filterToggleBtn.addEventListener('click', () => { mobileFilterPanel.classList.toggle('active'); filterToggleBtn.classList.toggle('active'); const isActive = mobileFilterPanel.classList.contains('active'); filterToggleBtn.querySelector('span:last-child').textContent = isActive ? 'Закрыть фильтры' : 'Открыть фильтры'; });
 
+        // ===== УНИВЕРСАЛЬНЫЕ МОДАЛЬНЫЕ ОКНА =====
+        const modals = document.querySelectorAll('.doc-modal');
+        function openModal(id) {
+            const modal = document.getElementById(id);
+            if (!modal) return;
+            modal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+            if (mobileMenu.classList.contains('active')) toggleMobileMenu();
+        }
+        function closeAllModals() { modals.forEach(m => m.classList.remove('active')); document.body.style.overflow = ''; }
+        document.querySelectorAll('[data-open]').forEach(el => { el.addEventListener('click', (e) => { e.preventDefault(); openModal(el.dataset.open); }); });
+        document.querySelectorAll('.doc-modal-close').forEach(btn => { btn.addEventListener('click', closeAllModals); });
+        modals.forEach(modal => { modal.addEventListener('click', (e) => { if (e.target === modal) closeAllModals(); }); });
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeAllModals(); });
+
+        // ===== COOKIE BANNER =====
+        const cookieBanner = document.getElementById('cookieBanner');
+        const COOKIE_KEY = 'granCookieConsent';
+        if (!localStorage.getItem(COOKIE_KEY)) {
+            setTimeout(() => cookieBanner.classList.add('show'), 800);
+        }
+        document.getElementById('cookieAccept').addEventListener('click', () => { localStorage.setItem(COOKIE_KEY, 'accepted'); cookieBanner.classList.remove('show'); });
+        document.getElementById('cookieDecline').addEventListener('click', () => { localStorage.setItem(COOKIE_KEY, 'declined'); cookieBanner.classList.remove('show'); });
+
+        // ===== КОРЗИНА =====
         let cart = JSON.parse(localStorage.getItem('granCart') || '[]');
         function updateCartBadge() { const badge = document.getElementById('cartBadge'); const count = cart.reduce((sum, item) => sum + item.quantity, 0); badge.textContent = count; badge.classList.toggle('show', count > 0); }
         function saveCart() { localStorage.setItem('granCart', JSON.stringify(cart)); updateCartBadge(); }
@@ -1362,8 +1444,8 @@
                     document.getElementById('cartSuccess').classList.add('show');
                     cart = []; saveCart();
                     setTimeout(() => { closeCart(); document.getElementById('cartContent').style.display = 'block'; document.getElementById('cartSuccess').classList.remove('show'); document.getElementById('cartForm').reset(); }, 3000);
-                } else { alert('Ошибка при отправке'); }
-            } catch (error) { alert('Ошибка сети'); }
+                } else { alert('Ошибка при отправке. Попробуйте ещё раз.'); }
+            } catch (error) { alert('Ошибка сети. Проверьте подключение к интернету.'); }
         });
 
         document.getElementById('cartPhone').addEventListener('input', (e) => {
