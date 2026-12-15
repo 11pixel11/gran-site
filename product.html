@@ -6,45 +6,42 @@
     <meta name="description" content="Товар — Гран. Подробная информация о сырье и ингредиентах для пищевой, фармацевтической и косметической промышленности.">
     <meta name="keywords" content="сырьё для производства, аминокислоты, витамины, экстракты, премиксы, ферменты, Гран">
     <title>Товар — Гран</title>
-    
+
+    <link rel="icon" href="favicon.ico" sizes="any">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Audiowide&display=swap" rel="stylesheet">
 
-    <!-- Yandex.Metrika counter -->
+    <!-- Yandex.Metrika counter — ЗАМЕНИ 00000000 НА РЕАЛЬНЫЙ ID СЧЁТЧИКА -->
     <script type="text/javascript">
         (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
         m[i].l=1*new Date();
         for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
         k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
         (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
-
-        ym(00000000, "init", {
-            clickmap:true,
-            trackLinks:true,
-            accurateTrackBounce:true,
-            webvisor:true
-        });
+        ym(00000000, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true });
     </script>
     <noscript><div><img src="https://mc.yandex.ru/watch/00000000" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
     <!-- /Yandex.Metrika counter -->
-    
+
     <style>
         :root {
-            --color-primary: #0F2525;
-            --color-primary-light: #1B3B3B;
-            --color-primary-mid: #2D5A5A;
-            --color-primary-soft: #3D7A7A;
+            --color-primary: #163232;
+            --color-primary-light: #264949;
+            --color-primary-mid: #3A6E6E;
+            --color-primary-soft: #4C8C8C;
             --color-accent: #C9A962;
             --color-accent-soft: #D4B896;
             --color-bg: #F0F4F3;
             --color-surface: #FFFFFF;
-            --color-text: #0F2525;
+            --color-text: #163232;
             --color-text-muted: #4A5A5A;
-            --color-border: rgba(15, 37, 37, 0.12);
-            --shadow-sm: 0 2px 8px rgba(15, 37, 37, 0.08);
-            --shadow-md: 0 8px 24px rgba(15, 37, 37, 0.12);
-            --shadow-lg: 0 16px 48px rgba(15, 37, 37, 0.18);
+            --color-border: rgba(22, 50, 50, 0.12);
+            --shadow-sm: 0 2px 8px rgba(22, 50, 50, 0.08);
+            --shadow-md: 0 8px 24px rgba(22, 50, 50, 0.12);
+            --shadow-lg: 0 16px 48px rgba(22, 50, 50, 0.18);
             --radius-sm: 4px;
             --radius-md: 12px;
             --radius-lg: 20px;
@@ -56,348 +53,73 @@
 
         * { margin: 0; padding: 0; box-sizing: border-box; }
         html { scroll-behavior: smooth; }
-        body {
-            font-family: var(--font-body);
-            background-color: var(--color-bg);
-            color: var(--color-text);
-            line-height: 1.6;
-            overflow-x: hidden;
-            -webkit-font-smoothing: antialiased;
-        }
+        body { font-family: var(--font-body); background-color: var(--color-bg); color: var(--color-text); line-height: 1.6; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
 
-        /* HEADER */
-        header {
-            position: fixed;
-            top: 0; left: 0; width: 100%;
-            z-index: 1000;
-            background: linear-gradient(135deg, rgba(27, 59, 59, 0.98) 0%, rgba(15, 37, 37, 0.98) 100%);
-            backdrop-filter: blur(20px);
-            -webkit-backdrop-filter: blur(20px);
-            padding: 1.25rem 0;
-            transition: var(--transition);
-            box-shadow: 0 4px 20px rgba(15, 37, 37, 0.25);
-        }
+        header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background: linear-gradient(135deg, rgba(38, 73, 73, 0.98) 0%, rgba(22, 50, 50, 0.98) 100%); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); padding: 1.25rem 0; transition: var(--transition); box-shadow: 0 4px 20px rgba(22, 50, 50, 0.25); }
         header.scrolled { padding: 0.875rem 0; }
-
-        .nav-container {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 0 2rem;
-        }
-
-        .logo {
-            font-family: var(--font-logo);
-            font-size: 2rem;
-            font-weight: 400;
-            color: var(--color-bg);
-            letter-spacing: 0.05em;
-            text-decoration: none;
-        }
-
+        .nav-container { display: flex; justify-content: space-between; align-items: center; max-width: 1400px; margin: 0 auto; padding: 0 2rem; }
+        .logo { font-family: var(--font-logo); font-size: 2rem; font-weight: 400; color: var(--color-bg); letter-spacing: 0.05em; text-decoration: none; }
         .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
-        .nav-links a {
-            font-size: 0.9rem; font-weight: 500;
-            color: rgba(240, 244, 243, 0.95);
-            text-decoration: none;
-            transition: var(--transition);
-            cursor: pointer;
-        }
+        .nav-links a { font-size: 0.9rem; font-weight: 500; color: rgba(240, 244, 243, 0.95); text-decoration: none; transition: var(--transition); cursor: pointer; }
         .nav-links a:hover { color: var(--color-accent); }
-
-        .header-contacts {
-            display: flex;
-            align-items: center;
-            gap: 1.5rem;
-            margin-right: 1.5rem;
-        }
-        .header-contact-link {
-            color: rgba(240, 244, 243, 0.9);
-            text-decoration: none;
-            font-size: 0.85rem;
-            font-weight: 500;
-            transition: var(--transition);
-            display: flex;
-            align-items: center;
-            gap: 0.5rem;
-        }
+        .header-contacts { display: flex; align-items: center; gap: 1.5rem; margin-right: 1.5rem; }
+        .header-contact-link { color: rgba(240, 244, 243, 0.9); text-decoration: none; font-size: 0.85rem; font-weight: 500; transition: var(--transition); display: flex; align-items: center; gap: 0.5rem; }
         .header-contact-link:hover { color: var(--color-accent); }
         .header-contact-link .icon { font-size: 1rem; }
-
-        .nav-actions { display: flex; align-items: center; gap: 1rem; }
-
-        .cart-btn {
-            position: relative;
-            background: rgba(240, 244, 243, 0.15);
-            border: none;
-            width: 44px; height: 44px;
-            border-radius: var(--radius-sm);
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: var(--transition);
+        .header-contact-link svg {
+        width: 18px;
+        height: 18px;
+        flex-shrink: 0;
+        fill: currentColor;
         }
+        .header-contact-link:hover svg { transform: scale(1.1); transition: var(--transition); }
+        .nav-actions { display: flex; align-items: center; gap: 1rem; }
+        .cart-btn { position: relative; background: rgba(240, 244, 243, 0.15); border: none; width: 44px; height: 44px; border-radius: var(--radius-sm); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: var(--transition); }
         .cart-btn:hover { background: rgba(240, 244, 243, 0.25); }
         .cart-btn svg { width: 22px; height: 22px; stroke: var(--color-bg); }
-        .cart-badge {
-            position: absolute;
-            top: -6px; right: -6px;
-            background: var(--color-accent);
-            color: var(--color-primary);
-            font-size: 0.7rem;
-            font-weight: 700;
-            width: 20px; height: 20px;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            opacity: 0;
-            transform: scale(0);
-            transition: var(--transition);
-        }
+        .cart-badge { position: absolute; top: -6px; right: -6px; background: var(--color-accent); color: var(--color-primary); font-size: 0.7rem; font-weight: 700; width: 20px; height: 20px; border-radius: 50%; display: flex; align-items: center; justify-content: center; opacity: 0; transform: scale(0); transition: var(--transition); }
         .cart-badge.show { opacity: 1; transform: scale(1); }
-
-        .btn-contact {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.75rem;
-            padding: 0.875rem 1.75rem;
-            background: linear-gradient(135deg, var(--color-bg) 0%, #E8EDEB 100%);
-            color: var(--color-primary);
-            font-size: 0.8rem;
-            font-weight: 700;
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-            border-radius: var(--radius-sm);
-            text-decoration: none;
-            transition: var(--transition);
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
-        }
-        .btn-contact:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 24px rgba(201, 169, 98, 0.4);
-        }
-
-        .mobile-menu-btn {
-            display: none;
-            width: 44px; height: 44px;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            gap: 6px;
-            background: none; border: none;
-            cursor: pointer;
-            z-index: 1002;
-        }
-        .mobile-menu-btn span {
-            display: block;
-            width: 24px; height: 2px;
-            background-color: var(--color-bg);
-            transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
-        }
+        .btn-contact { display: inline-flex; align-items: center; gap: 0.75rem; padding: 0.875rem 1.75rem; background: linear-gradient(135deg, var(--color-bg) 0%, #E8EDEB 100%); color: var(--color-primary); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; border-radius: var(--radius-sm); text-decoration: none; transition: var(--transition); box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); }
+        .btn-contact:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201, 169, 98, 0.4); }
+        .mobile-menu-btn { display: none; width: 44px; height: 44px; flex-direction: column; justify-content: center; align-items: center; gap: 6px; background: none; border: none; cursor: pointer; z-index: 1002; }
+        .mobile-menu-btn span { display: block; width: 24px; height: 2px; background-color: var(--color-bg); transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1); }
         .mobile-menu-btn.active span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
         .mobile-menu-btn.active span:nth-child(2) { opacity: 0; }
         .mobile-menu-btn.active span:nth-child(3) { transform: translateY(-8px) rotate(-45deg); }
-
-        .mobile-menu {
-            position: fixed;
-            top: 0; left: 0;
-            width: 100%; height: 100vh; height: 100dvh;
-            background: linear-gradient(160deg, #0A1A1A 0%, #0F2525 50%, #1B3B3B 100%);
-            z-index: 1001;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            padding: 2rem;
-            opacity: 0; visibility: hidden;
-            transition: opacity 0.4s ease, visibility 0.4s ease;
-        }
+        .mobile-menu { position: fixed; top: 0; left: 0; width: 100%; height: 100vh; height: 100dvh; background: linear-gradient(160deg, #0F2A2A 0%, #163232 50%, #264949 100%); z-index: 1001; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 2rem; opacity: 0; visibility: hidden; transition: opacity 0.4s ease, visibility 0.4s ease; }
         .mobile-menu.active { opacity: 1; visibility: visible; }
         .mobile-menu-nav { list-style: none; width: 100%; max-width: 400px; position: relative; z-index: 1; }
-        .mobile-menu-nav li {
-            opacity: 0; transform: translateY(20px);
-            transition: opacity 0.4s ease, transform 0.4s ease;
-        }
+        .mobile-menu-nav li { opacity: 0; transform: translateY(20px); transition: opacity 0.4s ease, transform 0.4s ease; }
         .mobile-menu.active .mobile-menu-nav li { opacity: 1; transform: translateY(0); }
-        .mobile-menu-nav a {
-            display: block;
-            font-family: var(--font-heading);
-            font-size: 2rem; font-weight: 600;
-            color: var(--color-bg);
-            text-decoration: none;
-            padding: 1.25rem 0;
-            border-bottom: 1px solid rgba(240, 244, 243, 0.15);
-            cursor: pointer;
-        }
+        .mobile-menu-nav a { display: block; font-family: var(--font-heading); font-size: 2rem; font-weight: 600; color: var(--color-bg); text-decoration: none; padding: 1.25rem 0; border-bottom: 1px solid rgba(240, 244, 243, 0.15); cursor: pointer; }
         .mobile-menu-nav a:hover { color: var(--color-accent); }
-        .mobile-menu-footer {
-            position: absolute; bottom: 2rem; left: 2rem; right: 2rem;
-            text-align: center;
-            color: rgba(240, 244, 243, 0.6);
-            font-size: 0.8rem; z-index: 1;
-        }
+        .mobile-menu-footer { position: absolute; bottom: 2rem; left: 2rem; right: 2rem; text-align: center; color: rgba(240, 244, 243, 0.6); font-size: 0.8rem; z-index: 1; }
 
-        /* ФОН */
-        .bg-pattern {
-            position: absolute;
-            inset: 0;
-            pointer-events: none;
-            z-index: 0;
-            overflow: hidden;
-        }
-        .bg-pattern::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background-image: 
-                linear-gradient(135deg, rgba(45, 90, 90, 0.06) 1px, transparent 1px),
-                linear-gradient(45deg, rgba(45, 90, 90, 0.06) 1px, transparent 1px);
-            background-size: 80px 80px;
-            mask-image: radial-gradient(ellipse at center, black 20%, transparent 75%);
-            -webkit-mask-image: radial-gradient(ellipse at center, black 20%, transparent 75%);
-        }
-        .bg-pattern::after {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: 
-                radial-gradient(ellipse at top right, rgba(201, 169, 98, 0.08) 0%, transparent 50%),
-                radial-gradient(ellipse at bottom left, rgba(45, 90, 90, 0.06) 0%, transparent 50%);
-        }
-        .bg-watermark {
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            width: 500px;
-            height: 500px;
-            background-image: url('logo.svg');
-            background-repeat: no-repeat;
-            background-position: center;
-            background-size: contain;
-            opacity: 0.12;
-            pointer-events: none;
-            z-index: 0;
-        }
+        .bg-pattern { position: absolute; inset: 0; pointer-events: none; z-index: 0; overflow: hidden; }
+        .bg-pattern::before { content: ''; position: absolute; inset: 0; background-image: linear-gradient(135deg, rgba(58, 110, 110, 0.06) 1px, transparent 1px), linear-gradient(45deg, rgba(58, 110, 110, 0.06) 1px, transparent 1px); background-size: 80px 80px; mask-image: radial-gradient(ellipse at center, black 20%, transparent 75%); -webkit-mask-image: radial-gradient(ellipse at center, black 20%, transparent 75%); }
+        .bg-pattern::after { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at top right, rgba(201, 169, 98, 0.08) 0%, transparent 50%), radial-gradient(ellipse at bottom left, rgba(58, 110, 110, 0.06) 0%, transparent 50%); }
+        .bg-watermark { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 500px; height: 500px; background-image: url('logo.svg'); background-repeat: no-repeat; background-position: center; background-size: contain; opacity: 0.12; pointer-events: none; z-index: 0; }
 
         .product-page { padding-top: 100px; min-height: 100vh; padding-bottom: 4rem; position: relative; overflow: hidden; }
-        .breadcrumbs {
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 2rem 2rem 1rem;
-            font-size: 0.875rem;
-            color: var(--color-text-muted);
-            position: relative;
-            z-index: 1;
-        }
+        .breadcrumbs { max-width: 1400px; margin: 0 auto; padding: 2rem 2rem 1rem; font-size: 0.875rem; color: var(--color-text-muted); position: relative; z-index: 1; }
         .breadcrumbs a { color: var(--color-primary-mid); text-decoration: none; transition: var(--transition); font-weight: 600; }
         .breadcrumbs a:hover { color: var(--color-accent); }
         .breadcrumbs span { margin: 0 0.5rem; color: var(--color-text-muted); }
-
-        .product-layout {
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 2rem;
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 4rem;
-            align-items: start;
-            position: relative;
-            z-index: 1;
-        }
-
+        .product-layout { max-width: 1400px; margin: 0 auto; padding: 2rem; display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; position: relative; z-index: 1; }
         .product-gallery { position: sticky; top: 120px; }
-        .product-main-image {
-            aspect-ratio: 1;
-            background: linear-gradient(135deg, var(--color-primary-mid), var(--color-primary-light));
-            border-radius: var(--radius-lg);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            position: relative;
-            overflow: hidden;
-            box-shadow: var(--shadow-lg);
-        }
-        .product-main-image::before {
-            content: '';
-            position: absolute;
-            inset: 0;
-            background: radial-gradient(circle at 30% 30%, rgba(201, 169, 98, 0.35) 0%, transparent 60%);
-        }
+        .product-main-image { aspect-ratio: 1; background: linear-gradient(135deg, var(--color-primary-mid), var(--color-primary-light)); border-radius: var(--radius-lg); display: flex; align-items: center; justify-content: center; position: relative; overflow: hidden; box-shadow: var(--shadow-lg); }
+        .product-main-image::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 30% 30%, rgba(201, 169, 98, 0.35) 0%, transparent 60%); }
         .product-main-image-icon { font-size: 8rem; color: var(--color-accent); z-index: 1; opacity: 0.95; }
-        .product-category-tag {
-            position: absolute;
-            top: 1.5rem; left: 1.5rem;
-            background: rgba(240, 244, 243, 0.95);
-            color: var(--color-primary-mid);
-            padding: 0.5rem 1.25rem;
-            border-radius: 50px;
-            font-size: 0.75rem;
-            font-weight: 700;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            z-index: 2;
-        }
-
+        .product-category-tag { position: absolute; top: 1.5rem; left: 1.5rem; background: rgba(240, 244, 243, 0.95); color: var(--color-primary-mid); padding: 0.5rem 1.25rem; border-radius: 50px; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; z-index: 2; }
         .product-details { padding: 1rem 0; }
-        
-        .product-title-wrapper {
-            display: flex;
-            align-items: center;
-            gap: 1.5rem;
-            margin-bottom: 1rem;
-        }
-        .product-title-line {
-            width: 40px;
-            height: 1px;
-            background: linear-gradient(90deg, transparent, var(--color-primary-mid), transparent);
-            position: relative;
-            flex-shrink: 0;
-        }
-        .product-title-line::before {
-            content: '';
-            position: absolute;
-            top: -3px;
-            width: 7px;
-            height: 7px;
-            background: var(--color-accent);
-            border-radius: 50%;
-        }
+        .product-title-wrapper { display: flex; align-items: center; gap: 1.5rem; margin-bottom: 1rem; }
+        .product-title-line { width: 40px; height: 1px; background: linear-gradient(90deg, transparent, var(--color-primary-mid), transparent); position: relative; flex-shrink: 0; }
+        .product-title-line::before { content: ''; position: absolute; top: -3px; width: 7px; height: 7px; background: var(--color-accent); border-radius: 50%; }
         .product-title-line.left::before { right: 0; }
         .product-title-line.right::before { left: 0; }
-        
-        .product-title {
-            font-family: var(--font-heading);
-            font-size: clamp(2rem, 4vw, 3rem);
-            font-weight: 700;
-            color: var(--color-primary);
-            line-height: 1.2;
-            flex: 1;
-            text-align: center;
-        }
-        
-        .product-price-wrapper {
-            display: flex;
-            justify-content: center;
-            margin-bottom: 2rem;
-        }
-        
-        .product-price-large {
-            font-family: var(--font-heading);
-            font-size: 2rem;
-            font-weight: 700;
-            color: var(--color-primary-mid);
-            display: inline-block;
-            padding: 0.75rem 1.5rem;
-            background: rgba(45, 90, 90, 0.1);
-            border-radius: var(--radius-md);
-            text-align: center;
-        }
-        
+        .product-title { font-family: var(--font-heading); font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; color: var(--color-primary); line-height: 1.2; flex: 1; text-align: center; }
+        .product-price-wrapper { display: flex; justify-content: center; margin-bottom: 2rem; }
+        .product-price-large { font-family: var(--font-heading); font-size: 2rem; font-weight: 700; color: var(--color-primary-mid); display: inline-block; padding: 0.75rem 1.5rem; background: rgba(58, 110, 110, 0.1); border-radius: var(--radius-md); text-align: center; }
         .product-description-full { font-size: 1.05rem; color: var(--color-text); line-height: 1.7; margin-bottom: 2rem; }
         .product-specs { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); padding: 1.5rem; margin-bottom: 2rem; }
         .product-specs h3 { font-family: var(--font-heading); font-size: 1.25rem; font-weight: 700; color: var(--color-primary); margin-bottom: 1rem; }
@@ -406,289 +128,67 @@
         .product-features h3 { font-family: var(--font-heading); font-size: 1.25rem; font-weight: 700; color: var(--color-primary); margin-bottom: 1rem; }
         .features-list { list-style: none; display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; }
         .features-list li { display: flex; align-items: center; gap: 0.75rem; font-size: 0.95rem; color: var(--color-text); font-weight: 500; }
-        .features-list li::before {
-            content: '✓';
-            width: 24px; height: 24px;
-            background: var(--color-primary-mid);
-            color: white;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 0.75rem;
-            font-weight: 700;
-            flex-shrink: 0;
-        }
-        .product-applications {
-            background: linear-gradient(135deg, rgba(45, 90, 90, 0.08), rgba(27, 59, 59, 0.08));
-            border-left: 3px solid var(--color-primary-mid);
-            padding: 1.5rem;
-            border-radius: var(--radius-sm);
-            margin-bottom: 2rem;
-        }
+        .features-list li::before { content: '✓'; width: 24px; height: 24px; background: var(--color-primary-mid); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 700; flex-shrink: 0; }
+        .product-applications { background: linear-gradient(135deg, rgba(58, 110, 110, 0.08), rgba(38, 73, 73, 0.08)); border-left: 3px solid var(--color-primary-mid); padding: 1.5rem; border-radius: var(--radius-sm); margin-bottom: 2rem; }
         .product-applications h3 { font-family: var(--font-heading); font-size: 1.125rem; font-weight: 700; color: var(--color-primary); margin-bottom: 0.5rem; }
         .product-applications p { color: var(--color-text-muted); font-size: 0.95rem; }
-
-        .quantity-selector {
-            display: flex;
-            align-items: center;
-            gap: 1rem;
-            margin-bottom: 1.5rem;
-            padding: 1rem;
-            background: var(--color-surface);
-            border: 1px solid var(--color-border);
-            border-radius: var(--radius-md);
-        }
+        .quantity-selector { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem; padding: 1rem; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); }
         .quantity-selector label { font-weight: 600; color: var(--color-text); font-size: 0.95rem; }
         .quantity-controls { display: flex; align-items: center; gap: 0.5rem; flex: 1; justify-content: flex-end; }
-        .quantity-btn {
-            width: 40px; height: 40px;
-            background: var(--color-bg);
-            border: 1px solid var(--color-border);
-            border-radius: var(--radius-sm);
-            cursor: pointer;
-            font-size: 1.25rem;
-            font-weight: 700;
-            color: var(--color-primary);
-            transition: var(--transition);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
+        .quantity-btn { width: 40px; height: 40px; background: var(--color-bg); border: 1px solid var(--color-border); border-radius: var(--radius-sm); cursor: pointer; font-size: 1.25rem; font-weight: 700; color: var(--color-primary); transition: var(--transition); display: flex; align-items: center; justify-content: center; }
         .quantity-btn:hover { background: var(--color-primary-mid); color: white; border-color: var(--color-primary-mid); }
         .quantity-btn:disabled { opacity: 0.3; cursor: not-allowed; }
-        .quantity-input {
-            width: 80px; height: 40px;
-            text-align: center;
-            border: 1px solid var(--color-border);
-            border-radius: var(--radius-sm);
-            font-size: 1rem;
-            font-weight: 600;
-            font-family: var(--font-body);
-            color: var(--color-text);
-            background: var(--color-bg);
-        }
-
-        .request-form {
-            background: var(--color-surface);
-            border: 1px solid var(--color-border);
-            border-radius: var(--radius-lg);
-            padding: 2rem;
-            box-shadow: var(--shadow-md);
-            margin-bottom: 1.5rem;
-        }
+        .quantity-input { width: 80px; height: 40px; text-align: center; border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-size: 1rem; font-weight: 600; font-family: var(--font-body); color: var(--color-text); background: var(--color-bg); }
+        .request-form { background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: 2rem; box-shadow: var(--shadow-md); margin-bottom: 1.5rem; }
         .request-form h3 { font-family: var(--font-heading); font-size: 1.5rem; font-weight: 700; color: var(--color-primary); margin-bottom: 0.5rem; }
         .request-form > p { color: var(--color-text-muted); font-size: 0.9rem; margin-bottom: 1.5rem; }
         .form-group { margin-bottom: 1rem; }
         .form-group label { display: block; font-size: 0.85rem; font-weight: 600; color: var(--color-text); margin-bottom: 0.5rem; }
-        .form-group input, .form-group textarea {
-            width: 100%;
-            padding: 0.875rem 1rem;
-            border: 1px solid var(--color-border);
-            border-radius: var(--radius-sm);
-            font-size: 0.95rem;
-            font-family: var(--font-body);
-            transition: var(--transition);
-            background: var(--color-bg);
-        }
+        .form-group input, .form-group textarea { width: 100%; padding: 0.875rem 1rem; border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-size: 0.95rem; font-family: var(--font-body); transition: var(--transition); background: var(--color-bg); }
         .form-group textarea { resize: vertical; min-height: 100px; }
-        
         .product-actions { display: flex; gap: 1rem; margin-bottom: 1.5rem; }
-        .btn-submit, .add-to-cart-btn {
-            flex: 1;
-            padding: 1rem;
-            border: none;
-            border-radius: var(--radius-sm);
-            font-size: 0.9rem;
-            font-weight: 700;
-            letter-spacing: 0.1em;
-            text-transform: uppercase;
-            cursor: pointer;
-            transition: var(--transition);
-            font-family: var(--font-body);
-        }
+        .btn-submit, .add-to-cart-btn { flex: 1; padding: 1rem; border: none; border-radius: var(--radius-sm); font-size: 0.9rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; transition: var(--transition); font-family: var(--font-body); }
         .btn-submit { background: linear-gradient(135deg, var(--color-primary-mid), var(--color-primary-light)); color: white; }
         .btn-submit:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
         .add-to-cart-btn { background: var(--color-accent); color: var(--color-primary); }
         .add-to-cart-btn:hover { background: var(--color-accent-soft); transform: translateY(-2px); }
         .add-to-cart-btn.added { background: var(--color-primary-mid); color: white; }
-        
-        .captcha-section {
-            background: var(--color-bg);
-            padding: 1.5rem;
-            border-radius: var(--radius-md);
-            margin-bottom: 1.5rem;
-            border: 1px solid var(--color-border);
-        }
+        .captcha-section { background: var(--color-bg); padding: 1.5rem; border-radius: var(--radius-md); margin-bottom: 1.5rem; border: 1px solid var(--color-border); }
         .captcha-section h4 { font-family: var(--font-heading); font-size: 1.1rem; color: var(--color-primary); margin-bottom: 0.75rem; font-weight: 700; }
         .captcha-question { font-size: 1.25rem; font-weight: 700; color: var(--color-primary); margin-bottom: 1rem; text-align: center; padding: 1rem; background: var(--color-surface); border-radius: var(--radius-sm); letter-spacing: 0.05em; }
-        .captcha-input {
-            width: 100%;
-            padding: 0.875rem 1rem;
-            border: 1px solid var(--color-border);
-            border-radius: var(--radius-sm);
-            font-size: 1rem;
-            font-family: var(--font-body);
-            background: var(--color-surface);
-            text-align: center;
-            font-weight: 600;
-        }
+        .captcha-input { width: 100%; padding: 0.875rem 1rem; border: 1px solid var(--color-border); border-radius: var(--radius-sm); font-size: 1rem; font-family: var(--font-body); background: var(--color-surface); text-align: center; font-weight: 600; }
         .captcha-error { color: #c0392b; font-size: 0.85rem; margin-top: 0.5rem; display: none; text-align: center; font-weight: 600; }
         .captcha-error.show { display: block; }
-        
         .form-success { display: none; text-align: center; padding: 2rem; }
         .form-success.show { display: block; }
-        .form-success .check-icon {
-            width: 64px; height: 64px;
-            background: var(--color-primary-mid);
-            color: white;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 2rem;
-            margin: 0 auto 1rem;
-        }
+        .form-success .check-icon { width: 64px; height: 64px; background: var(--color-primary-mid); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; margin: 0 auto 1rem; }
         .form-success h4 { font-family: var(--font-heading); font-size: 1.5rem; color: var(--color-primary); margin-bottom: 0.5rem; }
         .form-success p { color: var(--color-text-muted); }
-
-        .not-found {
-            max-width: 800px;
-            margin: 4rem auto;
-            padding: 4rem 2rem;
-            text-align: center;
-            position: relative;
-            z-index: 1;
-        }
+        .not-found { max-width: 800px; margin: 4rem auto; padding: 4rem 2rem; text-align: center; position: relative; z-index: 1; }
         .not-found h1 { font-family: var(--font-heading); font-size: 3rem; color: var(--color-primary); margin-bottom: 1rem; }
         .not-found p { font-size: 1.125rem; color: var(--color-text-muted); margin-bottom: 2rem; }
-        .btn-back {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.75rem;
-            padding: 1rem 2rem;
-            background: var(--color-primary-mid);
-            color: white;
-            text-decoration: none;
-            border-radius: var(--radius-sm);
-            font-weight: 700;
-            transition: var(--transition);
-        }
+        .btn-back { display: inline-flex; align-items: center; gap: 0.75rem; padding: 1rem 2rem; background: var(--color-primary-mid); color: white; text-decoration: none; border-radius: var(--radius-sm); font-weight: 700; transition: var(--transition); }
         .btn-back:hover { background: var(--color-primary-light); transform: translateY(-2px); }
-
-        .add-dialog {
-            position: fixed;
-            top: 0; left: 0;
-            width: 100%; height: 100%;
-            background: rgba(15, 37, 37, 0.9);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            z-index: 2500;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 2rem;
-            opacity: 0;
-            visibility: hidden;
-            transition: opacity 0.3s ease, visibility 0.3s ease;
-        }
+        .add-dialog { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(22, 50, 50, 0.9); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); z-index: 2500; display: flex; align-items: center; justify-content: center; padding: 2rem; opacity: 0; visibility: hidden; transition: opacity 0.3s ease, visibility 0.3s ease; }
         .add-dialog.active { opacity: 1; visibility: visible; }
-        .add-dialog-content {
-            background: var(--color-surface);
-            border-radius: var(--radius-lg);
-            max-width: 450px;
-            width: 100%;
-            padding: 2.5rem 2rem;
-            text-align: center;
-            transform: scale(0.9);
-            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
-        }
+        .add-dialog-content { background: var(--color-surface); border-radius: var(--radius-lg); max-width: 450px; width: 100%; padding: 2.5rem 2rem; text-align: center; transform: scale(0.9); transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1); }
         .add-dialog.active .add-dialog-content { transform: scale(1); }
-        .add-dialog-icon {
-            width: 64px; height: 64px;
-            background: var(--color-primary-mid);
-            color: white;
-            border-radius: 50%;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 2rem;
-            margin: 0 auto 1.5rem;
-        }
+        .add-dialog-icon { width: 64px; height: 64px; background: var(--color-primary-mid); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2rem; margin: 0 auto 1.5rem; }
         .add-dialog h3 { font-family: var(--font-heading); font-size: 1.5rem; color: var(--color-primary); margin-bottom: 0.5rem; }
         .add-dialog p { color: var(--color-text-muted); margin-bottom: 2rem; }
         .add-dialog-buttons { display: flex; gap: 1rem; flex-direction: column; }
-        .add-dialog-btn {
-            padding: 0.875rem 1rem;
-            border-radius: var(--radius-sm);
-            font-size: 0.85rem;
-            font-weight: 700;
-            cursor: pointer;
-            transition: var(--transition);
-            font-family: var(--font-body);
-            text-transform: uppercase;
-            letter-spacing: 0.05em;
-            border: none;
-        }
+        .add-dialog-btn { padding: 0.875rem 1rem; border-radius: var(--radius-sm); font-size: 0.85rem; font-weight: 700; cursor: pointer; transition: var(--transition); font-family: var(--font-body); text-transform: uppercase; letter-spacing: 0.05em; border: none; }
         .add-dialog-btn.primary { background: var(--color-primary-mid); color: white; }
         .add-dialog-btn.primary:hover { background: var(--color-primary-light); }
         .add-dialog-btn.secondary { background: var(--color-bg); color: var(--color-primary); border: 1px solid var(--color-border); }
         .add-dialog-btn.secondary:hover { background: var(--color-border); }
 
-        /* DOCUMENT MODALS */
-        .doc-modal {
-            position: fixed;
-            top: 0; left: 0;
-            width: 100%; height: 100%;
-            background: rgba(15, 37, 37, 0.9);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            z-index: 2000;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 2rem;
-            opacity: 0;
-            visibility: hidden;
-            transition: opacity 0.4s ease, visibility 0.4s ease;
-            overflow-y: auto;
-        }
+        .doc-modal { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(22, 50, 50, 0.9); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); z-index: 2000; display: flex; align-items: center; justify-content: center; padding: 2rem; opacity: 0; visibility: hidden; transition: opacity 0.4s ease, visibility 0.4s ease; overflow-y: auto; }
         .doc-modal.active { opacity: 1; visibility: visible; }
-        .doc-modal-content {
-            background: var(--color-surface);
-            border-radius: var(--radius-lg);
-            max-width: 900px;
-            width: 100%;
-            max-height: 90vh;
-            overflow-y: auto;
-            position: relative;
-            transform: scale(0.95);
-            transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
-        }
+        .doc-modal-content { background: var(--color-surface); border-radius: var(--radius-lg); max-width: 900px; width: 100%; max-height: 90vh; overflow-y: auto; position: relative; transform: scale(0.95); transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1); }
         .doc-modal.active .doc-modal-content { transform: scale(1); }
-        .doc-modal-header {
-            background: linear-gradient(135deg, var(--color-primary-mid), var(--color-primary-light));
-            color: var(--color-bg);
-            padding: 2.5rem 3rem 2rem;
-            position: sticky;
-            top: 0;
-            z-index: 5;
-        }
-        .doc-modal-close {
-            position: absolute;
-            top: 1.5rem; right: 1.5rem;
-            width: 40px; height: 40px;
-            background: rgba(255,255,255,0.15);
-            border: none;
-            border-radius: 50%;
-            cursor: pointer;
-            color: white;
-            font-size: 1.5rem;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            transition: var(--transition);
-        }
+        .doc-modal-header { background: linear-gradient(135deg, var(--color-primary-mid), var(--color-primary-light)); color: var(--color-bg); padding: 2.5rem 3rem 2rem; position: sticky; top: 0; z-index: 5; }
+        .doc-modal-close { position: absolute; top: 1.5rem; right: 1.5rem; width: 40px; height: 40px; background: rgba(255,255,255,0.15); border: none; border-radius: 50%; cursor: pointer; color: white; font-size: 1.5rem; display: flex; align-items: center; justify-content: center; transition: var(--transition); }
         .doc-modal-close:hover { background: rgba(255,255,255,0.25); transform: rotate(90deg); }
         .doc-modal-header h2 { font-family: var(--font-heading); font-size: 2rem; font-weight: 700; }
         .doc-modal-body { padding: 2.5rem 3rem; }
@@ -698,27 +198,9 @@
         .doc-modal-body ul, .doc-modal-body ol { margin: 0.5rem 0 1rem 1.5rem; color: var(--color-text-muted); font-size: 0.95rem; }
         .doc-modal-body li { margin-bottom: 0.4rem; line-height: 1.6; }
         .doc-modal-body strong { color: var(--color-text); }
+        .doc-modal-body a { color: var(--color-primary-mid); text-decoration: underline; }
 
-        /* COOKIE BANNER */
-        .cookie-banner {
-            position: fixed;
-            bottom: 1.5rem;
-            left: 50%;
-            transform: translateX(-50%) translateY(200%);
-            max-width: 900px;
-            width: calc(100% - 2rem);
-            background: var(--color-surface);
-            border: 1px solid var(--color-border);
-            border-radius: var(--radius-lg);
-            box-shadow: 0 20px 60px rgba(15, 37, 37, 0.35);
-            padding: 1.75rem 2rem;
-            z-index: 3000;
-            display: flex;
-            align-items: center;
-            gap: 1.5rem;
-            flex-wrap: wrap;
-            transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
-        }
+        .cookie-banner { position: fixed; bottom: 1.5rem; left: 50%; transform: translateX(-50%) translateY(200%); max-width: 900px; width: calc(100% - 2rem); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); box-shadow: 0 20px 60px rgba(22, 50, 50, 0.35); padding: 1.75rem 2rem; z-index: 3000; display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1); }
         .cookie-banner.show { transform: translateX(-50%) translateY(0); }
         .cookie-banner-icon { font-size: 2.25rem; flex-shrink: 0; }
         .cookie-banner-text { flex: 1; min-width: 240px; }
@@ -726,38 +208,12 @@
         .cookie-banner-text p { font-size: 0.85rem; color: var(--color-text-muted); line-height: 1.5; }
         .cookie-banner-text a { color: var(--color-primary-mid); text-decoration: underline; cursor: pointer; }
         .cookie-banner-actions { display: flex; gap: 0.75rem; flex-shrink: 0; }
-        .cookie-btn {
-            padding: 0.75rem 1.75rem;
-            border-radius: var(--radius-sm);
-            font-size: 0.8rem;
-            font-weight: 700;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            cursor: pointer;
-            transition: var(--transition);
-            border: none;
-            font-family: var(--font-body);
-        }
+        .cookie-btn { padding: 0.75rem 1.75rem; border-radius: var(--radius-sm); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; cursor: pointer; transition: var(--transition); border: none; font-family: var(--font-body); }
         .cookie-btn.accept { background: linear-gradient(135deg, var(--color-primary-mid), var(--color-primary-light)); color: white; }
         .cookie-btn.accept:hover { transform: translateY(-2px); box-shadow: var(--shadow-md); }
-        .cookie-btn.decline { background: transparent; color: var(--color-text-muted); border: 1px solid var(--color-border); }
-        .cookie-btn.decline:hover { border-color: var(--color-primary-mid); color: var(--color-primary); }
 
-        /* FOOTER */
-        footer {
-            background: var(--color-primary);
-            color: rgba(240, 244, 243, 0.8);
-            padding: 4rem 0 2rem;
-        }
-        .footer-content {
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 0 2rem;
-            display: grid;
-            grid-template-columns: 2fr 1fr 1fr 1fr;
-            gap: 3rem;
-            margin-bottom: 3rem;
-        }
+        footer { background: var(--color-primary); color: rgba(240, 244, 243, 0.8); padding: 4rem 0 2rem; }
+        .footer-content { max-width: 1400px; margin: 0 auto; padding: 0 2rem; display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 3rem; margin-bottom: 3rem; }
         .footer-col h4 { color: var(--color-bg); font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 1.5rem; font-weight: 700; }
         .footer-col ul { list-style: none; }
         .footer-col ul li { margin-bottom: 0.875rem; }
@@ -767,23 +223,11 @@
         .footer-contact .icon { font-size: 1rem; }
         .footer-legal { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid rgba(240, 244, 243, 0.15); font-size: 0.8rem; color: rgba(240, 244, 243, 0.6); line-height: 1.6; }
         .footer-legal p { margin-bottom: 0.4rem; }
-        .footer-bottom {
-            max-width: 1400px;
-            margin: 0 auto;
-            padding: 2rem 2rem 0;
-            border-top: 1px solid rgba(240, 244, 243, 0.15);
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-            gap: 1rem;
-            font-size: 0.85rem;
-        }
+        .footer-bottom { max-width: 1400px; margin: 0 auto; padding: 2rem 2rem 0; border-top: 1px solid rgba(240, 244, 243, 0.15); display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; font-size: 0.85rem; }
         .footer-bottom-links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
         .footer-bottom-links a { color: rgba(240, 244, 243, 0.7); text-decoration: none; transition: var(--transition); cursor: pointer; }
         .footer-bottom-links a:hover { color: var(--color-accent); }
 
-        /* RESPONSIVE */
         @media (max-width: 1024px) {
             .header-contacts { display: none; }
             .product-layout { grid-template-columns: 1fr; gap: 2rem; }
@@ -840,15 +284,26 @@
                 </ul>
             </nav>
             <div class="header-contacts">
-                <a href="tel:+74953638262" class="header-contact-link"><span class="icon">📞</span><span>+7 (495) 363-82-62</span></a>
-                <a href="mailto:info@i-gran.ru" class="header-contact-link"><span class="icon">✉️</span><span>info@i-gran.ru</span></a>
+                <a href="tel:+74953638262" class="header-contact-link">
+                    <span class="icon">📞</span>
+                    <span>+7 (495) 363-82-62</span>
+                </a>
+                <a href="https://t.me/igran" target="_blank" rel="noopener" class="header-contact-link" aria-label="Telegram">
+                    <svg viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+                    <span>Telegram</span>
+                </a>
+                <a href="https://max.ru/igran" target="_blank" rel="noopener" class="header-contact-link" aria-label="MAX">
+                    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7 16V8l5 4.5L17 8v8" fill="none" stroke="#163232" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    <span>MAX</span>
+                </a>
+                <a href="mailto:info@i-gran.ru" class="header-contact-link">
+                    <span class="icon">✉️</span>
+                    <span>info@i-gran.ru</span>
+                </a>
             </div>
             <div class="nav-actions">
                 <button class="cart-btn" id="cartBtn" aria-label="Корзина">
-                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
-                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
-                    </svg>
+                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
                     <span class="cart-badge" id="cartBadge">0</span>
                 </button>
                 <a href="index.html#contact" class="btn-contact">Связаться</a>
@@ -890,34 +345,30 @@
                 <h2>Пользовательское соглашение</h2>
             </div>
             <div class="doc-modal-body">
-                <p>Перед началом использования Сайта (адрес сайта: https://www.i-gran.ru, далее по тексту – Сайт), пожалуйста, ознакомьтесь с условиями настоящего Пользовательского соглашения. Факт использования Сайта любым способом (как намеренным, так и непреднамеренным) признаётся акцептом, то есть полным и безоговорочным согласием Пользователя использовать Сайт на изложенных ниже условиях. Использование Сайта допустимо исключительно на условиях настоящего Пользовательского соглашения. Если Пользователь не принимает условия Пользовательского соглашения в полном объёме, он не вправе использовать Сайт в каких-либо целях.</p>
-
+                <p>Перед началом использования Сайта (адрес сайта: https://i-gran.ru, далее по тексту – Сайт), пожалуйста, ознакомьтесь с условиями настоящего Пользовательского соглашения. Факт использования Сайта любым способом (как намеренным, так и непреднамеренным) признаётся акцептом, то есть полным и безоговорочным согласием Пользователя использовать Сайт на изложенных ниже условиях. Использование Сайта допустимо исключительно на условиях настоящего Пользовательского соглашения. Если Пользователь не принимает условия Пользовательского соглашения в полном объёме, он не вправе использовать Сайт в каких-либо целях.</p>
                 <h3>1. Порядок использования Сайта</h3>
                 <p>1.1. Пользователь обязуется использовать Сайт только в пределах тех прав и теми способами, которые предусмотрены настоящим Пользовательским соглашением.</p>
                 <p>1.2. Исключительное право на настоящий Сайт принадлежит ООО «Гран», ОГРН 1252600013390, ИНН/КПП 2635267032/263501001 (далее — ООО «Гран»).</p>
                 <p>1.3. Данное Пользовательское соглашение регламентирует использование Сайта.</p>
-                <p>1.4. ООО «Гран» предоставляет Пользователю право использовать Сайт, сервисы Сайта по их прямому назначению, в том числе путём осуществления доступа к Сайту с помощью персональных компьютеров и мобильных устройств, и использования явных функций Сайта на условиях безвозмездной простой (неисключительной) лицензии на территории доступа к Сайту, на срок, в течение которого Сайт и его функции остаются доступны для Пользователя.</p>
-                <p>1.5. ООО «Гран» обладает исключительным правом на все материалы, размещённые на Сайте, и/или имеет разрешение правообладателя на использование таких материалов на Сайте и/или использует их в соответствии с законодательством РФ. ООО «Гран» также является правообладателем товарных знаков, знаков обслуживания, коммерческих обозначений, логотипов и доменных имён, используемых на Сайте.</p>
-                <p>1.6. Пользователи Сайта вправе просматривать, копировать, цитировать информацию, содержащуюся на Сайте, распечатывать страницы Сайта с информацией на бумажном носителе, если такое использование информации осуществляется исключительно в личных, информационных, некоммерческих целях и при условии сохранения всех знаков охраны авторского права, смежных прав, товарных знаков и иных уведомлений об авторстве и со ссылкой на Сайт. Любые формы распространения или размещения в широком доступе какого-либо содержания Сайта без предварительного письменного согласия ООО «Гран» запрещены.</p>
+                <p>1.4. ООО «Гран» предоставляет Пользователю право использовать Сайт, сервисы Сайта по их прямому назначению, в том числе путём осуществления доступа к Сайту с помощью персональных компьютеров и мобильных устройств, и использования явных функций Сайта на условиях безвозмездной простой (неисключительной) лицензии на территории доступа к Сайту, личному кабинету и к их функциям, на срок, в течение которого Сайт и его функции остаются доступны для Пользователя.</p>
+                <p>1.5. ООО «Гран» обладает исключительным правом на все материалы, размещённые на Сайте, и/или имеет разрешение правообладателя на использование таких материалов на Сайте и/или использует их в соответствии с законодательством РФ. ООО «Гран» также является правообладателем товарных знаков, знаков обслуживания, коммерческих обозначений, логотипов и доменных имён, используемых на Сайте, и/или имеет соответствующее разрешение правообладателя на их использование и/или использует их в соответствии с законодательством РФ.</p>
+                <p>1.6. Пользователи Сайта вправе просматривать, копировать, цитировать информацию, содержащуюся на Сайте, распечатывать страницы Сайта с информацией на бумажном носителе, если такое использование информации осуществляется исключительно в личных, информационных, некоммерческих целях и при условии сохранения всех знаков охраны авторского права, смежных прав, товарных знаков и иных уведомлений об авторстве и со ссылкой на Сайт. Любые формы распространения или размещения в широком доступе какого-либо (распечатанного или электронного) содержания Сайта без предварительного письменного согласия ООО «Гран» запрещены.</p>
                 <p>1.7. Любое использование в коммерческих целях или изменение опубликованных на Сайте материалов является нарушением прав ООО «Гран» на результаты интеллектуальной деятельности и средства индивидуализации и может привести к применению в отношении правонарушителя мер ответственности, предусмотренных, в том числе законодательством Российской Федерации.</p>
-                <p>1.8. Использование Сайта осуществляется в соответствии с законодательством Российской Федерации и иных применимых правил. Любые вопросы, касающиеся данного Сайта, можно направлять на электронный адрес ООО «Гран»: info@i-gran.ru.</p>
-
+                <p>1.8. Использование Сайта осуществляется в соответствии с законодательством Российской Федерации и иных применимых правил в зависимости от пользователя. Любые вопросы, касающиеся данного Сайта, можно направлять на электронный адрес ООО «Гран»: <a href="mailto:info@i-gran.ru">info@i-gran.ru</a>.</p>
                 <h3>2. Конфиденциальность</h3>
                 <p>2.1. ООО «Гран» может использовать персональную информацию пользователей Сайта на основании Политики конфиденциальности и в связи с предоставлением им услуг и соответствующей информации, ответов на запросы.</p>
-
                 <h3>3. Ограничение ответственности</h3>
                 <p>3.1. Информация, содержащаяся на Сайте, предоставлена исключительно в информационных целях.</p>
                 <p>3.2. ООО «Гран» не может гарантировать бесперебойный и безотказный доступ к Сайту и ни при каких условиях не несёт ответственность за возможные убытки, возникшие у пользователей Сайта в связи с его использованием.</p>
                 <p>3.3. Сайт предоставляется «как есть», ООО «Гран» не несёт ответственности за точное соответствие Сайта требованиям Пользователя.</p>
                 <p>3.4. Пользователь самостоятельно несёт ответственность за любые возможные негативные последствия использования информации, полученной Пользователем с использованием Сайта.</p>
-
                 <h3>4. Прочие условия</h3>
-                <p>4.1. Настоящее Соглашение может быть изменено ООО «Гран» без какого-либо специального уведомления; новая редакция Соглашения вступает в силу с момента её размещения в сети Интернет по указанному в настоящем пункте адресу, если иное не предусмотрено новой редакцией Соглашения.</p>
+                <p>4.1. Настоящее Соглашение может быть изменено ООО «Гран» без какого-либо специального уведомления; новая редакция Соглашения вступает в силу с момента её размещения в сети Интернет по указанному в настоящем пункте адресу, если иное не предусмотрено новой редакцией Соглашения. Действующая редакция Соглашения находится на текущей странице, если в Соглашении не указано иное.</p>
                 <p>4.2. Настоящее Пользовательское соглашение регулируется и толкуется в соответствии с законодательством Российской Федерации. По всем вопросам, не урегулированным настоящим Пользовательским соглашением, стороны руководствуются действующим законодательством Российской Федерации.</p>
                 <p>4.3. Если по каким-либо причинам одно или несколько условий настоящего Пользовательского соглашения будут признаны недействительными или не имеющими юридической силы, это не окажет влияния на действительность или применимость остальных условий Соглашения.</p>
                 <p>4.4. Настоящее Соглашение может быть в любой момент расторгнуто Пользователем посредством направления ООО «Гран» уведомления о расторжении в письменной форме. ООО «Гран» вправе расторгнуть Соглашение в одностороннем порядке, уведомив Пользователя о расторжении посредством Сайта.</p>
                 <p>4.5. В случае если в настоящее Соглашение были внесены какие-либо изменения, с которыми Пользователь не согласен, он обязан прекратить использование Сайта.</p>
-                <p>4.6. Все вопросы, предложения и/или претензии, связанные с использованием/невозможностью использования Сайта, а также возможным нарушением законодательства и/или прав третьих лиц, должны направляться через форму обратной связи по адресу: info@i-gran.ru.</p>
+                <p>4.6. Все вопросы, предложения и/или претензии, связанные с использованием/невозможностью использования Сайта, а также возможным нарушением законодательства и/или прав третьих лиц, должны направляться через форму обратной связи на Сайте или по адресу электронной почты: <a href="mailto:info@i-gran.ru">info@i-gran.ru</a>.</p>
             </div>
         </div>
     </div>
@@ -935,65 +386,222 @@
                 <p>1.2. Настоящая Политика действует в отношении следующих категорий субъектов персональных данных, которые обрабатывает Оператор: работники ОРГАНИЗАЦИИ, соискатели на вакантные должности ОРГАНИЗАЦИИ, контрагенты и представители контрагентов по гражданско-правовым договорам, посетители сайта.</p>
                 <p>1.3. Основные понятия, используемые в Политике:</p>
                 <ul>
-                    <li><strong>Персональные данные (ПД)</strong> — любая информация, относящаяся к прямо или косвенно определённому или определяемому физическому лицу (субъекту персональных данных).</li>
-                    <li><strong>Оператор персональных данных</strong> — ООО «Гран», самостоятельно или совместно с другими лицами организующее и (или) осуществляющее обработку персональных данных.</li>
-                    <li><strong>Обработка персональных данных</strong> — любое действие (операция) или совокупность действий (операций) с персональными данными: сбор, запись, систематизация, накопление, хранение, уточнение (обновление, изменение), извлечение, использование, передача (распространение, предоставление, доступ), обезличивание, блокирование, удаление, уничтожение.</li>
-                    <li><strong>Автоматизированная обработка ПД</strong> — обработка персональных данных с помощью средств вычислительной техники.</li>
-                    <li><strong>Распространение ПД</strong> — действия, направленные на раскрытие персональных данных неопределённому кругу лиц.</li>
-                    <li><strong>Предоставление ПД</strong> — действия, направленные на раскрытие персональных данных определённому лицу или определённому кругу лиц.</li>
-                    <li><strong>Блокирование ПД</strong> — временное прекращение обработки персональных данных.</li>
-                    <li><strong>Уничтожение ПД</strong> — действия, в результате которых становится невозможным восстановить содержание персональных данных.</li>
-                    <li><strong>Обезличивание ПД</strong> — действия, в результате которых становится невозможным без использования дополнительной информации определить принадлежность ПД конкретному субъекту.</li>
-                    <li><strong>Сайт</strong> — совокупность программ для электронных вычислительных машин и иной информации, доступ к которой обеспечивается посредством информационно-телекоммуникационной сети «Интернет».</li>
+                    <li><strong>Персональные данные (ПД)</strong> — любая информация, относящаяся к прямо или косвенно определённому или определяемому физическому лицу (субъекту персональных данных);</li>
+                    <li><strong>Оператор персональных данных (Оператор, ОРГАНИЗАЦИЯ)</strong> — ООО «Гран», ОГРН 1252600013390, ИНН/КПП 2635267032/263501001, самостоятельно или совместно с другими лицами организующее и (или) осуществляющее обработку персональных данных, а также определяющее цели обработки персональных данных, состав персональных данных, подлежащих обработке, действия (операции), совершаемые с персональными данными;</li>
+                    <li><strong>Обработка персональных данных</strong> — любое действие (операция) или совокупность действий (операций) с персональными данными, совершаемых с использованием средств автоматизации или без их использования. Обработка персональных данных включает в себя в том числе: сбор, запись, систематизацию, накопление, хранение, уточнение (обновление, изменение), извлечение, использование, передачу (распространение, предоставление, доступ), обезличивание, блокирование, удаление, уничтожение;</li>
+                    <li><strong>Автоматизированная обработка персональных данных</strong> — обработка персональных данных с помощью средств вычислительной техники;</li>
+                    <li><strong>Распространение персональных данных</strong> — действия, направленные на раскрытие персональных данных неопределённому кругу лиц;</li>
+                    <li><strong>Предоставление персональных данных</strong> — действия, направленные на раскрытие персональных данных определённому лицу или определённому кругу лиц;</li>
+                    <li><strong>Блокирование персональных данных</strong> — временное прекращение обработки персональных данных (за исключением случаев, если обработка необходима для уточнения персональных данных);</li>
+                    <li><strong>Уничтожение персональных данных</strong> — действия, в результате которых становится невозможным восстановить содержание персональных данных в информационной системе персональных данных и (или) в результате которых уничтожаются материальные носители персональных данных;</li>
+                    <li><strong>Обезличивание персональных данных</strong> — действия, в результате которых становится невозможным без использования дополнительной информации определить принадлежность персональных данных конкретному субъекту персональных данных;</li>
+                    <li><strong>Информационная система персональных данных</strong> — совокупность содержащихся в базах данных персональных данных и обеспечивающих их обработку информационных технологий и технических средств;</li>
+                    <li><strong>Трансграничная передача персональных данных</strong> — передача персональных данных на территорию иностранного государства органу власти иностранного государства, иностранному физическому лицу или иностранному юридическому лицу;</li>
+                    <li><strong>Сайт</strong> — совокупность программ для электронных вычислительных машин и иной информации, содержащейся в информационной системе, доступ к которой обеспечивается посредством информационно-телекоммуникационной сети «Интернет» (далее — сайт Оператора, сайт).</li>
                 </ul>
-                <p>1.4. Основные права и обязанности Оператора определяются Законом о персональных данных. Оператор обязан организовывать обработку персональных данных в соответствии с требованиями Закона, отвечать на обращения и запросы субъектов ПД, сообщать в Роскомнадзор необходимую информацию по запросу этого органа в течение 30 дней с даты получения такого запроса.</p>
-                <p>1.5. Субъект персональных данных имеет право: получать информацию, касающуюся обработки его ПД; требовать уточнения его ПД, их блокирования или уничтожения в случае, если персональные данные являются неполными, устаревшими, неточными, незаконно полученными или не являются необходимыми для заявленной цели обработки; обжаловать в Роскомнадзоре или в судебном порядке неправомерные действия или бездействие Оператора при обработке его ПД. Указанные права могут быть реализованы путём обращения к Оператору по электронной почте: info@i-gran.ru.</p>
-                <p>1.6. Ответственность за нарушение требований законодательства РФ и локальных актов Оператора в сфере обработки и защиты персональных данных определяется в соответствии с законодательством Российской Федерации.</p>
-
+                <p>1.4. Основные права и обязанности Оператора.</p>
+                <p>1.4.1. Оператор имеет право:</p>
+                <ol>
+                    <li>самостоятельно определять состав и перечень мер, необходимых и достаточных для обеспечения выполнения обязанностей, предусмотренных Законом о персональных данных и принятыми в соответствии с ним нормативными правовыми актами, если иное не предусмотрено Законом о персональных данных или другими федеральными законами;</li>
+                    <li>поручить обработку персональных данных другому лицу с согласия субъекта персональных данных, если иное не предусмотрено федеральным законом, на основании заключаемого с этим лицом договора. Лицо, осуществляющее обработку персональных данных по поручению Оператора, обязано соблюдать принципы и правила обработки персональных данных, предусмотренные Законом о персональных данных;</li>
+                    <li>в случае отзыва субъектом персональных данных согласия на обработку персональных данных Оператор вправе продолжить обработку персональных данных без согласия субъекта персональных данных при наличии оснований, указанных в Законе о персональных данных.</li>
+                </ol>
+                <p>1.4.2. Оператор обязан:</p>
+                <ol>
+                    <li>организовывать обработку персональных данных в соответствии с требованиями Закона о персональных данных;</li>
+                    <li>отвечать на обращения и запросы субъектов персональных данных и их законных представителей в соответствии с требованиями Закона о персональных данных;</li>
+                    <li>сообщать в уполномоченный орган по защите прав субъектов персональных данных (далее — «Роскомнадзор») по запросу этого органа необходимую информацию в течение 30 дней с даты получения такого запроса.</li>
+                </ol>
+                <p>1.5. Основные права Субъектов персональных данных. Субъект персональных данных имеет право:</p>
+                <ol>
+                    <li>получать информацию, касающуюся обработки его персональных данных, за исключением случаев, предусмотренных федеральными законами. Сведения предоставляются Субъекту персональных данных Оператором в доступной форме, и в них не должны содержаться персональные данные, относящиеся к другим Субъектам персональных данных, за исключением случаев, когда имеются законные основания для раскрытия таких персональных данных. Перечень информации и порядок её получения установлен Законом о персональных данных;</li>
+                    <li>требовать от Оператора уточнения его персональных данных, их блокирования или уничтожения в случае, если персональные данные являются неполными, устаревшими, неточными, незаконно полученными или не являются необходимыми для заявленной цели обработки, а также принимать предусмотренные законом меры по защите своих прав;</li>
+                    <li>обжаловать в Роскомнадзоре или в судебном порядке неправомерные действия или бездействие Оператора при обработке его персональных данных.</li>
+                </ol>
+                <p>Субъект персональных данных может реализовать права по получению информации, касающейся обработки его персональных данных, а также права по уточнению его персональных данных, их блокированию или уничтожению, обратившись к Оператору с соответствующим запросом по электронной почте: <a href="mailto:info@i-gran.ru">info@i-gran.ru</a>.</p>
+                <p>1.6. Ответственность за нарушение требований законодательства Российской Федерации и локальных актов Оператора в сфере обработки и защиты персональных данных определяется в соответствии с законодательством Российской Федерации.</p>
                 <h3>2. Принципы обработки персональных данных</h3>
-                <p>2.1. Обработка ПД осуществляется в соответствии с требованиями законодательства РФ и на основе принципов: законности; ограничения обработки достижением конкретных, заранее определённых и законных целей; недопущения обработки ПД, несовместимой с целями сбора; обработки только тех ПД, которые отвечают целям их обработки; соответствия содержания и объёма обрабатываемых ПД заявленным целям; недопущения обработки избыточных ПД; обеспечения точности, достаточности и актуальности ПД; уничтожения либо обезличивания ПД по достижении целей обработки.</p>
-
+                <p>2.1. Обработка персональных данных осуществляется Оператором в соответствии с требованиями законодательства Российской Федерации и на основе следующих принципов:</p>
+                <ol>
+                    <li>законности;</li>
+                    <li>ограничения обработки персональных данных достижением конкретных, заранее определённых и законных целей;</li>
+                    <li>недопущения обработки персональных данных, несовместимой с целями сбора персональных данных;</li>
+                    <li>недопущения объединения баз данных, содержащих персональные данные, обработка которых осуществляется в целях, несовместимых между собой;</li>
+                    <li>обработки только тех персональных данных, которые отвечают целям их обработки;</li>
+                    <li>соответствия содержания и объёма обрабатываемых персональных данных заявленным целям обработки;</li>
+                    <li>недопущения обработки избыточных персональных данных по отношению к заявленным целям их обработки;</li>
+                    <li>обеспечения точности, достаточности и актуальности персональных данных по отношению к целям обработки персональных данных;</li>
+                    <li>уничтожения либо обезличивания персональных данных по достижении целей их обработки или в случае утраты необходимости в достижении этих целей, при невозможности устранения Оператором допущенных нарушений персональных данных, если иное не предусмотрено федеральным законом.</li>
+                </ol>
                 <h3>3. Правовые основания обработки персональных данных</h3>
-                <p>3.1. Правовым основанием обработки ПД является совокупность нормативных правовых актов: Конституция РФ; Федеральный закон от 27.07.2006 № 152-ФЗ «О персональных данных»; Трудовой кодекс РФ; Гражданский кодекс РФ; Налоговый кодекс РФ; Федеральный закон от 06.12.2011 № 402-ФЗ «О бухгалтерском учёте»; иные нормативные правовые акты; локальные нормативные акты Оператора; согласие Субъекта персональных данных.</p>
-
+                <p>3.1. Правовым основанием обработки персональных данных является совокупность нормативных правовых актов, во исполнение которых и в соответствии с которыми Оператор осуществляет обработку персональных данных, в том числе:</p>
+                <ol>
+                    <li>Конституция Российской Федерации;</li>
+                    <li>Федеральный закон от 27 июля 2006 года № 152-ФЗ «О персональных данных»;</li>
+                    <li>Трудовой кодекс Российской Федерации;</li>
+                    <li>Гражданский кодекс Российской Федерации;</li>
+                    <li>Налоговый кодекс Российской Федерации;</li>
+                    <li>Федеральный закон от 6 декабря 2011 г. № 402-ФЗ «О бухгалтерском учёте»;</li>
+                    <li>иные нормативные правовые акты, регулирующие отношения, связанные с деятельностью Оператора;</li>
+                    <li>локальные нормативные акты Оператора;</li>
+                    <li>согласие Субъекта персональных данных на обработку персональных данных.</li>
+                </ol>
                 <h3>4. Цели и условия обработки персональных данных</h3>
-                <p>4.1–4.2. Обработка ПД ограничивается достижением конкретных, заранее определённых и законных целей. Содержание и объём обрабатываемых ПД должны соответствовать заявленным целям обработки.</p>
-                <p>4.3. Оператор может обрабатывать ПД следующих категорий субъектов: работники ОРГАНИЗАЦИИ, соискатели, контрагенты и представители контрагентов, посетители сайта.</p>
-                <p>4.3.1. К ПД работников относятся: фамилия, имя, отчество; дата и место рождения; гражданство; адрес регистрации и фактического проживания; документы об образовании; профессия и должность; реквизиты паспорта; контактный телефон; адрес электронной почты; сведения о доходах, стаже, трудовой книжке; ИНН, СНИЛС; сведения о семейном положении и детях; сведения воинского учёта; номер расчётного счёта; сведения о состоянии здоровья; видеозапись; данные, собираемые на сайте посредством агрегаторов статистики.</p>
-                <p>4.3.2–4.3.3. К ПД соискателей и контрагентов относятся: фамилия, имя, отчество; дата рождения; гражданство; адреса; реквизиты паспорта; контактный телефон; адрес электронной почты; СНИЛС; сведения о местах работы и рекомендации.</p>
-                <p>4.3.4. К ПД посетителей сайта относятся: сведения, указанные в п. 9.2 Политики; IP-адрес посетителя; при заполнении электронной формы на Сайте — фамилия, имя, отчество, контактный телефон, адрес электронной почты, сведения о компании и иные данные, указанные в форме.</p>
-                <p>4.4–4.7. Все ПД субъекта Оператор получает только от него самого. ПД являются конфиденциальной информацией. Генеральным директором определяются лица, ответственные за обработку ПД.</p>
-
+                <p>4.1. Обработка персональных данных ограничивается достижением конкретных, заранее определённых и законных целей. Не допускается обработка персональных данных, несовместимая с целями сбора персональных данных. Обработке подлежат только персональные данные, которые отвечают целям их обработки.</p>
+                <p>4.2. Содержание и объём обрабатываемых персональных данных должны соответствовать заявленным целям обработки, предусмотренным в настоящем разделе. Обрабатываемые персональные данные не должны быть избыточными по отношению к заявленным целям их обработки.</p>
+                <p>4.3. В соответствии с настоящей Политикой Оператор может обрабатывать персональные данные, принадлежащие следующим категориям субъектов персональных данных: работники ОРГАНИЗАЦИИ, соискатели на вакантные должности ОРГАНИЗАЦИИ, контрагенты и представители контрагентов по гражданско-правовым договорам, посетители сайта.</p>
+                <p>4.3.1. К ПД работников ОРГАНИЗАЦИИ относятся:</p>
+                <ol>
+                    <li>фамилия, имя, отчество;</li>
+                    <li>дата рождения;</li>
+                    <li>место рождения;</li>
+                    <li>гражданство;</li>
+                    <li>адрес постоянной/временной регистрации; адрес фактического проживания;</li>
+                    <li>документы об образовании и (или) квалификации или о наличии специальных знаний, профессиональной переподготовке, повышении квалификации, стажировке, присвоении учёной степени, учёного звания (если таковые имеются);</li>
+                    <li>профессия;</li>
+                    <li>наименование и реквизиты (серия и номер, дата выдачи, наименование и код выдавшего органа) документа, удостоверяющего личность лица на территории РФ;</li>
+                    <li>контактный телефон;</li>
+                    <li>адрес электронной почты;</li>
+                    <li>сведения о доходах;</li>
+                    <li>сведения о трудовом и общем стаже;</li>
+                    <li>трудовая книжка (вкладыши в трудовую книжку), сведения из электронной трудовой книжки;</li>
+                    <li>должность;</li>
+                    <li>идентификационный номер налогоплательщика, дата постановки его на учёт, реквизиты свидетельства постановки на учёт в налоговом органе;</li>
+                    <li>страховой номер индивидуального лицевого счёта (СНИЛС);</li>
+                    <li>сведения о семейном положении;</li>
+                    <li>сведения о перемене фамилии, имени, отчества;</li>
+                    <li>сведения о наличии детей (свидетельство о рождении);</li>
+                    <li>сведения из документов воинского учёта (военный билет, справка взамен военного билета, удостоверение гражданина, подлежащего призыву на военную службу);</li>
+                    <li>сведения о месте постановки на воинский учёт (Военный комиссариат), наличие в военном билете мобилизационного предписания;</li>
+                    <li>иные сведения, необходимые Оператору для корректного документального оформления правоотношений;</li>
+                    <li>номер расчётного счёта, банковские реквизиты;</li>
+                    <li>сведения о состоянии здоровья;</li>
+                    <li>сведения о судимости;</li>
+                    <li>видеозапись;</li>
+                    <li>данные, собираемые на сайте посредством агрегаторов статистики посетителей веб-сайтов.</li>
+                </ol>
+                <p>4.3.1.1. Обработка Оператором биометрических ПД работников (сведений, которые характеризуют физиологические и биологические особенности человека, на основании которых можно установить его личность) осуществляется в соответствии с требованиями законодательства Российской Федерации, а именно: изображение лица, полученное с помощью фотоустройств, используемое для идентификации физического лица в автоматизированном режиме.</p>
+                <p>4.3.1.2. Обработка Оператором специальных категорий ПД работников, касающихся состояния здоровья, осуществляется в соответствии с требованиями законодательства Российской Федерации.</p>
+                <p>4.3.1.3. Оператор обрабатывает ПД работников с целью содействия работникам в трудоустройстве, получении образования и продвижении по службе; предоставления справочной информации путём размещения персональных данных на сайте ОРГАНИЗАЦИИ.</p>
+                <p>4.3.2. К ПД соискателей на вакантные должности ОРГАНИЗАЦИИ относятся:</p>
+                <ol>
+                    <li>фамилия, имя, отчество; дата рождения;</li>
+                    <li>сведения об имеющемся гражданстве; адрес постоянной/временной регистрации; адрес фактического проживания;</li>
+                    <li>сведения об образовании и (или) квалификации или о наличии специальных знаний, профессиональной переподготовке, повышении квалификации, стажировке, присвоении учёной степени, учёного звания (если таковые имеются);</li>
+                    <li>профессия;</li>
+                    <li>наименование и реквизиты (серия и номер, дата выдачи, наименование и код выдавшего органа) документа, удостоверяющего личность лица на территории РФ;</li>
+                    <li>контактный телефон;</li>
+                    <li>адрес электронной почты;</li>
+                    <li>страховой номер индивидуального лицевого счёта (СНИЛС); сведения о местах работы; рекомендации с предыдущих мест работы.</li>
+                </ol>
+                <p>4.3.2.1. Обработка Оператором биометрических ПД соискателей на вакантные должности (сведений, которые характеризуют физиологические и биологические особенности человека, на основании которых можно установить его личность) не осуществляется.</p>
+                <p>4.3.2.2. Обработка Оператором специальных категорий ПД соискателей на вакантные должности, касающихся состояния здоровья, осуществляется в соответствии с требованиями законодательства Российской Федерации.</p>
+                <p>4.3.2.3. Оператор обрабатывает ПД соискателей с целью рассмотрения соискателя на вакантную должность и принятия решения о приёме либо отказе в приёме на работу.</p>
+                <p>4.3.3. К ПД контрагентов и представителей контрагентов по гражданско-правовым договорам ОРГАНИЗАЦИИ относятся:</p>
+                <ol>
+                    <li>фамилия, имя, отчество; дата рождения;</li>
+                    <li>сведения об имеющемся гражданстве; адрес постоянной/временной регистрации; адрес фактического проживания;</li>
+                    <li>наименование и реквизиты (серия и номер, дата выдачи, наименование и код выдавшего органа) документа, удостоверяющего личность лица на территории РФ;</li>
+                    <li>контактный телефон;</li>
+                    <li>адрес электронной почты;</li>
+                    <li>страховой номер индивидуального лицевого счёта (СНИЛС); сведения о местах работы; рекомендации с предыдущих мест работы.</li>
+                </ol>
+                <p>4.3.4. К ПД посетителей сайта ОРГАНИЗАЦИИ относятся:</p>
+                <ol>
+                    <li>сведения, указанные в п. 9.2 Политики;</li>
+                    <li>IP-адрес посетителя;</li>
+                    <li>при заполнении посетителем электронной формы на Сайте — иные категории персональных данных, указанные в электронной форме, в т.ч.: фамилия, имя, отчество; дата рождения; сведения об имеющемся гражданстве; адрес постоянной/временной регистрации; адрес фактического проживания; наименование и реквизиты документа, удостоверяющего личность лица на территории РФ; контактный телефон; адрес электронной почты; сведения о местах работы.</li>
+                </ol>
+                <p>4.4. Все ПД субъекта Оператор может получить только от него самого. В случаях, когда Оператор может получить необходимые ПД субъекта только у третьего лица, Оператор должен уведомить об этом субъекта ПД.</p>
+                <p>4.5. ПД субъекта персональных данных являются конфиденциальной информацией и не могут быть использованы Оператором или любым иным лицом в личных целях.</p>
+                <p>4.6. ПД субъектов персональных данных, обрабатываемые Оператором, могут быть ограниченного доступа и общедоступные.</p>
+                <p>4.7. Генеральным директором ОРГАНИЗАЦИИ определяются лица, ответственные за сбор, хранение, обработку, защиту и передачу ПД субъектов ПД (далее — уполномоченные лица).</p>
                 <h3>5. Порядок сбора и хранения персональных данных</h3>
-                <p>5.1. При сборе ПД Оператор обеспечивает запись, систематизацию, накопление, хранение, уточнение, извлечение ПД граждан РФ с использованием баз данных, находящихся на территории Российской Федерации.</p>
-                <p>5.2–5.7. Оператор осуществляет хранение ПД в форме, позволяющей определить субъекта, не дольше, чем этого требуют цели обработки. Обработка осуществляется неавтоматизированным, автоматизированным и смешанным способами. Оператор не раскрывает третьим лицам и не распространяет ПД без согласия субъекта, если иное не предусмотрено федеральным законодательством.</p>
-
+                <p>5.1. При сборе персональных данных Оператор обеспечивает запись, систематизацию, накопление, хранение, уточнение (обновление, изменение), извлечение персональных данных граждан Российской Федерации с использованием баз данных, находящихся на территории Российской Федерации.</p>
+                <p>5.2. Лица, передавшие Оператору сведения о другом Субъекте персональных данных, не имея при этом согласия субъекта, чьи персональные данные были переданы, несут ответственность в соответствии с законодательством Российской Федерации.</p>
+                <p>5.3. Оператор осуществляет хранение персональных данных в форме, позволяющей определить субъекта персональных данных, не дольше, чем этого требуют цели обработки персональных данных, если срок хранения персональных данных не установлен федеральным законом, договором, стороной которого, выгодоприобретателем или поручителем по которому является Субъект персональных данных.</p>
+                <p>5.4. Обработка персональных данных осуществляется Оператором следующими способами:</p>
+                <ol>
+                    <li>неавтоматизированная обработка персональных данных;</li>
+                    <li>автоматизированная обработка персональных данных с передачей полученной информации по информационно-телекоммуникационным сетям или без таковой;</li>
+                    <li>смешанная обработка персональных данных.</li>
+                </ol>
+                <p>5.5. Сроки обработки персональных данных определены с учётом:</p>
+                <ol>
+                    <li>установленных целей обработки персональных данных;</li>
+                    <li>сроков действия договоров с субъектами персональных данных и согласий субъектов персональных данных на обработку их персональных данных;</li>
+                    <li>сроков, определённых законодательством о персональных данных.</li>
+                </ol>
+                <p>5.6. Оператор не раскрывает третьим лицам и не распространяет персональные данные без согласия субъекта персональных данных (если иное не предусмотрено федеральным законодательством РФ).</p>
+                <p>5.7. Условием прекращения обработки персональных данных может являться достижение целей обработки персональных данных, истечение срока действия согласия или отзыв согласия субъекта персональных данных на обработку его персональных данных, а также выявление неправомерной обработки персональных данных.</p>
                 <h3>6. Безопасность персональных данных</h3>
-                <p>6.1–6.2. Для обеспечения безопасности ПД Оператор принимает необходимые и достаточные правовые, организационные и технические меры для защиты ПД от неправомерного или случайного доступа, уничтожения, изменения, блокирования, копирования, предоставления, распространения согласно ФЗ № 152. Приняты локальные акты по вопросам безопасности ПД; работники ознакомлены с настоящей Политикой.</p>
-
+                <p>6.1. Для обеспечения безопасности персональных данных при их обработке Оператор принимает необходимые и достаточные правовые, организационные и технические меры для защиты персональных данных от неправомерного или случайного доступа к ним, их уничтожения, изменения, блокирования, копирования, предоставления, распространения, а также от иных неправомерных действий в отношении персональных данных согласно Федеральному закону от 27 июля 2006 г. № 152-ФЗ «О персональных данных» и принятым в соответствии с ним нормативным правовым актам.</p>
+                <p>6.2. Оператором приняты локальные акты по вопросам безопасности персональных данных. Работники Оператора, имеющие доступ к персональным данным, ознакомлены с настоящей Политикой и локальными актами по вопросам безопасности персональных данных.</p>
                 <h3>7. Защита персональных данных</h3>
-                <p>7.1. Оператор определяет угрозы безопасности ПД, принимает локальные нормативные акты, назначает ответственных лиц, создаёт необходимые условия для работы с ПД, организует учёт документов, хранение ПД в условиях, исключающих неправомерный доступ, и обучение работников.</p>
-
-                <h3>8. Актуализация, исправление, удаление и уничтожение ПД, ответы на запросы субъектов</h3>
-                <p>8.1. Сведения об обработке ПД предоставляются Субъекту при обращении либо получении запроса. Для получения информации субъект может направить письменный запрос по электронной почте info@i-gran.ru.</p>
-                <p>8.2–8.3. В случае выявления неточных или неправомерно обрабатываемых ПД Оператор осуществляет их блокирование и уточнение в течение семи рабочих дней.</p>
-                <p>8.4. При достижении целей обработки либо отзыве согласия ПД подлежат уничтожению в течение 30 дней, за исключением случаев, предусмотренных законодательством РФ.</p>
-
-                <h3>9. Условия обработки ПД и применения иных технологий отслеживания поведения</h3>
-                <p>9.1. Передача ПД посетителей сайта при обработке в аналитических целях сторонними сервисами (включая систему аналитики «Яндекс.Метрика») осуществляется путём их предоставления определённому кругу лиц или открытия санкционированного доступа к ним.</p>
-                <p>9.2. Сторонние сервисы (включая «Яндекс.Метрика») в аналитических целях обрабатывают следующие ПД посетителей: пол; возраст; географическое (общее) местоположение; источники переходов на сайт; ключевые фразы, по которым пользователи переходят на сайт; показатели отказов; время пребывания на сайте; глубину просмотра; кликабельность объявлений; конверсию.</p>
-                <p>9.3. Специальные инструменты платформы, на которой создан сайт Оператора, в аналитических целях обрабатывают: IP-адрес устройств; общее местоположение; данные об устройстве и браузере; дату и время использования; зарегистрированную активность (сеансы, клики, движение мыши); веб-маяки.</p>
-
+                <p>7.1. Оператор принимает необходимые правовые, организационные и технические меры для защиты персональных данных от неправомерного или случайного доступа к ним, уничтожения, изменения, блокирования, распространения и других несанкционированных действий, в том числе:</p>
+                <ol>
+                    <li>определяет угрозы безопасности персональных данных при их обработке;</li>
+                    <li>принимает локальные нормативные акты и иные документы, регулирующие отношения в сфере обработки и защиты персональных данных;</li>
+                    <li>назначает лиц, ответственных за обеспечение безопасности персональных данных в структурных подразделениях и информационных системах Оператора;</li>
+                    <li>создаёт необходимые условия для работы с персональными данными;</li>
+                    <li>организует учёт документов, содержащих персональные данные;</li>
+                    <li>организует работу с информационными системами, в которых обрабатываются персональные данные;</li>
+                    <li>хранит персональные данные в условиях, при которых обеспечивается их сохранность и исключается неправомерный доступ к ним;</li>
+                    <li>организует обучение работников Оператора, осуществляющих обработку персональных данных.</li>
+                </ol>
+                <h3>8. Актуализация, исправление, удаление и уничтожение персональных данных, ответы на запросы субъектов на доступ к персональным данным</h3>
+                <p>8.1. Подтверждение факта обработки персональных данных Оператором, правовые основания и цели обработки персональных данных, а также иные сведения, указанные в ч. 7 ст. 14 Закона о персональных данных, предоставляются Оператором Субъекту персональных данных или его представителю при обращении либо при получении запроса Субъекта персональных данных или его представителя. В предоставляемые сведения не включаются персональные данные, относящиеся к другим Субъектам персональных данных, за исключением случаев, когда имеются законные основания для раскрытия таких персональных данных.</p>
+                <p>Запрос должен содержать:</p>
+                <ol>
+                    <li>номер основного документа, удостоверяющего личность Субъекта персональных данных или его представителя, сведения о дате выдачи указанного документа и выдавшем его органе;</li>
+                    <li>сведения, подтверждающие участие Субъекта персональных данных в отношениях с Оператором (номер договора, дата заключения договора, условное словесное обозначение и (или) иные сведения), либо сведения, иным образом подтверждающие факт обработки персональных данных Оператором;</li>
+                    <li>подпись Субъекта персональных данных или его представителя.</li>
+                </ol>
+                <p>Запрос может быть направлен в форме электронного документа и подписан электронной подписью в соответствии с законодательством Российской Федерации.</p>
+                <p>Для получения указанной информации субъект персональных данных может отправить письменный запрос по электронной почте <a href="mailto:info@i-gran.ru">info@i-gran.ru</a>. Если в обращении (запросе) Субъекта персональных данных не отражены в соответствии с требованиями Закона о персональных данных все необходимые сведения или субъект не обладает правами доступа к запрашиваемой информации, то ему направляется мотивированный отказ.</p>
+                <p>Право Субъекта персональных данных на доступ к его персональным данным может быть ограничено в соответствии с ч. 8 ст. 14 Закона о персональных данных, в том числе если доступ Субъекта персональных данных к его персональным данным нарушает права и законные интересы третьих лиц.</p>
+                <p>8.2. В случае выявления неточных персональных данных при обращении Субъекта персональных данных или его представителя либо по их запросу или по запросу Роскомнадзора Оператор осуществляет блокирование персональных данных, относящихся к этому Субъекту персональных данных, с момента такого обращения или получения указанного запроса на период проверки, если блокирование персональных данных не нарушает права и законные интересы Субъекта персональных данных или третьих лиц. В случае подтверждения факта неточности персональных данных Оператор на основании сведений, представленных субъектом персональных данных или его представителем либо Роскомнадзором, или иных необходимых документов уточняет персональные данные в течение семи рабочих дней со дня представления таких сведений и снимает блокирование персональных данных.</p>
+                <p>8.3. В случае выявления неправомерной обработки персональных данных при обращении (запросе) Субъекта персональных данных или его представителя либо Роскомнадзора Оператор осуществляет блокирование неправомерно обрабатываемых персональных данных, относящихся к этому Субъекту персональных данных, с момента такого обращения или получения запроса.</p>
+                <p>8.4. При достижении целей обработки персональных данных, а также в случае отзыва Субъектом персональных данных согласия на их обработку персональные данные подлежат уничтожению в течение 30 дней, за исключением если:</p>
+                <ol>
+                    <li>иное не предусмотрено договором, стороной которого является Субъект персональных данных;</li>
+                    <li>оператор не вправе осуществлять обработку без согласия Субъекта персональных данных на основаниях, предусмотренных Законом о персональных данных или иными федеральными законами;</li>
+                    <li>иное не предусмотрено другим соглашением между Оператором и Субъектом персональных данных;</li>
+                    <li>иное не предусмотрено законодательством Российской Федерации.</li>
+                </ol>
+                <h3>9. Условия обработки персональных данных и применения иных технологий отслеживания поведения</h3>
+                <p>9.1. Передача персональных данных посетителей и пользователей сайта Оператора при их обработке в аналитических целях сторонними сервисами (включая систему аналитики «Яндекс.Метрика»), а также специальными инструментами индивидуально спроектированной платформы, на которой создан сайт Оператора, осуществляется путём их предоставления определённому кругу лиц или открытия санкционированного доступа к ним.</p>
+                <p>9.2. Сторонние сервисы (включая систему аналитики «Яндекс.Метрика») в аналитических целях обрабатывают следующие персональные данные посетителей и пользователей сайта Оператора:</p>
+                <ul>
+                    <li>пол;</li>
+                    <li>возраст;</li>
+                    <li>географическое (общее) местоположение;</li>
+                    <li>источники переходов на сайт;</li>
+                    <li>ключевые фразы, по которым пользователи переходят на сайт;</li>
+                    <li>показатели отказов;</li>
+                    <li>время пребывания на сайте;</li>
+                    <li>глубина просмотра;</li>
+                    <li>кликабельность объявлений;</li>
+                    <li>конверсия.</li>
+                </ul>
+                <p>9.3. Специальные инструменты индивидуально спроектированной платформы, на которой создан сайт Оператора, в аналитических целях обрабатывают следующие персональные данные посетителей и пользователей сайта Оператора:</p>
+                <ul>
+                    <li>IP-адрес устройств субъекта персональных данных;</li>
+                    <li>общее местоположение;</li>
+                    <li>данные об устройстве и приложении (тип, операционная система, идентификатор мобильного устройства или приложения, версия браузера, используемые языковые настройки и язык);</li>
+                    <li>дата и время отметки об использовании устройства;</li>
+                    <li>зарегистрированная активность (сеансы, клики, использование функций, зарегистрированные действия, движение мыши и другие взаимодействия);</li>
+                    <li>веб-маяки (включаются, в частности, в рассылаемые электронными средствами материалы с целью определить, открывались ли эти сообщения и что с ними происходило впоследствии).</li>
+                </ul>
                 <h3>10. Ссылки на сайты третьих лиц</h3>
                 <p>10.1. На сайте могут быть размещены ссылки на сторонние сайты и службы, которые не контролируются Оператором. Оператор не несёт ответственности за безопасность или конфиденциальность любой информации, собираемой сторонними сайтами или службами.</p>
-
                 <h3>11. Заключительные положения</h3>
                 <p>11.1. Во исполнение требований ч. 2 ст. 18.1 Закона о персональных данных настоящая Политика находится по адресу местонахождения Оператора, а также публикуется в свободном доступе в информационно-телекоммуникационной сети «Интернет» на сайте Оператора.</p>
             </div>
         </div>
     </div>
 
-    <!-- COOKIE BANNER -->
+    <!-- COOKIE BANNER (единственный, одна кнопка) -->
     <div class="cookie-banner" id="cookieBanner">
         <div class="cookie-banner-icon">🍪</div>
         <div class="cookie-banner-text">
@@ -1002,7 +610,6 @@
         </div>
         <div class="cookie-banner-actions">
             <button class="cookie-btn accept" id="cookieAccept">Принять</button>
-            <button class="cookie-btn decline" id="cookieDecline">Отклонить</button>
         </div>
     </div>
 
@@ -1010,7 +617,7 @@
         <div class="footer-content">
             <div class="footer-col">
                 <div class="logo" style="margin-bottom: 1rem;">GRAN</div>
-                <p style="font-size: 0.9rem;">Надёжный B2B-партнёр для производственных предприятий с 2014 года.</p>
+                <p style="font-size: 0.9rem;">Надёжный B2B-партнёр для производственных предприятий с 2010 года.</p>
                 <div class="footer-legal">
                     <p><strong>ООО «Гран»</strong></p>
                     <p>ИНН: 2635267032 / КПП: 263501001</p>
@@ -1037,14 +644,6 @@
                     <li><span class="footer-contact" style="opacity:0.7;"><span class="icon">📱</span><span>MAX (скоро)</span></span></li>
                 </ul>
             </div>
-            <div class="footer-col">
-                <h4>Документы</h4>
-                <ul>
-                    <li><a data-open="agreementModal">Пользовательское соглашение</a></li>
-                    <li><a data-open="privacyModal">Политика обработки ПДн</a></li>
-                    <li><a data-open="privacyModal">Обработка файлов Cookie</a></li>
-                </ul>
-            </div>
         </div>
         <div class="footer-bottom">
             <p>© 2026 ООО «Гран». Все права защищены. Сайт использует файлы Cookie и сервис веб-аналитики Яндекс.Метрика.</p>
@@ -1057,6 +656,7 @@
 
     <script src="products.js"></script>
     <script>
+    document.addEventListener('DOMContentLoaded', function() {
         const header = document.getElementById('header');
         window.addEventListener('scroll', () => { header.classList.toggle('scrolled', window.scrollY > 50); });
 
@@ -1064,13 +664,11 @@
         const mobileMenu = document.getElementById('mobileMenu');
         function toggleMobileMenu() { mobileMenuBtn.classList.toggle('active'); mobileMenu.classList.toggle('active'); document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : ''; }
         mobileMenuBtn.addEventListener('click', toggleMobileMenu);
-        document.querySelectorAll('.mobile-link').forEach(link => link.addEventListener('click', () => { if (mobileMenu.classList.contains('active')) toggleMobileMenu(); }));
+        document.querySelectorAll('.mobile-link').forEach(link => { link.addEventListener('click', () => { if (mobileMenu.classList.contains('active')) toggleMobileMenu(); }); });
 
-        const aboutBtns = [document.getElementById('aboutBtn'), document.getElementById('mobileAboutBtn'), document.getElementById('footerAboutBtn')];
-        aboutBtns.forEach(btn => { if (btn) btn.addEventListener('click', (e) => { e.preventDefault(); window.location.href = 'index.html#about'; }); });
+        ['aboutBtn','mobileAboutBtn','footerAboutBtn'].forEach(id => { const el = document.getElementById(id); if (el) el.addEventListener('click', (e) => { e.preventDefault(); window.location.href = 'index.html#about'; }); });
 
-        // ===== УНИВЕРСАЛЬНЫЕ МОДАЛЬНЫЕ ОКНА =====
-        const modals = document.querySelectorAll('.doc-modal');
+        // ===== МОДАЛЬНЫЕ ОКНА =====
         function openModal(id) {
             const modal = document.getElementById(id);
             if (!modal) return;
@@ -1078,58 +676,26 @@
             document.body.style.overflow = 'hidden';
             if (mobileMenu.classList.contains('active')) toggleMobileMenu();
         }
-        function closeAllModals() { modals.forEach(m => m.classList.remove('active')); document.body.style.overflow = ''; }
+        function closeAllModals() { document.querySelectorAll('.doc-modal').forEach(m => m.classList.remove('active')); document.body.style.overflow = ''; }
         document.querySelectorAll('[data-open]').forEach(el => { el.addEventListener('click', (e) => { e.preventDefault(); openModal(el.dataset.open); }); });
         document.querySelectorAll('.doc-modal-close').forEach(btn => { btn.addEventListener('click', closeAllModals); });
-        modals.forEach(modal => { modal.addEventListener('click', (e) => { if (e.target === modal) closeAllModals(); }); });
+        document.querySelectorAll('.doc-modal').forEach(modal => { modal.addEventListener('click', (e) => { if (e.target === modal) closeAllModals(); }); });
         document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeAllModals(); });
 
         // ===== COOKIE BANNER =====
         const cookieBanner = document.getElementById('cookieBanner');
         const COOKIE_KEY = 'granCookieConsent';
-        const refusalOverlay = document.getElementById('cookieRefusalOverlay');
-        const retryBtn = document.getElementById('cookieRetryBtn');
-
-        // Показываем баннер только если НЕ было согласия
         if (localStorage.getItem(COOKIE_KEY) !== 'accepted') {
-            setTimeout(() => {
-                if (cookieBanner) cookieBanner.classList.add('show');
-            }, 800);
+            setTimeout(() => { if (cookieBanner) cookieBanner.classList.add('show'); }, 800);
         }
-
-        // Кнопка "Принять"
-        if (document.getElementById('cookieAccept')) {
-            document.getElementById('cookieAccept').addEventListener('click', () => {
+        const cookieAccept = document.getElementById('cookieAccept');
+        if (cookieAccept) {
+            cookieAccept.addEventListener('click', () => {
                 localStorage.setItem(COOKIE_KEY, 'accepted');
                 cookieBanner.classList.remove('show');
             });
         }
 
-        // Кнопка "Отклонить"
-        if (document.getElementById('cookieDecline')) {
-            document.getElementById('cookieDecline').addEventListener('click', () => {
-                // НЕ запоминаем отказ — при следующем обновлении снова покажем
-                cookieBanner.classList.remove('show');
-                
-                // Пытаемся закрыть вкладку
-                try { window.close(); } catch(e) {}
-                
-                // Если вкладка не закрылась — показываем заглушку
-                if (!window.closed) {
-                    document.body.style.overflow = 'hidden';
-                    if (refusalOverlay) refusalOverlay.style.display = 'flex';
-                }
-            });
-        }
-
-        // Кнопка "Принять и продолжить" на заглушке
-        if (retryBtn) {
-            retryBtn.addEventListener('click', () => {
-                localStorage.setItem(COOKIE_KEY, 'accepted');
-                if (refusalOverlay) refusalOverlay.style.display = 'none';
-                document.body.style.overflow = '';
-            });
-        }
         // ===== КОРЗИНА =====
         let cart = JSON.parse(localStorage.getItem('granCart') || '[]');
         function updateCartBadge() { const badge = document.getElementById('cartBadge'); if (badge) { const count = cart.reduce((sum, item) => sum + item.quantity, 0); badge.textContent = count; badge.classList.toggle('show', count > 0); } }
@@ -1305,19 +871,7 @@
         }
 
         updateCartBadge();
+    });
     </script>
-
-    <!-- ЗАГЛУШКА ПРИ ОТКЛОНЕНИИ COOKIE -->
-<div id="cookieRefusalOverlay" style="display:none; position:fixed; inset:0; background:var(--color-primary); z-index:9999; flex-direction:column; align-items:center; justify-content:center; padding:2rem; text-align:center; color:var(--color-bg);">
-    <div style="font-size:4rem; margin-bottom:1.5rem;">🍪</div>
-    <h2 style="font-family:var(--font-heading); font-size:2rem; margin-bottom:1rem;">Сайт использует файлы Cookie</h2>
-    <p style="max-width:500px; font-size:1.1rem; line-height:1.6; opacity:0.9; margin-bottom:2rem;">
-        Для корректной работы сайта и улучшения пользовательского опыта необходимо принять использование файлов Cookie и систем веб-аналитики.
-    </p>
-    <button id="cookieRetryBtn" style="padding:1rem 2.5rem; background:var(--color-accent); color:var(--color-primary); border:none; border-radius:var(--radius-sm); font-size:1rem; font-weight:700; cursor:pointer; font-family:var(--font-body);">
-        Принять и продолжить
-    </button>
-</div>
-
 </body>
 </html>
