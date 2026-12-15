@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Каталог продукции Гран — сырьё и ингредиенты для пищевой, фармацевтической, косметической и ветеринарной промышленности. Аминокислоты, витамины, минералы, экстракты, премиксы, ферменты.">
+    <meta name="description" content="Каталог продукции Гран — сырьё и ингредиенты для пищевой, фармацевтической, косметической и ветеринарной промышленности.">
     <meta name="keywords" content="сырьё для производства, аминокислоты, витамины, минералы, экстракты, премиксы, ферменты, коллаген, хондропротекторы, каталог, Гран">
     <title>Каталог продукции — Гран</title>
 
@@ -14,16 +14,16 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Audiowide&display=swap" rel="stylesheet">
 
-    <!-- Yandex.Metrika counter — ЗАМЕНИ 00000000 НА РЕАЛЬНЫЙ ID СЧЁТЧИКА -->
+    <!-- Yandex.Metrika counter -->
     <script type="text/javascript">
         (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
         m[i].l=1*new Date();
         for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
         k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})
-        (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
-        ym(00000000, "init", { clickmap:true, trackLinks:true, accurateTrackBounce:true, webvisor:true });
+        (window, document, "script", "https://mc.yandex.ru/metrika/tag.js?id=115105881", "ym");
+        ym(115105881, "init", { ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
     </script>
-    <noscript><div><img src="https://mc.yandex.ru/watch/00000000" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    <noscript><div><img src="https://mc.yandex.ru/watch/115105881" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
     <!-- /Yandex.Metrika counter -->
 
     <style>
@@ -55,34 +55,75 @@
         html { scroll-behavior: smooth; }
         body { font-family: var(--font-body); background-color: var(--color-bg); color: var(--color-text); line-height: 1.6; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
 
-        /* HEADER */
-        header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background: linear-gradient(135deg, rgba(38, 73, 73, 0.98) 0%, rgba(22, 50, 50, 0.98) 100%); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); padding: 1.25rem 0; transition: var(--transition); box-shadow: 0 4px 20px rgba(22, 50, 50, 0.25); }
-        header.scrolled { padding: 0.875rem 0; }
-        .nav-container { display: flex; justify-content: space-between; align-items: center; max-width: 1400px; margin: 0 auto; padding: 0 2rem; }
-        .logo { font-family: var(--font-logo); font-size: 2rem; font-weight: 400; color: var(--color-bg); letter-spacing: 0.05em; text-decoration: none; }
+        /* HEADER (двухстрочный) */
+        header { position: fixed; top: 0; left: 0; width: 100%; z-index: 1000; background: linear-gradient(135deg, rgba(38, 73, 73, 0.98) 0%, rgba(22, 50, 50, 0.98) 100%); backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px); padding: 0.75rem 0; transition: var(--transition); box-shadow: 0 4px 20px rgba(22, 50, 50, 0.25); }
+        .nav-container { display: flex; flex-direction: column; max-width: 1400px; margin: 0 auto; padding: 0 2rem; gap: 0.75rem; }
+        .header-top { display: flex; justify-content: space-between; align-items: center; width: 100%; }
+        .header-bottom { display: flex; justify-content: space-between; align-items: center; width: 100%; padding-top: 0.75rem; border-top: 1px solid rgba(240, 244, 243, 0.1); }
+        .logo { font-family: var(--font-logo); font-size: 1.8rem; font-weight: 400; color: var(--color-bg); letter-spacing: 0.05em; text-decoration: none; }
         .nav-links { display: flex; gap: 2.5rem; list-style: none; align-items: center; }
         .nav-links a { font-size: 0.9rem; font-weight: 500; color: rgba(240, 244, 243, 0.95); text-decoration: none; transition: var(--transition); cursor: pointer; }
         .nav-links a:hover { color: var(--color-accent); }
-        .header-contacts { display: flex; align-items: center; gap: 1.5rem; margin-right: 1.5rem; }
+        .header-contacts { display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; }
         .header-contact-link { color: rgba(240, 244, 243, 0.9); text-decoration: none; font-size: 0.85rem; font-weight: 500; transition: var(--transition); display: flex; align-items: center; gap: 0.5rem; }
         .header-contact-link:hover { color: var(--color-accent); }
         .header-contact-link .icon { font-size: 1rem; }
-        .header-contact-link svg {
-            width: 18px;
-            height: 18px;
-            flex-shrink: 0;
-            fill: currentColor;
+        .header-contact-link svg { width: 18px; height: 18px; flex-shrink: 0; fill: currentColor; }
+        .header-actions { display: flex; align-items: center; gap: 1rem; }
+
+        /* КОРЗИНА В ХЕДЕРЕ — КРАСИВАЯ */
+        .cart-btn { 
+            position: relative; 
+            background: rgba(240, 244, 243, 0.15); 
+            border: 1px solid rgba(240, 244, 243, 0.2);
+            width: 48px; 
+            height: 48px; 
+            border-radius: 12px; 
+            cursor: pointer; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            transition: var(--transition);
         }
-        .header-contact-link:hover svg { transform: scale(1.1); transition: var(--transition); }
-        .nav-actions { display: flex; align-items: center; gap: 1rem; }
-        .cart-btn { position: relative; background: rgba(240, 244, 243, 0.15); border: none; width: 44px; height: 44px; border-radius: var(--radius-sm); cursor: pointer; display: flex; align-items: center; justify-content: center; transition: var(--transition); }
-        .cart-btn:hover { background: rgba(240, 244, 243, 0.25); }
+        .cart-btn:hover { 
+            background: rgba(240, 244, 243, 0.25); 
+            transform: translateY(-2px);
+        }
         .cart-btn svg { width: 22px; height: 22px; stroke: var(--color-bg); }
-        .cart-badge { position: absolute; top: -6px; right: -6px; background: var(--color-accent); color: var(--color-primary); font-size: 0.7rem; font-weight: 700; width: 20px; height: 20px; border-radius: 50%; display: flex; align-items: center; justify-content: center; opacity: 0; transform: scale(0); transition: var(--transition); }
-        .cart-badge.show { opacity: 1; transform: scale(1); }
+        .cart-badge { 
+            position: absolute; 
+            top: -6px; 
+            right: -6px; 
+            background: var(--color-accent); 
+            color: var(--color-primary); 
+            font-size: 0.7rem; 
+            font-weight: 700; 
+            min-width: 22px; 
+            height: 22px; 
+            border-radius: 11px; 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            padding: 0 5px;
+            opacity: 0; 
+            transform: scale(0); 
+            transition: var(--transition);
+            border: 2px solid var(--color-primary);
+        }
+        .cart-badge.show { 
+            opacity: 1; 
+            transform: scale(1); 
+            animation: badgePop 0.3s ease;
+        }
+        @keyframes badgePop {
+            0% { transform: scale(0); }
+            50% { transform: scale(1.3); }
+            100% { transform: scale(1); }
+        }
+
         .btn-contact { display: inline-flex; align-items: center; gap: 0.75rem; padding: 0.875rem 1.75rem; background: linear-gradient(135deg, var(--color-bg) 0%, #E8EDEB 100%); color: var(--color-primary); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; border-radius: var(--radius-sm); text-decoration: none; transition: var(--transition); box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2); }
         .btn-contact:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201, 169, 98, 0.4); }
-        .mobile-menu-btn { display: none; width: 44px; height: 44px; flex-direction: column; justify-content: center; align-items: center; gap: 6px; background: none; border: none; cursor: pointer; z-index: 1002; }
+        .mobile-menu-btn { display: none; width: 44px; height: 44px; flex-direction: column; justify-content: center; align-items: center; gap: 6px; background: none; border: none; cursor: pointer; z-index: 1002; position: absolute; top: 1rem; right: 1.25rem; }
         .mobile-menu-btn span { display: block; width: 24px; height: 2px; background-color: var(--color-bg); transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1); }
         .mobile-menu-btn.active span:nth-child(1) { transform: translateY(8px) rotate(45deg); }
         .mobile-menu-btn.active span:nth-child(2) { opacity: 0; }
@@ -90,8 +131,6 @@
         .mobile-menu { position: fixed; top: 0; left: 0; width: 100%; height: 100vh; height: 100dvh; background: linear-gradient(160deg, #0F2A2A 0%, #163232 50%, #264949 100%); z-index: 1001; display: flex; flex-direction: column; justify-content: center; align-items: center; padding: 2rem; opacity: 0; visibility: hidden; transition: opacity 0.4s ease, visibility 0.4s ease; }
         .mobile-menu.active { opacity: 1; visibility: visible; }
         .mobile-menu-nav { list-style: none; width: 100%; max-width: 400px; position: relative; z-index: 1; }
-        .mobile-menu-nav li { opacity: 0; transform: translateY(20px); transition: opacity 0.4s ease, transform 0.4s ease; }
-        .mobile-menu.active .mobile-menu-nav li { opacity: 1; transform: translateY(0); }
         .mobile-menu-nav a { display: block; font-family: var(--font-heading); font-size: 2rem; font-weight: 600; color: var(--color-bg); text-decoration: none; padding: 1.25rem 0; border-bottom: 1px solid rgba(240, 244, 243, 0.15); cursor: pointer; }
         .mobile-menu-nav a:hover { color: var(--color-accent); }
         .mobile-menu-footer { position: absolute; bottom: 2rem; left: 2rem; right: 2rem; text-align: center; color: rgba(240, 244, 243, 0.6); font-size: 0.8rem; z-index: 1; }
@@ -103,15 +142,15 @@
         .bg-watermark { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 500px; height: 500px; background-image: url('logo.svg'); background-repeat: no-repeat; background-position: center; background-size: contain; opacity: 0.12; pointer-events: none; z-index: 0; }
 
         /* CATALOG PAGE */
-        .catalog-page { padding-top: 100px; min-height: 100vh; position: relative; overflow: hidden; }
-        .catalog-header { background: linear-gradient(135deg, var(--color-bg) 0%, #E8EDEB 100%); padding: 4rem 0 3rem; text-align: center; position: relative; }
+        .catalog-page { padding-top: 150px; min-height: 100vh; position: relative; overflow: hidden; }
+        .catalog-header { background: linear-gradient(135deg, var(--color-bg) 0%, #E8EDEB 100%); padding: 3rem 0 2.5rem; text-align: center; position: relative; }
         .catalog-title-wrapper { position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 1.5rem; margin-bottom: 1rem; }
         .catalog-title-line { width: 60px; height: 1px; background: linear-gradient(90deg, transparent, var(--color-primary-mid), transparent); position: relative; }
         .catalog-title-line::before { content: ''; position: absolute; top: -3px; width: 7px; height: 7px; background: var(--color-accent); border-radius: 50%; }
         .catalog-title-line.left::before { right: 0; }
         .catalog-title-line.right::before { left: 0; }
         .catalog-header h1 { font-family: var(--font-heading); font-size: clamp(2.5rem, 5vw, 4rem); font-weight: 700; color: var(--color-primary); margin-bottom: 1rem; position: relative; z-index: 1; letter-spacing: 0.02em; }
-        .catalog-header p { font-size: 1.1rem; color: var(--color-text-muted); max-width: 600px; margin: 0 auto 2rem; position: relative; z-index: 1; }
+        .catalog-header p { font-size: 1.1rem; color: var(--color-text-muted); max-width: 600px; margin: 0 auto; position: relative; z-index: 1; }
 
         .catalog-controls { max-width: 1400px; margin: 0 auto; padding: 2rem 2rem 0; position: relative; z-index: 1; }
         .search-box { position: relative; max-width: 600px; margin: 0 auto; }
@@ -124,7 +163,6 @@
         .filter-toggle-btn:hover { border-color: var(--color-primary-mid); color: var(--color-primary-mid); }
         .filter-toggle-btn.active { background: var(--color-primary-mid); color: white; border-color: var(--color-primary-mid); }
 
-        /* ФИЛЬТР КАТЕГОРИЙ: на десктопе перенос в 2-3 строки, всё видно */
         .category-filter { max-width: 1400px; margin: 1.5rem auto 0; padding: 0 2rem; display: flex; flex-wrap: wrap; gap: 0.75rem; position: relative; z-index: 1; }
         .filter-btn { padding: 0.75rem 1.25rem; background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 50px; font-size: 0.85rem; font-weight: 600; color: var(--color-text); cursor: pointer; transition: var(--transition); font-family: var(--font-body); white-space: nowrap; flex: 0 0 auto; }
         .filter-btn:hover { border-color: var(--color-primary-mid); color: var(--color-primary-mid); }
@@ -132,7 +170,7 @@
 
         .mobile-filter-panel { display: none; max-width: 1400px; margin: 1rem auto 0; padding: 0 2rem; position: relative; z-index: 1; }
         .mobile-filter-panel.active { display: block; }
-        .mobile-filter-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.75rem; padding: 1rem 0; }
+        .mobile-filter-grid { display: grid; grid-template-columns: 1fr; gap: 0.75rem; padding: 1rem 0; }
 
         .results-count { max-width: 1400px; margin: 0 auto; padding: 1.5rem 2rem 0; font-size: 0.9rem; color: var(--color-text-muted); position: relative; z-index: 1; }
         .results-count span { color: var(--color-primary-mid); font-weight: 700; }
@@ -146,7 +184,10 @@
         .product-card-link { text-decoration: none; color: inherit; display: flex; flex-direction: column; flex: 1; }
         .product-image { aspect-ratio: 16/10; background: linear-gradient(135deg, var(--color-primary-mid), var(--color-primary-light)); position: relative; display: flex; align-items: center; justify-content: center; overflow: hidden; }
         .product-image::before { content: ''; position: absolute; inset: 0; background: radial-gradient(circle at 30% 30%, rgba(201, 169, 98, 0.3) 0%, transparent 60%); }
+        .product-image.has-photo { background: #FFFFFF; }
+        .product-image.has-photo::before { display: none; }
         .product-image-icon { font-size: 3rem; color: var(--color-accent); z-index: 1; opacity: 0.9; }
+        .product-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; z-index: 1; padding: 2%; }
         .product-category-badge { position: absolute; top: 1rem; left: 1rem; background: rgba(240, 244, 243, 0.95); color: var(--color-primary-mid); padding: 0.375rem 0.875rem; border-radius: 50px; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; z-index: 2; }
         .product-info { padding: 1.5rem; flex: 1; display: flex; flex-direction: column; }
         .product-name { font-family: var(--font-heading); font-size: 1.35rem; font-weight: 700; color: var(--color-primary); margin-bottom: 0.75rem; line-height: 1.3; }
@@ -240,7 +281,7 @@
         .doc-modal-body strong { color: var(--color-text); }
         .doc-modal-body a { color: var(--color-primary-mid); text-decoration: underline; }
 
-        /* COOKIE BANNER (единственный, одна кнопка) */
+        /* COOKIE BANNER */
         .cookie-banner { position: fixed; bottom: 1.5rem; left: 50%; transform: translateX(-50%) translateY(200%); max-width: 900px; width: calc(100% - 2rem); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-lg); box-shadow: 0 20px 60px rgba(22, 50, 50, 0.35); padding: 1.75rem 2rem; z-index: 3000; display: flex; align-items: center; gap: 1.5rem; flex-wrap: wrap; transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1); }
         .cookie-banner.show { transform: translateX(-50%) translateY(0); }
         .cookie-banner-icon { font-size: 2.25rem; flex-shrink: 0; }
@@ -272,18 +313,19 @@
 
         /* RESPONSIVE */
         @media (max-width: 1024px) {
-            .header-contacts { display: none; }
             .footer-content { grid-template-columns: 1fr 1fr; }
+            .header-bottom { display: none; }
         }
         @media (max-width: 968px) {
             .nav-links, .btn-contact { display: none; }
             .mobile-menu-btn { display: flex; }
+            .nav-container { padding: 0 1.25rem; }
         }
         @media (max-width: 768px) {
-            header { padding: 1rem 0; }
-            .nav-container { padding: 0 1.25rem; }
+            header { padding: 0.75rem 0; }
             .logo { font-size: 1.5rem; }
-            .catalog-header { padding: 3rem 0 2rem; }
+            .catalog-page { padding-top: 110px; }
+            .catalog-header { padding: 2rem 0 1.5rem; }
             .catalog-header h1 { font-size: 2rem; }
             .catalog-header p { font-size: 1rem; padding: 0 1.25rem; }
             .catalog-title-line { width: 30px; }
@@ -291,7 +333,6 @@
             .filter-toggle { display: block; padding: 0 1.25rem; }
             .category-filter { display: none; }
             .mobile-filter-panel.active { display: block; padding: 0 1.25rem; }
-            .mobile-filter-grid { grid-template-columns: 1fr; }
             .results-count { padding: 1.5rem 1.25rem 0; }
             .products-section { padding: 1.5rem 1.25rem 3rem; }
             .products-grid { grid-template-columns: repeat(2, 1fr); gap: 0.75rem; }
@@ -336,39 +377,31 @@
 
     <header id="header">
         <div class="nav-container">
-            <a href="index.html" class="logo">GRAN</a>
-            <nav>
-                <ul class="nav-links">
-                    <li><a href="index.html#cooperation">Сотрудничество</a></li>
-                    <li><a href="catalog.html">Продукция</a></li>
-                    <li><a id="aboutBtn">О компании</a></li>
-                    <li><a href="index.html#contacts">Контакты</a></li>
-                </ul>
-            </nav>
-            <div class="header-contacts">
-                <a href="tel:+74953638262" class="header-contact-link">
-                    <span class="icon">📞</span>
-                    <span>+7 (495) 363-82-62</span>
-                </a>
-                <a href="https://t.me/igran" target="_blank" rel="noopener" class="header-contact-link" aria-label="Telegram">
-                    <svg viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
-                    <span>Telegram</span>
-                </a>
-                <a href="https://max.ru/igran" target="_blank" rel="noopener" class="header-contact-link" aria-label="MAX">
-                    <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="currentColor"/><path d="M7 16V8l5 4.5L17 8v8" fill="none" stroke="#163232" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                    <span>MAX</span>
-                </a>
-                <a href="mailto:info@i-gran.ru" class="header-contact-link">
-                    <span class="icon">✉️</span>
-                    <span>info@i-gran.ru</span>
-                </a>
+            <div class="header-top">
+                <a href="index.html" class="logo">GRAN</a>
+                <nav>
+                    <ul class="nav-links">
+                        <li><a href="index.html#cooperation">Сотрудничество</a></li>
+                        <li><a href="catalog.html">Продукция</a></li>
+                        <li><a id="aboutBtn">О компании</a></li>
+                        <li><a href="index.html#contacts">Контакты</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <button class="cart-btn" id="cartBtn" aria-label="Корзина">
+                        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+                        <span class="cart-badge" id="cartBadge">0</span>
+                    </button>
+                    <a href="index.html#contact" class="btn-contact">Связаться</a>
+                </div>
             </div>
-            <div class="nav-actions">
-                <button class="cart-btn" id="cartBtn" aria-label="Корзина">
-                    <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
-                    <span class="cart-badge" id="cartBadge">0</span>
-                </button>
-                <a href="index.html#contact" class="btn-contact">Связаться</a>
+            <div class="header-bottom">
+                <div class="header-contacts">
+                    <a href="tel:+74953638262" class="header-contact-link"><span class="icon">📞</span><span>+7 (495) 363-82-62</span></a>
+                    <a href="https://t.me/igran" target="_blank" rel="noopener" class="header-contact-link"><span class="icon">✈️</span><span>Telegram</span></a>
+                    <a href="https://max.ru/igran" target="_blank" rel="noopener" class="header-contact-link"><span class="icon">📱</span><span>MAX</span></a>
+                    <a href="mailto:info@i-gran.ru" class="header-contact-link"><span class="icon">✉️</span><span>info@i-gran.ru</span></a>
+                </div>
             </div>
             <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Меню"><span></span><span></span><span></span></button>
         </div>
@@ -387,7 +420,7 @@
     <div class="add-dialog" id="addDialog">
         <div class="add-dialog-content">
             <div class="add-dialog-icon">✓</div>
-            <h3>Товар добавлен в корзину</h3>
+            <h3>Товар добавлен в заявку</h3>
             <p>Что хотите сделать дальше?</p>
             <div class="add-dialog-buttons">
                 <button class="add-dialog-btn secondary" id="continueShopping">Продолжить покупки</button>
@@ -492,211 +525,46 @@
                 <ul>
                     <li><strong>Персональные данные (ПД)</strong> — любая информация, относящаяся к прямо или косвенно определённому или определяемому физическому лицу (субъекту персональных данных);</li>
                     <li><strong>Оператор персональных данных (Оператор, ОРГАНИЗАЦИЯ)</strong> — ООО «Гран», ОГРН 1252600013390, ИНН/КПП 2635267032/263501001, самостоятельно или совместно с другими лицами организующее и (или) осуществляющее обработку персональных данных, а также определяющее цели обработки персональных данных, состав персональных данных, подлежащих обработке, действия (операции), совершаемые с персональными данными;</li>
-                    <li><strong>Обработка персональных данных</strong> — любое действие (операция) или совокупность действий (операций) с персональными данными, совершаемых с использованием средств автоматизации или без их использования. Обработка персональных данных включает в себя в том числе: сбор, запись, систематизацию, накопление, хранение, уточнение (обновление, изменение), извлечение, использование, передачу (распространение, предоставление, доступ), обезличивание, блокирование, удаление, уничтожение;</li>
-                    <li><strong>Автоматизированная обработка персональных данных</strong> — обработка персональных данных с помощью средств вычислительной техники;</li>
-                    <li><strong>Распространение персональных данных</strong> — действия, направленные на раскрытие персональных данных неопределённому кругу лиц;</li>
-                    <li><strong>Предоставление персональных данных</strong> — действия, направленные на раскрытие персональных данных определённому лицу или определённому кругу лиц;</li>
-                    <li><strong>Блокирование персональных данных</strong> — временное прекращение обработки персональных данных (за исключением случаев, если обработка необходима для уточнения персональных данных);</li>
-                    <li><strong>Уничтожение персональных данных</strong> — действия, в результате которых становится невозможным восстановить содержание персональных данных в информационной системе персональных данных и (или) в результате которых уничтожаются материальные носители персональных данных;</li>
-                    <li><strong>Обезличивание персональных данных</strong> — действия, в результате которых становится невозможным без использования дополнительной информации определить принадлежность персональных данных конкретному субъекту персональных данных;</li>
+                    <li><strong>Обработка персональных данных</strong> — любое действие (операция) или совокупность действий (операций) с персональными данными, совершаемых с использованием средств автоматизации или без их использования. Обработка включает: сбор, запись, систематизацию, накопление, хранение, уточнение (обновление, изменение), извлечение, использование, передачу (распространение, предоставление, доступ), обезличивание, блокирование, удаление, уничтожение;</li>
+                    <li><strong>Автоматизированная обработка ПД</strong> — обработка персональных данных с помощью средств вычислительной техники;</li>
+                    <li><strong>Распространение ПД</strong> — действия, направленные на раскрытие персональных данных неопределённому кругу лиц;</li>
+                    <li><strong>Предоставление ПД</strong> — действия, направленные на раскрытие персональных данных определённому лицу или определённому кругу лиц;</li>
+                    <li><strong>Блокирование ПД</strong> — временное прекращение обработки персональных данных (за исключением случаев, если обработка необходима для уточнения персональных данных);</li>
+                    <li><strong>Уничтожение ПД</strong> — действия, в результате которых становится невозможным восстановить содержание персональных данных в информационной системе персональных данных и (или) в результате которых уничтожаются материальные носители персональных данных;</li>
+                    <li><strong>Обезличивание ПД</strong> — действия, в результате которых становится невозможным без использования дополнительной информации определить принадлежность персональных данных конкретному субъекту персональных данных;</li>
                     <li><strong>Информационная система персональных данных</strong> — совокупность содержащихся в базах данных персональных данных и обеспечивающих их обработку информационных технологий и технических средств;</li>
-                    <li><strong>Трансграничная передача персональных данных</strong> — передача персональных данных на территорию иностранного государства органу власти иностранного государства, иностранному физическому лицу или иностранному юридическому лицу;</li>
+                    <li><strong>Трансграничная передача ПД</strong> — передача персональных данных на территорию иностранного государства органу власти иностранного государства, иностранному физическому лицу или иностранному юридическому лицу;</li>
                     <li><strong>Сайт</strong> — совокупность программ для электронных вычислительных машин и иной информации, содержащейся в информационной системе, доступ к которой обеспечивается посредством информационно-телекоммуникационной сети «Интернет» (далее — сайт Оператора, сайт).</li>
                 </ul>
-                <p>1.4. Основные права и обязанности Оператора.</p>
-                <p>1.4.1. Оператор имеет право:</p>
-                <ol>
-                    <li>самостоятельно определять состав и перечень мер, необходимых и достаточных для обеспечения выполнения обязанностей, предусмотренных Законом о персональных данных и принятыми в соответствии с ним нормативными правовыми актами, если иное не предусмотрено Законом о персональных данных или другими федеральными законами;</li>
-                    <li>поручить обработку персональных данных другому лицу с согласия субъекта персональных данных, если иное не предусмотрено федеральным законом, на основании заключаемого с этим лицом договора. Лицо, осуществляющее обработку персональных данных по поручению Оператора, обязано соблюдать принципы и правила обработки персональных данных, предусмотренные Законом о персональных данных;</li>
-                    <li>в случае отзыва субъектом персональных данных согласия на обработку персональных данных Оператор вправе продолжить обработку персональных данных без согласия субъекта персональных данных при наличии оснований, указанных в Законе о персональных данных.</li>
-                </ol>
-                <p>1.4.2. Оператор обязан:</p>
-                <ol>
-                    <li>организовывать обработку персональных данных в соответствии с требованиями Закона о персональных данных;</li>
-                    <li>отвечать на обращения и запросы субъектов персональных данных и их законных представителей в соответствии с требованиями Закона о персональных данных;</li>
-                    <li>сообщать в уполномоченный орган по защите прав субъектов персональных данных (далее — «Роскомнадзор») по запросу этого органа необходимую информацию в течение 30 дней с даты получения такого запроса.</li>
-                </ol>
-                <p>1.5. Основные права Субъектов персональных данных. Субъект персональных данных имеет право:</p>
-                <ol>
-                    <li>получать информацию, касающуюся обработки его персональных данных, за исключением случаев, предусмотренных федеральными законами. Сведения предоставляются Субъекту персональных данных Оператором в доступной форме, и в них не должны содержаться персональные данные, относящиеся к другим Субъектам персональных данных, за исключением случаев, когда имеются законные основания для раскрытия таких персональных данных. Перечень информации и порядок её получения установлен Законом о персональных данных;</li>
-                    <li>требовать от Оператора уточнения его персональных данных, их блокирования или уничтожения в случае, если персональные данные являются неполными, устаревшими, неточными, незаконно полученными или не являются необходимыми для заявленной цели обработки, а также принимать предусмотренные законом меры по защите своих прав;</li>
-                    <li>обжаловать в Роскомнадзоре или в судебном порядке неправомерные действия или бездействие Оператора при обработке его персональных данных.</li>
-                </ol>
-                <p>Субъект персональных данных может реализовать права по получению информации, касающейся обработки его персональных данных, а также права по уточнению его персональных данных, их блокированию или уничтожению, обратившись к Оператору с соответствующим запросом по электронной почте: <a href="mailto:info@i-gran.ru">info@i-gran.ru</a>.</p>
-                <p>1.6. Ответственность за нарушение требований законодательства Российской Федерации и локальных актов Оператора в сфере обработки и защиты персональных данных определяется в соответствии с законодательством Российской Федерации.</p>
+                <p>1.4. Основные права и обязанности Оператора определяются Законом о персональных данных. Оператор обязан организовывать обработку персональных данных в соответствии с требованиями Закона, отвечать на обращения и запросы субъектов ПД, сообщать в Роскомнадзор необходимую информацию по запросу этого органа в течение 30 дней с даты получения такого запроса.</p>
+                <p>1.5. Субъект персональных данных имеет право: получать информацию, касающуюся обработки его ПД; требовать уточнения его ПД, их блокирования или уничтожения в случае, если персональные данные являются неполными, устаревшими, неточными, незаконно полученными или не являются необходимыми для заявленной цели обработки; обжаловать в Роскомнадзоре или в судебном порядке неправомерные действия или бездействие Оператора при обработке его ПД. Указанные права могут быть реализованы путём обращения к Оператору по электронной почте: <a href="mailto:info@i-gran.ru">info@i-gran.ru</a>.</p>
+                <p>1.6. Ответственность за нарушение требований законодательства РФ и локальных актов Оператора в сфере обработки и защиты персональных данных определяется в соответствии с законодательством Российской Федерации.</p>
                 <h3>2. Принципы обработки персональных данных</h3>
-                <p>2.1. Обработка персональных данных осуществляется Оператором в соответствии с требованиями законодательства Российской Федерации и на основе следующих принципов:</p>
-                <ol>
-                    <li>законности;</li>
-                    <li>ограничения обработки персональных данных достижением конкретных, заранее определённых и законных целей;</li>
-                    <li>недопущения обработки персональных данных, несовместимой с целями сбора персональных данных;</li>
-                    <li>недопущения объединения баз данных, содержащих персональные данные, обработка которых осуществляется в целях, несовместимых между собой;</li>
-                    <li>обработки только тех персональных данных, которые отвечают целям их обработки;</li>
-                    <li>соответствия содержания и объёма обрабатываемых персональных данных заявленным целям обработки;</li>
-                    <li>недопущения обработки избыточных персональных данных по отношению к заявленным целям их обработки;</li>
-                    <li>обеспечения точности, достаточности и актуальности персональных данных по отношению к целям обработки персональных данных;</li>
-                    <li>уничтожения либо обезличивания персональных данных по достижении целей их обработки или в случае утраты необходимости в достижении этих целей, при невозможности устранения Оператором допущенных нарушений персональных данных, если иное не предусмотрено федеральным законом.</li>
-                </ol>
+                <p>2.1. Обработка ПД осуществляется в соответствии с требованиями законодательства РФ и на основе принципов: законности; ограничения обработки достижением конкретных, заранее определённых и законных целей; недопущения обработки ПД, несовместимой с целями сбора; обработки только тех ПД, которые отвечают целям их обработки; соответствия содержания и объёма обрабатываемых ПД заявленным целям; недопущения обработки избыточных ПД; обеспечения точности, достаточности и актуальности ПД; уничтожения либо обезличивания ПД по достижении целей обработки.</p>
                 <h3>3. Правовые основания обработки персональных данных</h3>
-                <p>3.1. Правовым основанием обработки персональных данных является совокупность нормативных правовых актов, во исполнение которых и в соответствии с которыми Оператор осуществляет обработку персональных данных, в том числе:</p>
-                <ol>
-                    <li>Конституция Российской Федерации;</li>
-                    <li>Федеральный закон от 27 июля 2006 года № 152-ФЗ «О персональных данных»;</li>
-                    <li>Трудовой кодекс Российской Федерации;</li>
-                    <li>Гражданский кодекс Российской Федерации;</li>
-                    <li>Налоговый кодекс Российской Федерации;</li>
-                    <li>Федеральный закон от 6 декабря 2011 г. № 402-ФЗ «О бухгалтерском учёте»;</li>
-                    <li>иные нормативные правовые акты, регулирующие отношения, связанные с деятельностью Оператора;</li>
-                    <li>локальные нормативные акты Оператора;</li>
-                    <li>согласие Субъекта персональных данных на обработку персональных данных.</li>
-                </ol>
+                <p>3.1. Правовым основанием обработки ПД является совокупность нормативных правовых актов: Конституция РФ; Федеральный закон от 27.07.2006 № 152-ФЗ «О персональных данных»; Трудовой кодекс РФ; Гражданский кодекс РФ; Налоговый кодекс РФ; Федеральный закон от 06.12.2011 № 402-ФЗ «О бухгалтерском учёте»; иные нормативные правовые акты; локальные нормативные акты Оператора; согласие Субъекта персональных данных.</p>
                 <h3>4. Цели и условия обработки персональных данных</h3>
-                <p>4.1. Обработка персональных данных ограничивается достижением конкретных, заранее определённых и законных целей. Не допускается обработка персональных данных, несовместимая с целями сбора персональных данных. Обработке подлежат только персональные данные, которые отвечают целям их обработки.</p>
-                <p>4.2. Содержание и объём обрабатываемых персональных данных должны соответствовать заявленным целям обработки, предусмотренным в настоящем разделе. Обрабатываемые персональные данные не должны быть избыточными по отношению к заявленным целям их обработки.</p>
-                <p>4.3. В соответствии с настоящей Политикой Оператор может обрабатывать персональные данные, принадлежащие следующим категориям субъектов персональных данных: работники ОРГАНИЗАЦИИ, соискатели на вакантные должности ОРГАНИЗАЦИИ, контрагенты и представители контрагентов по гражданско-правовым договорам, посетители сайта.</p>
-                <p>4.3.1. К ПД работников ОРГАНИЗАЦИИ относятся:</p>
-                <ol>
-                    <li>фамилия, имя, отчество;</li>
-                    <li>дата рождения;</li>
-                    <li>место рождения;</li>
-                    <li>гражданство;</li>
-                    <li>адрес постоянной/временной регистрации; адрес фактического проживания;</li>
-                    <li>документы об образовании и (или) квалификации или о наличии специальных знаний, профессиональной переподготовке, повышении квалификации, стажировке, присвоении учёной степени, учёного звания (если таковые имеются);</li>
-                    <li>профессия;</li>
-                    <li>наименование и реквизиты (серия и номер, дата выдачи, наименование и код выдавшего органа) документа, удостоверяющего личность лица на территории РФ;</li>
-                    <li>контактный телефон;</li>
-                    <li>адрес электронной почты;</li>
-                    <li>сведения о доходах;</li>
-                    <li>сведения о трудовом и общем стаже;</li>
-                    <li>трудовая книжка (вкладыши в трудовую книжку), сведения из электронной трудовой книжки;</li>
-                    <li>должность;</li>
-                    <li>идентификационный номер налогоплательщика, дата постановки его на учёт, реквизиты свидетельства постановки на учёт в налоговом органе;</li>
-                    <li>страховой номер индивидуального лицевого счёта (СНИЛС);</li>
-                    <li>сведения о семейном положении;</li>
-                    <li>сведения о перемене фамилии, имени, отчества;</li>
-                    <li>сведения о наличии детей (свидетельство о рождении);</li>
-                    <li>сведения из документов воинского учёта (военный билет, справка взамен военного билета, удостоверение гражданина, подлежащего призыву на военную службу);</li>
-                    <li>сведения о месте постановки на воинский учёт (Военный комиссариат), наличие в военном билете мобилизационного предписания;</li>
-                    <li>иные сведения, необходимые Оператору для корректного документального оформления правоотношений;</li>
-                    <li>номер расчётного счёта, банковские реквизиты;</li>
-                    <li>сведения о состоянии здоровья;</li>
-                    <li>сведения о судимости;</li>
-                    <li>видеозапись;</li>
-                    <li>данные, собираемые на сайте посредством агрегаторов статистики посетителей веб-сайтов.</li>
-                </ol>
-                <p>4.3.1.1. Обработка Оператором биометрических ПД работников (сведений, которые характеризуют физиологические и биологические особенности человека, на основании которых можно установить его личность) осуществляется в соответствии с требованиями законодательства Российской Федерации, а именно: изображение лица, полученное с помощью фотоустройств, используемое для идентификации физического лица в автоматизированном режиме.</p>
-                <p>4.3.1.2. Обработка Оператором специальных категорий ПД работников, касающихся состояния здоровья, осуществляется в соответствии с требованиями законодательства Российской Федерации.</p>
-                <p>4.3.1.3. Оператор обрабатывает ПД работников с целью содействия работникам в трудоустройстве, получении образования и продвижении по службе; предоставления справочной информации путём размещения персональных данных на сайте ОРГАНИЗАЦИИ.</p>
-                <p>4.3.2. К ПД соискателей на вакантные должности ОРГАНИЗАЦИИ относятся:</p>
-                <ol>
-                    <li>фамилия, имя, отчество; дата рождения;</li>
-                    <li>сведения об имеющемся гражданстве; адрес постоянной/временной регистрации; адрес фактического проживания;</li>
-                    <li>сведения об образовании и (или) квалификации или о наличии специальных знаний, профессиональной переподготовке, повышении квалификации, стажировке, присвоении учёной степени, учёного звания (если таковые имеются);</li>
-                    <li>профессия;</li>
-                    <li>наименование и реквизиты (серия и номер, дата выдачи, наименование и код выдавшего органа) документа, удостоверяющего личность лица на территории РФ;</li>
-                    <li>контактный телефон;</li>
-                    <li>адрес электронной почты;</li>
-                    <li>страховой номер индивидуального лицевого счёта (СНИЛС); сведения о местах работы; рекомендации с предыдущих мест работы.</li>
-                </ol>
-                <p>4.3.2.1. Обработка Оператором биометрических ПД соискателей на вакантные должности (сведений, которые характеризуют физиологические и биологические особенности человека, на основании которых можно установить его личность) не осуществляется.</p>
-                <p>4.3.2.2. Обработка Оператором специальных категорий ПД соискателей на вакантные должности, касающихся состояния здоровья, осуществляется в соответствии с требованиями законодательства Российской Федерации.</p>
-                <p>4.3.2.3. Оператор обрабатывает ПД соискателей с целью рассмотрения соискателя на вакантную должность и принятия решения о приёме либо отказе в приёме на работу.</p>
-                <p>4.3.3. К ПД контрагентов и представителей контрагентов по гражданско-правовым договорам ОРГАНИЗАЦИИ относятся:</p>
-                <ol>
-                    <li>фамилия, имя, отчество; дата рождения;</li>
-                    <li>сведения об имеющемся гражданстве; адрес постоянной/временной регистрации; адрес фактического проживания;</li>
-                    <li>наименование и реквизиты (серия и номер, дата выдачи, наименование и код выдавшего органа) документа, удостоверяющего личность лица на территории РФ;</li>
-                    <li>контактный телефон;</li>
-                    <li>адрес электронной почты;</li>
-                    <li>страховой номер индивидуального лицевого счёта (СНИЛС); сведения о местах работы; рекомендации с предыдущих мест работы.</li>
-                </ol>
-                <p>4.3.4. К ПД посетителей сайта ОРГАНИЗАЦИИ относятся:</p>
-                <ol>
-                    <li>сведения, указанные в п. 9.2 Политики;</li>
-                    <li>IP-адрес посетителя;</li>
-                    <li>при заполнении посетителем электронной формы на Сайте — иные категории персональных данных, указанные в электронной форме, в т.ч.: фамилия, имя, отчество; дата рождения; сведения об имеющемся гражданстве; адрес постоянной/временной регистрации; адрес фактического проживания; наименование и реквизиты документа, удостоверяющего личность лица на территории РФ; контактный телефон; адрес электронной почты; сведения о местах работы.</li>
-                </ol>
-                <p>4.4. Все ПД субъекта Оператор может получить только от него самого. В случаях, когда Оператор может получить необходимые ПД субъекта только у третьего лица, Оператор должен уведомить об этом субъекта ПД.</p>
-                <p>4.5. ПД субъекта персональных данных являются конфиденциальной информацией и не могут быть использованы Оператором или любым иным лицом в личных целях.</p>
-                <p>4.6. ПД субъектов персональных данных, обрабатываемые Оператором, могут быть ограниченного доступа и общедоступные.</p>
-                <p>4.7. Генеральным директором ОРГАНИЗАЦИИ определяются лица, ответственные за сбор, хранение, обработку, защиту и передачу ПД субъектов ПД (далее — уполномоченные лица).</p>
+                <p>4.1–4.2. Обработка ПД ограничивается достижением конкретных, заранее определённых и законных целей. Содержание и объём обрабатываемых ПД должны соответствовать заявленным целям обработки.</p>
+                <p>4.3. Оператор может обрабатывать ПД следующих категорий субъектов: работники ОРГАНИЗАЦИИ, соискатели, контрагенты и представители контрагентов, посетители сайта.</p>
+                <p>4.3.1. К ПД работников относятся: фамилия, имя, отчество; дата и место рождения; гражданство; адрес регистрации и фактического проживания; документы об образовании; профессия и должность; реквизиты паспорта; контактный телефон; адрес электронной почты; сведения о доходах, стаже, трудовой книжке; ИНН, СНИЛС; сведения о семейном положении и детях; сведения воинского учёта; номер расчётного счёта; сведения о состоянии здоровья; видеозапись; данные, собираемые на сайте посредством агрегаторов статистики.</p>
+                <p>4.3.2–4.3.3. К ПД соискателей и контрагентов относятся: фамилия, имя, отчество; дата рождения; гражданство; адреса; реквизиты паспорта; контактный телефон; адрес электронной почты; СНИЛС; сведения о местах работы и рекомендации.</p>
+                <p>4.3.4. К ПД посетителей сайта относятся: сведения, указанные в п. 9.2 Политики; IP-адрес посетителя; при заполнении электронной формы на Сайте — фамилия, имя, отчество, контактный телефон, адрес электронной почты, сведения о компании и иные данные, указанные в форме.</p>
+                <p>4.4–4.7. Все ПД субъекта Оператор получает только от него самого. ПД являются конфиденциальной информацией. Генеральным директором определяются лица, ответственные за обработку ПД.</p>
                 <h3>5. Порядок сбора и хранения персональных данных</h3>
-                <p>5.1. При сборе персональных данных Оператор обеспечивает запись, систематизацию, накопление, хранение, уточнение (обновление, изменение), извлечение персональных данных граждан Российской Федерации с использованием баз данных, находящихся на территории Российской Федерации.</p>
-                <p>5.2. Лица, передавшие Оператору сведения о другом Субъекте персональных данных, не имея при этом согласия субъекта, чьи персональные данные были переданы, несут ответственность в соответствии с законодательством Российской Федерации.</p>
-                <p>5.3. Оператор осуществляет хранение персональных данных в форме, позволяющей определить субъекта персональных данных, не дольше, чем этого требуют цели обработки персональных данных, если срок хранения персональных данных не установлен федеральным законом, договором, стороной которого, выгодоприобретателем или поручителем по которому является Субъект персональных данных.</p>
-                <p>5.4. Обработка персональных данных осуществляется Оператором следующими способами:</p>
-                <ol>
-                    <li>неавтоматизированная обработка персональных данных;</li>
-                    <li>автоматизированная обработка персональных данных с передачей полученной информации по информационно-телекоммуникационным сетям или без таковой;</li>
-                    <li>смешанная обработка персональных данных.</li>
-                </ol>
-                <p>5.5. Сроки обработки персональных данных определены с учётом:</p>
-                <ol>
-                    <li>установленных целей обработки персональных данных;</li>
-                    <li>сроков действия договоров с субъектами персональных данных и согласий субъектов персональных данных на обработку их персональных данных;</li>
-                    <li>сроков, определённых законодательством о персональных данных.</li>
-                </ol>
-                <p>5.6. Оператор не раскрывает третьим лицам и не распространяет персональные данные без согласия субъекта персональных данных (если иное не предусмотрено федеральным законодательством РФ).</p>
-                <p>5.7. Условием прекращения обработки персональных данных может являться достижение целей обработки персональных данных, истечение срока действия согласия или отзыв согласия субъекта персональных данных на обработку его персональных данных, а также выявление неправомерной обработки персональных данных.</p>
+                <p>5.1. При сборе ПД Оператор обеспечивает запись, систематизацию, накопление, хранение, уточнение, извлечение ПД граждан РФ с использованием баз данных, находящихся на территории Российской Федерации.</p>
+                <p>5.2–5.7. Оператор осуществляет хранение ПД в форме, позволяющей определить субъекта, не дольше, чем этого требуют цели обработки. Обработка осуществляется неавтоматизированным, автоматизированным и смешанным способами. Оператор не раскрывает третьим лицам и не распространяет ПД без согласия субъекта, если иное не предусмотрено федеральным законодательством РФ.</p>
                 <h3>6. Безопасность персональных данных</h3>
-                <p>6.1. Для обеспечения безопасности персональных данных при их обработке Оператор принимает необходимые и достаточные правовые, организационные и технические меры для защиты персональных данных от неправомерного или случайного доступа к ним, их уничтожения, изменения, блокирования, копирования, предоставления, распространения, а также от иных неправомерных действий в отношении персональных данных согласно Федеральному закону от 27 июля 2006 г. № 152-ФЗ «О персональных данных» и принятым в соответствии с ним нормативным правовым актам.</p>
-                <p>6.2. Оператором приняты локальные акты по вопросам безопасности персональных данных. Работники Оператора, имеющие доступ к персональным данным, ознакомлены с настоящей Политикой и локальными актами по вопросам безопасности персональных данных.</p>
+                <p>6.1–6.2. Для обеспечения безопасности ПД Оператор принимает необходимые и достаточные правовые, организационные и технические меры для защиты ПД от неправомерного или случайного доступа, уничтожения, изменения, блокирования, копирования, предоставления, распространения согласно ФЗ № 152. Приняты локальные акты по вопросам безопасности ПД; работники ознакомлены с настоящей Политикой.</p>
                 <h3>7. Защита персональных данных</h3>
-                <p>7.1. Оператор принимает необходимые правовые, организационные и технические меры для защиты персональных данных от неправомерного или случайного доступа к ним, уничтожения, изменения, блокирования, распространения и других несанкционированных действий, в том числе:</p>
-                <ol>
-                    <li>определяет угрозы безопасности персональных данных при их обработке;</li>
-                    <li>принимает локальные нормативные акты и иные документы, регулирующие отношения в сфере обработки и защиты персональных данных;</li>
-                    <li>назначает лиц, ответственных за обеспечение безопасности персональных данных в структурных подразделениях и информационных системах Оператора;</li>
-                    <li>создаёт необходимые условия для работы с персональными данными;</li>
-                    <li>организует учёт документов, содержащих персональные данные;</li>
-                    <li>организует работу с информационными системами, в которых обрабатываются персональные данные;</li>
-                    <li>хранит персональные данные в условиях, при которых обеспечивается их сохранность и исключается неправомерный доступ к ним;</li>
-                    <li>организует обучение работников Оператора, осуществляющих обработку персональных данных.</li>
-                </ol>
-                <h3>8. Актуализация, исправление, удаление и уничтожение персональных данных, ответы на запросы субъектов на доступ к персональным данным</h3>
-                <p>8.1. Подтверждение факта обработки персональных данных Оператором, правовые основания и цели обработки персональных данных, а также иные сведения, указанные в ч. 7 ст. 14 Закона о персональных данных, предоставляются Оператором Субъекту персональных данных или его представителю при обращении либо при получении запроса Субъекта персональных данных или его представителя. В предоставляемые сведения не включаются персональные данные, относящиеся к другим Субъектам персональных данных, за исключением случаев, когда имеются законные основания для раскрытия таких персональных данных.</p>
-                <p>Запрос должен содержать:</p>
-                <ol>
-                    <li>номер основного документа, удостоверяющего личность Субъекта персональных данных или его представителя, сведения о дате выдачи указанного документа и выдавшем его органе;</li>
-                    <li>сведения, подтверждающие участие Субъекта персональных данных в отношениях с Оператором (номер договора, дата заключения договора, условное словесное обозначение и (или) иные сведения), либо сведения, иным образом подтверждающие факт обработки персональных данных Оператором;</li>
-                    <li>подпись Субъекта персональных данных или его представителя.</li>
-                </ol>
-                <p>Запрос может быть направлен в форме электронного документа и подписан электронной подписью в соответствии с законодательством Российской Федерации.</p>
-                <p>Для получения указанной информации субъект персональных данных может отправить письменный запрос по электронной почте <a href="mailto:info@i-gran.ru">info@i-gran.ru</a>. Если в обращении (запросе) Субъекта персональных данных не отражены в соответствии с требованиями Закона о персональных данных все необходимые сведения или субъект не обладает правами доступа к запрашиваемой информации, то ему направляется мотивированный отказ.</p>
-                <p>Право Субъекта персональных данных на доступ к его персональным данным может быть ограничено в соответствии с ч. 8 ст. 14 Закона о персональных данных, в том числе если доступ Субъекта персональных данных к его персональным данным нарушает права и законные интересы третьих лиц.</p>
-                <p>8.2. В случае выявления неточных персональных данных при обращении Субъекта персональных данных или его представителя либо по их запросу или по запросу Роскомнадзора Оператор осуществляет блокирование персональных данных, относящихся к этому Субъекту персональных данных, с момента такого обращения или получения указанного запроса на период проверки, если блокирование персональных данных не нарушает права и законные интересы Субъекта персональных данных или третьих лиц. В случае подтверждения факта неточности персональных данных Оператор на основании сведений, представленных субъектом персональных данных или его представителем либо Роскомнадзором, или иных необходимых документов уточняет персональные данные в течение семи рабочих дней со дня представления таких сведений и снимает блокирование персональных данных.</p>
-                <p>8.3. В случае выявления неправомерной обработки персональных данных при обращении (запросе) Субъекта персональных данных или его представителя либо Роскомнадзора Оператор осуществляет блокирование неправомерно обрабатываемых персональных данных, относящихся к этому Субъекту персональных данных, с момента такого обращения или получения запроса.</p>
-                <p>8.4. При достижении целей обработки персональных данных, а также в случае отзыва Субъектом персональных данных согласия на их обработку персональные данные подлежат уничтожению в течение 30 дней, за исключением если:</p>
-                <ol>
-                    <li>иное не предусмотрено договором, стороной которого является Субъект персональных данных;</li>
-                    <li>оператор не вправе осуществлять обработку без согласия Субъекта персональных данных на основаниях, предусмотренных Законом о персональных данных или иными федеральными законами;</li>
-                    <li>иное не предусмотрено другим соглашением между Оператором и Субъектом персональных данных;</li>
-                    <li>иное не предусмотрено законодательством Российской Федерации.</li>
-                </ol>
-                <h3>9. Условия обработки персональных данных и применения иных технологий отслеживания поведения</h3>
-                <p>9.1. Передача персональных данных посетителей и пользователей сайта Оператора при их обработке в аналитических целях сторонними сервисами (включая систему аналитики «Яндекс.Метрика»), а также специальными инструментами индивидуально спроектированной платформы, на которой создан сайт Оператора, осуществляется путём их предоставления определённому кругу лиц или открытия санкционированного доступа к ним.</p>
-                <p>9.2. Сторонние сервисы (включая систему аналитики «Яндекс.Метрика») в аналитических целях обрабатывают следующие персональные данные посетителей и пользователей сайта Оператора:</p>
-                <ul>
-                    <li>пол;</li>
-                    <li>возраст;</li>
-                    <li>географическое (общее) местоположение;</li>
-                    <li>источники переходов на сайт;</li>
-                    <li>ключевые фразы, по которым пользователи переходят на сайт;</li>
-                    <li>показатели отказов;</li>
-                    <li>время пребывания на сайте;</li>
-                    <li>глубина просмотра;</li>
-                    <li>кликабельность объявлений;</li>
-                    <li>конверсия.</li>
-                </ul>
-                <p>9.3. Специальные инструменты индивидуально спроектированной платформы, на которой создан сайт Оператора, в аналитических целях обрабатывают следующие персональные данные посетителей и пользователей сайта Оператора:</p>
-                <ul>
-                    <li>IP-адрес устройств субъекта персональных данных;</li>
-                    <li>общее местоположение;</li>
-                    <li>данные об устройстве и приложении (тип, операционная система, идентификатор мобильного устройства или приложения, версия браузера, используемые языковые настройки и язык);</li>
-                    <li>дата и время отметки об использовании устройства;</li>
-                    <li>зарегистрированная активность (сеансы, клики, использование функций, зарегистрированные действия, движение мыши и другие взаимодействия);</li>
-                    <li>веб-маяки (включаются, в частности, в рассылаемые электронными средствами материалы с целью определить, открывались ли эти сообщения и что с ними происходило впоследствии).</li>
-                </ul>
+                <p>7.1. Оператор определяет угрозы безопасности ПД, принимает локальные нормативные акты, назначает ответственных лиц, создаёт необходимые условия для работы с ПД, организует учёт документов, хранение ПД в условиях, исключающих неправомерный доступ, и обучение работников.</p>
+                <h3>8. Актуализация, исправление, удаление и уничтожение ПД, ответы на запросы субъектов</h3>
+                <p>8.1. Сведения об обработке ПД предоставляются Субъекту при обращении либо получении запроса. Для получения информации субъект может направить письменный запрос по электронной почте <a href="mailto:info@i-gran.ru">info@i-gran.ru</a>.</p>
+                <p>8.2–8.3. В случае выявления неточных или неправомерно обрабатываемых ПД Оператор осуществляет их блокирование и уточнение в течение семи рабочих дней.</p>
+                <p>8.4. При достижении целей обработки либо отзыве согласия ПД подлежат уничтожению в течение 30 дней, за исключением случаев, предусмотренных законодательством РФ.</p>
+                <h3>9. Условия обработки ПД и применения иных технологий отслеживания поведения</h3>
+                <p>9.1. Передача ПД посетителей сайта при обработке в аналитических целях сторонними сервисами (включая систему аналитики «Яндекс.Метрика») осуществляется путём их предоставления определённому кругу лиц или открытия санкционированного доступа к ним.</p>
+                <p>9.2. Сторонние сервисы (включая «Яндекс.Метрика») в аналитических целях обрабатывают следующие ПД посетителей: пол; возраст; географическое (общее) местоположение; источники переходов на сайт; ключевые фразы, по которым пользователи переходят на сайт; показатели отказов; время пребывания на сайте; глубину просмотра; кликабельность объявлений; конверсию.</p>
+                <p>9.3. Специальные инструменты платформы, на которой создан сайт Оператора, в аналитических целях обрабатывают: IP-адрес устройств; общее местоположение; данные об устройстве и браузере; дату и время использования; зарегистрированную активность (сеансы, клики, движение мыши); веб-маяки.</p>
                 <h3>10. Ссылки на сайты третьих лиц</h3>
                 <p>10.1. На сайте могут быть размещены ссылки на сторонние сайты и службы, которые не контролируются Оператором. Оператор не несёт ответственности за безопасность или конфиденциальность любой информации, собираемой сторонними сайтами или службами.</p>
                 <h3>11. Заключительные положения</h3>
@@ -705,7 +573,7 @@
         </div>
     </div>
 
-    <!-- COOKIE BANNER (единственный, одна кнопка "Принять") -->
+    <!-- COOKIE BANNER (одна кнопка) -->
     <div class="cookie-banner" id="cookieBanner">
         <div class="cookie-banner-icon">🍪</div>
         <div class="cookie-banner-text">
@@ -789,20 +657,213 @@
 
     <script src="products.js"></script>
     <script>
+    // ===== ГЛОБАЛЬНЫЕ ПЕРЕМЕННЫЕ И ФУНКЦИИ КОРЗИНЫ =====
+    let cart = JSON.parse(localStorage.getItem('granCart') || '[]');
+
+    function updateCartBadge() {
+        const badge = document.getElementById('cartBadge');
+        if (badge) {
+            const count = cart.reduce((sum, item) => sum + item.quantity, 0);
+            badge.textContent = count;
+            badge.classList.toggle('show', count > 0);
+        }
+    }
+
+    function saveCart() {
+        localStorage.setItem('granCart', JSON.stringify(cart));
+        updateCartBadge();
+    }
+
+    function addToCart(productId, quantity = 1) {
+        const product = productsDB.find(p => p.id === productId);
+        if (!product) return;
+        const existing = cart.find(item => item.id === productId);
+        if (existing) {
+            existing.quantity += quantity;
+        } else {
+            cart.push({ id: product.id, name: product.name, category: product.categoryName, price: product.price, quantity: quantity });
+        }
+        saveCart();
+        showAddDialog();
+        renderProducts();
+    }
+
+    function removeFromCart(productId) {
+        cart = cart.filter(item => item.id !== productId);
+        saveCart();
+        renderCart();
+        renderProducts();
+    }
+
+    function updateQuantity(productId, newQuantity) {
+        const item = cart.find(i => i.id === productId);
+        if (!item) return;
+        if (newQuantity <= 0) { removeFromCart(productId); return; }
+        item.quantity = newQuantity;
+        saveCart();
+        renderCart();
+    }
+
+    function showAddDialog() { document.getElementById('addDialog').classList.add('active'); }
+    function hideAddDialog() { document.getElementById('addDialog').classList.remove('active'); }
+
+    function openCart() {
+        const cartModal = document.getElementById('cartModal');
+        cartModal.classList.add('active');
+        document.body.style.overflow = 'hidden';
+        renderCart();
+        generateCaptcha();
+    }
+
+    function closeCart() {
+        const cartModal = document.getElementById('cartModal');
+        cartModal.classList.remove('active');
+        document.body.style.overflow = '';
+    }
+
+    function getProductWord(count) {
+        if (count === 1) return 'товар';
+        if (count >= 2 && count <= 4) return 'товара';
+        return 'товаров';
+    }
+
+    function renderCart() {
+        const cartItems = document.getElementById('cartItems');
+        const cartCount = document.getElementById('cartCount');
+        const cartContent = document.getElementById('cartContent');
+        const cartEmpty = document.getElementById('cartEmpty');
+        const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
+        cartCount.textContent = `${totalItems} ${getProductWord(totalItems)}`;
+        if (cart.length === 0) {
+            cartContent.style.display = 'none';
+            cartEmpty.style.display = 'block';
+            return;
+        }
+        cartContent.style.display = 'block';
+        cartEmpty.style.display = 'none';
+        cartItems.innerHTML = cart.map(item => `
+            <div class="cart-item">
+                <div class="cart-item-header">
+                    <div class="cart-item-info">
+                        <div class="cart-item-name">${item.name}</div>
+                        <div class="cart-item-category">${item.category}</div>
+                    </div>
+                    <div class="cart-item-price">${item.price}</div>
+                    <button class="cart-item-remove" onclick="removeFromCart('${item.id}')">&times;</button>
+                </div>
+                <div class="cart-item-controls">
+                    <div class="quantity-controls">
+                        <button class="qty-btn" onclick="updateQuantity('${item.id}', ${item.quantity - 1})" ${item.quantity <= 1 ? 'disabled' : ''}>−</button>
+                        <input type="number" class="qty-input" value="${item.quantity}" min="1" max="9999" onchange="updateQuantity('${item.id}', parseInt(this.value) || 1)">
+                        <button class="qty-btn" onclick="updateQuantity('${item.id}', ${item.quantity + 1})">+</button>
+                    </div>
+                    <div class="cart-item-total">Итого: ${item.quantity} шт.</div>
+                </div>
+            </div>
+        `).join('');
+    }
+
+    let captchaAnswer = 0;
+    function generateCaptcha() {
+        const operations = ['+', '-', '×'];
+        const operation = operations[Math.floor(Math.random() * operations.length)];
+        let a, b;
+        if (operation === '+') { a = Math.floor(Math.random() * 15) + 1; b = Math.floor(Math.random() * 15) + 1; captchaAnswer = a + b; }
+        else if (operation === '-') { a = Math.floor(Math.random() * 15) + 5; b = Math.floor(Math.random() * a); captchaAnswer = a - b; }
+        else { a = Math.floor(Math.random() * 9) + 2; b = Math.floor(Math.random() * 9) + 2; captchaAnswer = a * b; }
+        document.getElementById('captchaQuestion').textContent = `Сколько будет ${a} ${operation} ${b}?`;
+        document.getElementById('captchaInput').value = '';
+        document.getElementById('captchaError').classList.remove('show');
+    }
+
+    // ===== РЕНДЕР ТОВАРОВ =====
+    function renderProducts() {
+        const productsGrid = document.getElementById('productsGrid');
+        const searchInput = document.getElementById('searchInput');
+        const countNumber = document.getElementById('countNumber');
+        const noResults = document.getElementById('noResults');
+        const resultsCount = document.getElementById('resultsCount');
+        
+        let filtered = productsDB;
+        if (window.currentCategory !== 'all') filtered = filtered.filter(p => p.category === window.currentCategory);
+        if (window.currentSearch) filtered = filtered.filter(p => p.name.toLowerCase().includes(window.currentSearch) || p.description.toLowerCase().includes(window.currentSearch) || p.categoryName.toLowerCase().includes(window.currentSearch));
+        
+        countNumber.textContent = filtered.length;
+        if (filtered.length === 0) {
+            productsGrid.style.display = 'none';
+            noResults.style.display = 'block';
+            resultsCount.style.display = 'none';
+            return;
+        }
+        productsGrid.style.display = 'grid';
+        noResults.style.display = 'none';
+        resultsCount.style.display = 'block';
+        
+        productsGrid.innerHTML = filtered.map(product => {
+            const inCart = cart.find(item => item.id === product.id);
+            const photoBlock = product.image
+                ? `<img src="images/products/${product.image}" alt="${product.name}" loading="lazy" class="product-photo">`
+                : `<span class="product-image-icon">◈</span>`;
+            return `
+                <div class="product-card">
+                    <a href="product.html?id=${product.id}" class="product-card-link">
+                        <div class="product-image ${product.image ? 'has-photo' : ''}">
+                            <span class="product-category-badge">${product.categoryName}</span>
+                            ${photoBlock}
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">${product.name}</h3>
+                            <p class="product-description">${product.description.substring(0, 120)}...</p>
+                            <div class="product-footer"><span class="product-price">${product.price}</span></div>
+                        </div>
+                    </a>
+                    <div style="padding: 0 1rem 1rem;">
+                        <button class="add-to-cart-btn ${inCart ? 'added' : ''}" data-product-id="${product.id}">${inCart ? '✓ В корзине' : 'В корзину'}</button>
+                    </div>
+                </div>
+            `;
+        }).join('');
+
+        // Делегирование событий для кнопок "В корзину"
+        productsGrid.querySelectorAll('.add-to-cart-btn').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.preventDefault();
+                e.stopPropagation();
+                const productId = this.dataset.productId;
+                addToCart(productId);
+            });
+        });
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
         const header = document.getElementById('header');
         window.addEventListener('scroll', () => { header.classList.toggle('scrolled', window.scrollY > 50); });
 
         const mobileMenuBtn = document.getElementById('mobileMenuBtn');
         const mobileMenu = document.getElementById('mobileMenu');
-        function toggleMobileMenu() { mobileMenuBtn.classList.toggle('active'); mobileMenu.classList.toggle('active'); document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : ''; }
+        function toggleMobileMenu() {
+            mobileMenuBtn.classList.toggle('active');
+            mobileMenu.classList.toggle('active');
+            document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : '';
+        }
         mobileMenuBtn.addEventListener('click', toggleMobileMenu);
-        document.querySelectorAll('.mobile-link').forEach(link => { link.addEventListener('click', () => { if (mobileMenu.classList.contains('active')) toggleMobileMenu(); }); });
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => { if (mobileMenu.classList.contains('active')) toggleMobileMenu(); });
+        });
 
-        ['aboutBtn','mobileAboutBtn','footerAboutBtn'].forEach(id => { const el = document.getElementById(id); if (el) el.addEventListener('click', (e) => { e.preventDefault(); window.location.href = 'index.html#about'; }); });
+        ['aboutBtn','mobileAboutBtn','footerAboutBtn'].forEach(id => {
+            const el = document.getElementById(id);
+            if (el) el.addEventListener('click', (e) => { e.preventDefault(); window.location.href = 'index.html#about'; });
+        });
 
         const filterToggleBtn = document.getElementById('filterToggleBtn');
         const mobileFilterPanel = document.getElementById('mobileFilterPanel');
-        filterToggleBtn.addEventListener('click', () => { mobileFilterPanel.classList.toggle('active'); filterToggleBtn.classList.toggle('active'); const isActive = mobileFilterPanel.classList.contains('active'); filterToggleBtn.querySelector('span:last-child').textContent = isActive ? 'Закрыть фильтры' : 'Открыть фильтры'; });
+        filterToggleBtn.addEventListener('click', () => {
+            mobileFilterPanel.classList.toggle('active');
+            filterToggleBtn.classList.toggle('active');
+            const isActive = mobileFilterPanel.classList.contains('active');
+            filterToggleBtn.querySelector('span:last-child').textContent = isActive ? 'Закрыть фильтры' : 'Открыть фильтры';
+        });
 
         // ===== МОДАЛЬНЫЕ ОКНА =====
         function openModal(id) {
@@ -812,13 +873,20 @@
             document.body.style.overflow = 'hidden';
             if (mobileMenu.classList.contains('active')) toggleMobileMenu();
         }
-        function closeAllModals() { document.querySelectorAll('.doc-modal').forEach(m => m.classList.remove('active')); document.body.style.overflow = ''; }
-        document.querySelectorAll('[data-open]').forEach(el => { el.addEventListener('click', (e) => { e.preventDefault(); openModal(el.dataset.open); }); });
+        function closeAllModals() {
+            document.querySelectorAll('.doc-modal').forEach(m => m.classList.remove('active'));
+            document.body.style.overflow = '';
+        }
+        document.querySelectorAll('[data-open]').forEach(el => {
+            el.addEventListener('click', (e) => { e.preventDefault(); openModal(el.dataset.open); });
+        });
         document.querySelectorAll('.doc-modal-close').forEach(btn => { btn.addEventListener('click', closeAllModals); });
-        document.querySelectorAll('.doc-modal').forEach(modal => { modal.addEventListener('click', (e) => { if (e.target === modal) closeAllModals(); }); });
+        document.querySelectorAll('.doc-modal').forEach(modal => {
+            modal.addEventListener('click', (e) => { if (e.target === modal) closeAllModals(); });
+        });
         document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeAllModals(); });
 
-        // ===== COOKIE BANNER (одна кнопка "Принять") =====
+        // ===== COOKIE BANNER =====
         const cookieBanner = document.getElementById('cookieBanner');
         const COOKIE_KEY = 'granCookieConsent';
         if (localStorage.getItem(COOKIE_KEY) !== 'accepted') {
@@ -833,22 +901,6 @@
         }
 
         // ===== КОРЗИНА =====
-        let cart = JSON.parse(localStorage.getItem('granCart') || '[]');
-        function updateCartBadge() { const badge = document.getElementById('cartBadge'); const count = cart.reduce((sum, item) => sum + item.quantity, 0); badge.textContent = count; badge.classList.toggle('show', count > 0); }
-        function saveCart() { localStorage.setItem('granCart', JSON.stringify(cart)); updateCartBadge(); }
-        function addToCart(productId, quantity = 1) {
-            const product = productsDB.find(p => p.id === productId);
-            if (!product) return;
-            const existing = cart.find(item => item.id === productId);
-            if (existing) { existing.quantity += quantity; } else { cart.push({ id: product.id, name: product.name, category: product.categoryName, price: product.price, quantity: quantity }); }
-            saveCart();
-            showAddDialog();
-            renderProducts();
-        }
-        function removeFromCart(productId) { cart = cart.filter(item => item.id !== productId); saveCart(); renderCart(); renderProducts(); }
-        function updateQuantity(productId, newQuantity) { const item = cart.find(i => i.id === productId); if (!item) return; if (newQuantity <= 0) { removeFromCart(productId); return; } item.quantity = newQuantity; saveCart(); renderCart(); }
-        function showAddDialog() { document.getElementById('addDialog').classList.add('active'); }
-        function hideAddDialog() { document.getElementById('addDialog').classList.remove('active'); }
         document.getElementById('continueShopping').addEventListener('click', hideAddDialog);
         document.getElementById('goToCart').addEventListener('click', () => { hideAddDialog(); openCart(); });
         document.getElementById('goToCatalog').addEventListener('click', hideAddDialog);
@@ -857,58 +909,21 @@
         document.getElementById('cartBtn').addEventListener('click', openCart);
         document.getElementById('cartModalClose').addEventListener('click', closeCart);
         cartModal.addEventListener('click', (e) => { if (e.target === cartModal) closeCart(); });
-        function openCart() { cartModal.classList.add('active'); document.body.style.overflow = 'hidden'; renderCart(); generateCaptcha(); }
-        function closeCart() { cartModal.classList.remove('active'); document.body.style.overflow = ''; }
-
-        function getProductWord(count) { if (count === 1) return 'товар'; if (count >= 2 && count <= 4) return 'товара'; return 'товаров'; }
-        function renderCart() {
-            const cartItems = document.getElementById('cartItems');
-            const cartCount = document.getElementById('cartCount');
-            const cartContent = document.getElementById('cartContent');
-            const cartEmpty = document.getElementById('cartEmpty');
-            const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
-            cartCount.textContent = `${totalItems} ${getProductWord(totalItems)}`;
-            if (cart.length === 0) { cartContent.style.display = 'none'; cartEmpty.style.display = 'block'; return; }
-            cartContent.style.display = 'block'; cartEmpty.style.display = 'none';
-            cartItems.innerHTML = cart.map(item => `
-                <div class="cart-item">
-                    <div class="cart-item-header">
-                        <div class="cart-item-info"><div class="cart-item-name">${item.name}</div><div class="cart-item-category">${item.category}</div></div>
-                        <div class="cart-item-price">${item.price}</div>
-                        <button class="cart-item-remove" onclick="removeFromCart('${item.id}')">&times;</button>
-                    </div>
-                    <div class="cart-item-controls">
-                        <div class="quantity-controls">
-                            <button class="qty-btn" onclick="updateQuantity('${item.id}', ${item.quantity - 1})" ${item.quantity <= 1 ? 'disabled' : ''}>−</button>
-                            <input type="number" class="qty-input" value="${item.quantity}" min="1" max="9999" onchange="updateQuantity('${item.id}', parseInt(this.value) || 1)">
-                            <button class="qty-btn" onclick="updateQuantity('${item.id}', ${item.quantity + 1})">+</button>
-                        </div>
-                        <div class="cart-item-total">Итого: ${item.quantity} шт.</div>
-                    </div>
-                </div>`).join('');
-        }
-
-        let captchaAnswer = 0;
-        function generateCaptcha() {
-            const operations = ['+', '-', '×'];
-            const operation = operations[Math.floor(Math.random() * operations.length)];
-            let a, b;
-            if (operation === '+') { a = Math.floor(Math.random() * 15) + 1; b = Math.floor(Math.random() * 15) + 1; captchaAnswer = a + b; }
-            else if (operation === '-') { a = Math.floor(Math.random() * 15) + 5; b = Math.floor(Math.random() * a); captchaAnswer = a - b; }
-            else { a = Math.floor(Math.random() * 9) + 2; b = Math.floor(Math.random() * 9) + 2; captchaAnswer = a * b; }
-            document.getElementById('captchaQuestion').textContent = `Сколько будет ${a} ${operation} ${b}?`;
-            document.getElementById('captchaInput').value = '';
-            document.getElementById('captchaError').classList.remove('show');
-        }
 
         document.getElementById('cartForm').addEventListener('submit', async (e) => {
             e.preventDefault();
             const captchaInput = parseInt(document.getElementById('captchaInput').value);
-            if (captchaInput !== captchaAnswer) { document.getElementById('captchaError').classList.add('show'); generateCaptcha(); return; }
+            if (captchaInput !== captchaAnswer) {
+                document.getElementById('captchaError').classList.add('show');
+                generateCaptcha();
+                return;
+            }
             let productsText = '';
             cart.forEach((item, i) => { productsText += `${i + 1}. ${item.name} (${item.category})\nЦена: ${item.price}\nКоличество: ${item.quantity} шт.\n\n`; });
             const hiddenField = document.createElement('input');
-            hiddenField.type = 'hidden'; hiddenField.name = 'Товары в корзине'; hiddenField.value = productsText;
+            hiddenField.type = 'hidden';
+            hiddenField.name = 'Товары в корзине';
+            hiddenField.value = productsText;
             document.getElementById('cartForm').appendChild(hiddenField);
             const formData = new FormData(document.getElementById('cartForm'));
             try {
@@ -917,8 +932,15 @@
                 if (result.success) {
                     document.getElementById('cartContent').style.display = 'none';
                     document.getElementById('cartSuccess').classList.add('show');
-                    cart = []; saveCart();
-                    setTimeout(() => { closeCart(); document.getElementById('cartContent').style.display = 'block'; document.getElementById('cartSuccess').classList.remove('show'); document.getElementById('cartForm').reset(); renderProducts(); }, 3000);
+                    cart = [];
+                    saveCart();
+                    setTimeout(() => {
+                        closeCart();
+                        document.getElementById('cartContent').style.display = 'block';
+                        document.getElementById('cartSuccess').classList.remove('show');
+                        document.getElementById('cartForm').reset();
+                        renderProducts();
+                    }, 3000);
                 } else { alert('Ошибка при отправке. Попробуйте ещё раз.'); }
             } catch (error) { alert('Ошибка сети. Проверьте подключение к интернету.'); }
         });
@@ -934,65 +956,52 @@
             e.target.value = formatted;
         });
 
-        const productsGrid = document.getElementById('productsGrid');
-        const searchInput = document.getElementById('searchInput');
+        // ===== КАТЕГОРИИ И ФИЛЬТРЫ =====
+        window.currentCategory = 'all';
+        window.currentSearch = '';
         const categoryFilter = document.getElementById('categoryFilter');
         const mobileFilterGrid = document.getElementById('mobileFilterGrid');
-        const countNumber = document.getElementById('countNumber');
-        const noResults = document.getElementById('noResults');
-        const resultsCount = document.getElementById('resultsCount');
-        let currentCategory = 'all';
-        let currentSearch = '';
         const categories = getAllCategories();
+        
         Object.keys(categories).forEach(catKey => {
             const btn = document.createElement('button');
-            btn.className = 'filter-btn'; btn.dataset.category = catKey;
+            btn.className = 'filter-btn';
+            btn.dataset.category = catKey;
             btn.textContent = `${categories[catKey].name} (${categories[catKey].count})`;
             categoryFilter.appendChild(btn);
             const btn2 = btn.cloneNode(true);
             mobileFilterGrid.appendChild(btn2);
         });
+
         [categoryFilter, mobileFilterGrid].forEach(container => {
             container.addEventListener('click', (e) => {
                 if (e.target.classList.contains('filter-btn')) {
-                    document.querySelectorAll('.filter-btn').forEach(b => { if (b.dataset.category === e.target.dataset.category) b.classList.add('active'); else b.classList.remove('active'); });
-                    currentCategory = e.target.dataset.category;
+                    document.querySelectorAll('.filter-btn').forEach(b => {
+                        if (b.dataset.category === e.target.dataset.category) b.classList.add('active');
+                        else b.classList.remove('active');
+                    });
+                    window.currentCategory = e.target.dataset.category;
                     renderProducts();
                 }
             });
         });
-        searchInput.addEventListener('input', (e) => { currentSearch = e.target.value.toLowerCase(); renderProducts(); });
-        function renderProducts() {
-            let filtered = productsDB;
-            if (currentCategory !== 'all') filtered = filtered.filter(p => p.category === currentCategory);
-            if (currentSearch) filtered = filtered.filter(p => p.name.toLowerCase().includes(currentSearch) || p.description.toLowerCase().includes(currentSearch) || p.categoryName.toLowerCase().includes(currentSearch));
-            countNumber.textContent = filtered.length;
-            if (filtered.length === 0) { productsGrid.style.display = 'none'; noResults.style.display = 'block'; resultsCount.style.display = 'none'; return; }
-            productsGrid.style.display = 'grid'; noResults.style.display = 'none'; resultsCount.style.display = 'block';
-            productsGrid.innerHTML = filtered.map(product => {
-                const inCart = cart.find(item => item.id === product.id);
-                return `
-                    <div class="product-card">
-                        <a href="product.html?id=${product.id}" class="product-card-link">
-                            <div class="product-image"><span class="product-category-badge">${product.categoryName}</span><span class="product-image-icon">◈</span></div>
-                            <div class="product-info">
-                                <h3 class="product-name">${product.name}</h3>
-                                <p class="product-description">${product.description.substring(0, 120)}...</p>
-                                <div class="product-footer"><span class="product-price">${product.price}</span></div>
-                            </div>
-                        </a>
-                        <div style="padding: 0 1rem 1rem;">
-                            <button class="add-to-cart-btn ${inCart ? 'added' : ''}" onclick="addToCart('${product.id}')">${inCart ? '✓ В корзине' : 'В корзину'}</button>
-                        </div>
-                    </div>`;
-            }).join('');
-        }
+
+        document.getElementById('searchInput').addEventListener('input', (e) => {
+            window.currentSearch = e.target.value.toLowerCase();
+            renderProducts();
+        });
+
         const urlParams = new URLSearchParams(window.location.search);
         const categoryParam = urlParams.get('category');
-        if (categoryParam && categories[categoryParam]) { currentCategory = categoryParam; document.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b.dataset.category === categoryParam)); }
+        if (categoryParam && categories[categoryParam]) {
+            window.currentCategory = categoryParam;
+            document.querySelectorAll('.filter-btn').forEach(b => b.classList.toggle('active', b.dataset.category === categoryParam));
+        }
         if (window.location.hash === '#cart') setTimeout(openCart, 500);
+        
         updateCartBadge();
         renderProducts();
+    });
     </script>
 </body>
 </html>
